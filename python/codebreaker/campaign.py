@@ -24,14 +24,21 @@ SUBSTITUTION_FAMILIES = {"mono", "homophonic", "syllabary"}
 VERDICT_RANK = {"CONFIRMED_CRACK": 3, "PARTIAL_SIGNAL": 2, "NO_SIGNAL": 1, "UNVERIFIED": 0}
 
 
-def audit_catalogue_entry(entry: Dict[str, Any]) -> Dict[str, Any]:
-    """Strict pre-flight clearance auditor for dbourdeau/cyphersolver catalogue entries.
+def audit_catalogue_entry(
+    entry: Dict[str, Any],
+    live_check: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """FAIL-CLOSED pre-flight clearance auditor for historical cipher targets.
 
-    Catches hidden traps missed by checking only `outcome == null` and `reserved == null`:
-      - `correction_note` showing a prior contributor already read/solved the entry (e.g. #3811),
-      - `vetting.key_held` or `status` indicating a reconstructed key table already exists (e.g. #2838/#2840),
-      - `vetting.seen.cipher` indicating clear decipherment or written keyword on the leaf (e.g. #2030),
-      - offline print editions flagged in `vetting.prior_art` that must be checked before claiming novelty.
+    NEVER clears a target from cached `catalogue.json` `open` status alone.
+    Requires a passing `live_check` receipt (from `codebreaker.prior_art_gate`)
+    verifying the full live `targets/` Git tree, all PRs, all issues, and live
+    solve pages. Also hard-blocks on:
+      - `reserved`, `outcome`, `known`, or disqualified `status`,
+      - `correction_note` showing a prior contributor already read/solved it,
+      - `vetting.key_held` indicating a reconstructed key table already exists,
+      - `vetting.seen.cipher` indicating clear gloss or written keyword on the leaf,
+      - `vetting.prior_art` flagging unchecked offline print editions.
     """
     flags: List[str] = []
     clearance = "OPEN_BLIND"
@@ -82,17 +89,40 @@ def audit_catalogue_entry(entry: Dict[str, Any]) -> Dict[str, Any]:
             has_pos_interlinear = ("interlinear" in ciph_desc) and ("no interlinear" not in ciph_desc)
             if has_pos_interlinear or any(w in ciph_desc for w in ("wrote '", "key word written", "keyword written", "partial interlinear")):
                 flags.append("PARTIAL_KEY_OR_GLOSS_ON_LEAF")
+                if clearance == "OPEN_BLIND":
+                    clearance = "PARTIAL_KEY_OR_GLOSS"
         pa = vet.get("prior_art") or {}
         if isinstance(pa, dict):
             ed = str(pa.get("edition") or "").lower()
             if any(w in ed for w in ("not opened", "to check", "not checked", "unindexed")):
                 flags.append("OFFLINE_PRINT_CHECK_REQUIRED")
+                if clearance == "OPEN_BLIND":
+                    clearance = "BLOCKED_OFFLINE_PRINT"
+
+    # Mandatory fail-closed live prior-art verification gate
+    if live_check is None:
+        flags.append("NO_LIVE_GATE_RECEIPT: cached catalogue.json open status is NEVER sufficient")
+        if clearance == "OPEN_BLIND":
+            clearance = "UNVERIFIED_OFFLINE_CACHE"
+    else:
+        live_verdict = str(live_check.get("verdict") or "").upper()
+        if live_check.get("targets_matches"):
+            flags.append(f"LIVE_TARGET_FOLDER_MATCH: {live_check['targets_matches'][:5]}")
+        if live_check.get("pr_matches"):
+            flags.append(f"LIVE_PR_MATCH: {len(live_check['pr_matches'])} PR(s)")
+        if live_check.get("issue_matches"):
+            flags.append(f"LIVE_ISSUE_MATCH: {len(live_check['issue_matches'])} issue(s)")
+        if live_check.get("solve_page_200"):
+            flags.append("LIVE_SOLVE_PAGE_200")
+        if live_verdict != "CLEAR":
+            if clearance == "OPEN_BLIND":
+                clearance = "BLOCKED_LIVE_PRIOR_ART" if live_verdict == "BLOCKED_PRIOR_ART" else "UNVERIFIED_OFFLINE_CACHE"
 
     return {
         "id": entry.get("id"),
         "title": entry.get("title", ""),
         "clearance": clearance,
-        "safe_for_blind_claim": clearance == "OPEN_BLIND",
+        "safe_for_blind_claim": clearance == "OPEN_BLIND" and len(flags) == 0,
         "flags": flags,
     }
 

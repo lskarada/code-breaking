@@ -496,14 +496,35 @@ class StressRunner:
             d_stream_parts.append(d_map[ch])
         d_toks = dict(generate_digit_tokenizations("".join(d_stream_parts)))
         anchor_ok = "anchor_strip_pairs" in d_toks and d_toks["anchor_strip_pairs"].format_detected == "anchor_strip_pairs:9"
-        # 13c: Catalogue pre-flight auditor catches #3811 correction_note & #2838 key_held
+        # 13c: Fail-closed catalogue pre-flight auditor catches #3811, #2838, missing live gate, live collisions, and offline print caveats
         aud_3811 = audit_catalogue_entry({"id": 3811, "outcome": None, "reserved": None, "correction_note": "reading by contributor (dot-vowel rule), sign table passes"})
         aud_2838 = audit_catalogue_entry({"id": 2838, "outcome": None, "reserved": None, "vetting": {"verdict": "open", "key_held": "Tomokiyo Matignon Cipher-1"}})
-        aud_2836 = audit_catalogue_entry({"id": 2836, "outcome": None, "reserved": None, "vetting": {"verdict": "open"}})
+        aud_offline = audit_catalogue_entry({"id": 2836, "outcome": None, "reserved": None, "vetting": {"verdict": "open"}})
+        aud_live_hit = audit_catalogue_entry(
+            {"id": 2393, "outcome": None, "reserved": None, "vetting": {"verdict": "open"}},
+            live_check={"verdict": "BLOCKED_PRIOR_ART", "targets_matches": ["pandolfini1515"]},
+        )
+        aud_print = audit_catalogue_entry(
+            {"id": 99998, "outcome": None, "reserved": None, "vetting": {"verdict": "open", "prior_art": {"edition": "Bernhart 1956 not opened"}}},
+            live_check={"verdict": "CLEAR"},
+        )
+        aud_clear = audit_catalogue_entry(
+            {"id": 99999, "outcome": None, "reserved": None, "vetting": {"verdict": "open"}},
+            live_check={"verdict": "CLEAR"},
+        )
         aud_ok = (
             aud_3811["clearance"] == "ALREADY_SOLVED_IN_CORRECTION_NOTE"
+            and not aud_3811["safe_for_blind_claim"]
             and aud_2838["clearance"] == "KEY_ALREADY_KNOWN"
-            and aud_2836["clearance"] == "OPEN_BLIND"
+            and not aud_2838["safe_for_blind_claim"]
+            and aud_offline["clearance"] == "UNVERIFIED_OFFLINE_CACHE"
+            and not aud_offline["safe_for_blind_claim"]
+            and aud_live_hit["clearance"] == "BLOCKED_LIVE_PRIOR_ART"
+            and not aud_live_hit["safe_for_blind_claim"]
+            and aud_print["clearance"] == "BLOCKED_OFFLINE_PRINT"
+            and not aud_print["safe_for_blind_claim"]
+            and aud_clear["clearance"] == "OPEN_BLIND"
+            and aud_clear["safe_for_blind_claim"]
         )
         ok_13 = em_acc >= 0.85 and anchor_ok and aud_ok
         self.record(
