@@ -1,0 +1,661 @@
+{
+  "corpus": {
+    "lines": 49,
+    "raw_glyphs": 1949,
+    "cv_tokens": 2975,
+    "vocab_size": 58,
+    "compute_parity": "strict 1.00x matched MCMC budget across real and all null replicates",
+    "profile": {
+      "h1_bits": 4.8819,
+      "h2_bits": 3.2087,
+      "ioc": 0.0459
+    }
+  },
+  "full_homophonic": {
+    "spc": -2.2466,
+    "chars": 2875,
+    "word_coverage": 0.6505,
+    "mapping": {
+      "0_B": "T",
+      "0_S": "H",
+      "2_B": "O",
+      "2_S": "C",
+      "3_B": "A",
+      "3_S": "D",
+      "4_S": "G",
+      "5_S": "M",
+      "6_B": "S",
+      "6_S": "P",
+      "7_S": "R",
+      "8_S": "T",
+      "9_S": "Z",
+      "A^0": "E",
+      "B^0": "Q",
+      "D_B": "NULL",
+      "E_B": "O",
+      "F^0": "U",
+      "F^v": "H",
+      "F_B": "NULL",
+      "H_B": "L",
+      "L_B": "T",
+      "L_S": "U",
+      "M_B": "A",
+      "S_S": "M",
+      "T^0": "E",
+      "T^m": "NULL",
+      "T^~": "E",
+      "T_B": "H",
+      "Z_B": "N",
+      "Z_S": "B",
+      "^1": "U",
+      "^2": "O",
+      "^3": "I",
+      "^4": "E",
+      "^5": "A",
+      "c^n": "NULL",
+      "c_B": "L",
+      "d_B": "R",
+      "f_B": "NULL",
+      "g^0": "H",
+      "g_S": "U",
+      "n_B": "L",
+      "p_B": "U",
+      "r_S": "S",
+      "t_B": "Z",
+      "t_S": "N",
+      "w_B": "I",
+      "x_S": "L",
+      "y_B": "N",
+      "y_S": "F",
+      "Γ_B": "U",
+      "Δ_B": "NULL",
+      "Ω_B": "T",
+      "α_B": "NULL",
+      "δ_B": "G",
+      "φ_B": "E",
+      "ψ_B": "P"
+    },
+    "item_null_50": {
+      "n_nulls": 50,
+      "budget": {
+        "islands": 16,
+        "replicas": 4,
+        "steps": 150000,
+        "total_mcmc_steps": 9600000,
+        "real_to_null_compute_ratio": 1.0
+      },
+      "null_mean_spc": -2.7038,
+      "null_std_spc": 0.0102,
+      "null_max_spc": -2.6762,
+      "null_min_spc": -2.7193,
+      "z_score": 44.87,
+      "n_nulls_ge_real": 0,
+      "p_empirical": 0.0196,
+      "gain_bits": 1896.4
+    }
+  },
+  "full_syllabary": {
+    "spc": -2.1806,
+    "chars": 3303,
+    "word_coverage": 0.6226,
+    "mapping": {
+      "0_B": "CON",
+      "0_S": "C",
+      "2_B": "O",
+      "2_S": "C",
+      "3_B": "A",
+      "3_S": "D",
+      "4_S": "G",
+      "5_S": "M",
+      "6_B": "S",
+      "6_S": "P",
+      "7_S": "R",
+      "8_S": "T",
+      "9_S": "Z",
+      "A^0": "E",
+      "B^0": "NULL",
+      "D_B": "CHE",
+      "E_B": "E",
+      "F^0": "U",
+      "F^v": "U",
+      "F_B": "PER",
+      "H_B": "L",
+      "L_B": "T",
+      "L_S": "U",
+      "M_B": "CHE",
+      "S_S": "QU",
+      "T^0": "E",
+      "T^m": "NO",
+      "T^~": "E",
+      "T_B": "U",
+      "Z_B": "NE",
+      "Z_S": "B",
+      "^1": "U",
+      "^2": "O",
+      "^3": "I",
+      "^4": "E",
+      "^5": "A",
+      "c^n": "NULL",
+      "c_B": "L",
+      "d_B": "R",
+      "f_B": "G",
+      "g^0": "N",
+      "g_S": "U",
+      "n_B": "L",
+      "p_B": "U",
+      "r_S": "S",
+      "t_B": "A",
+      "t_S": "N",
+      "w_B": "I",
+      "x_S": "L",
+      "y_B": "N",
+      "y_S": "F",
+      "Γ_B": "U",
+      "Δ_B": "NULL",
+      "Ω_B": "T",
+      "α_B": "CHE",
+      "δ_B": "G",
+      "φ_B": "E",
+      "ψ_B": "P"
+    },
+    "item_null_50": {
+      "n_nulls": 50,
+      "budget": {
+        "islands": 16,
+        "replicas": 4,
+        "steps": 80000,
+        "total_mcmc_steps": 5120000,
+        "real_to_null_compute_ratio": 1.0
+      },
+      "null_mean_spc": -2.5963,
+      "null_std_spc": 0.009,
+      "null_max_spc": -2.5759,
+      "null_min_spc": -2.6091,
+      "z_score": 46.44,
+      "n_nulls_ge_real": 0,
+      "p_empirical": 0.0196,
+      "gain_bits": 1981.0
+    }
+  },
+  "cross_folio_transfer": {
+    "homophonic": {
+      "Sept6_F1F2->Sept8_F3F4": {
+        "spc": -2.2982,
+        "perm_mean_spc": -3.8831,
+        "perm_std_spc": 0.2727,
+        "z_transfer": 5.81,
+        "p_empirical": 0.0196,
+        "gain_bits": 2092.3,
+        "chars": 915,
+        "word_coverage": 0.5967,
+        "preview": "ELAIMTRESADELOSTATODIMILANOSIPUOORAMAIDIREEPPEDITANAUENDOILSECOLILIMISUADOBMESTOARLOPOTRATEMTTARELAIMTRESADELREAMEDINAPOLIALCUNIIOINTENDODICOLOROOLHCIPESALIDONTIDICERLESENDONESUTAMALORORICERCAREBASOLDIDISEIMESILIAPARERAG",
+        "train_spc": -2.2121
+      },
+      "Sept8_F3F4->Sept6_F1F2": {
+        "spc": -2.2977,
+        "perm_mean_spc": -3.7902,
+        "perm_std_spc": 0.1851,
+        "z_transfer": 8.07,
+        "p_empirical": 0.0196,
+        "gain_bits": 4269.8,
+        "chars": 1983,
+        "word_coverage": 0.6097,
+        "preview": "LDIFARESETOEFARALOORATOREDIILSALEEEAANDAREAUANTINEDIUERSOFINEEMUTARERESOLUTIONEILSALESIUEDEEFINOATIDELPASSATOASEUERAUANETARESOLUTIONEFATTAIOPOSSODAREATESIGNORIEUOSTREPOENUOUENANEEMOLTOFIDELEATROUARMIASSENTEDALCAMPONMIASU",
+        "train_spc": -2.2499
+      },
+      "F1_674r->F2_674v": {
+        "spc": -2.3516,
+        "perm_mean_spc": -3.7359,
+        "perm_std_spc": 0.2325,
+        "z_transfer": 5.95,
+        "p_empirical": 0.0196,
+        "gain_bits": 1725.4,
+        "chars": 864,
+        "word_coverage": 0.6134,
+        "preview": "DEUOATORDORAPIONATODIPASSATIINMEPACIUAERLAUERNELATOTALEATLUSIONEEDOUERRELESIRTUTTOOGUIINTENDERETEUOINESARASEGITOESELACOSAUUSNTOARLALUCESIPUOTREDEREELARAALCUNOELEADITIONIISITRATTAUANOEIERANOSUTEPROMESSEEIIOINTENDODITLINEP",
+        "train_spc": -2.1505
+      },
+      "F1_674r->F3_674bis_r": {
+        "spc": -2.3274,
+        "perm_mean_spc": -3.6832,
+        "perm_std_spc": 0.2115,
+        "z_transfer": 6.41,
+        "p_empirical": 0.0196,
+        "gain_bits": 1028.9,
+        "chars": 526,
+        "word_coverage": 0.5608,
+        "preview": "ELAIMPRESADEUOSTATODIMILANOSIPUOORAMAIDIREEPPEDITAELAUENDOILSECOLIELIMIRSUADOITESTOABUOPOTRATEMPTARELAIMPRESADELREAMEDINAPOLIEALCUNIIOINTENDODICOLOROIOLIUCIPESALIDONTIDICERLESENDONESUTAMALORORICERCAREASOLDIDISEIMESILIIPA",
+        "train_spc": -2.1505
+      },
+      "F1_674r->F4_674bis_v": {
+        "spc": -2.3122,
+        "perm_mean_spc": -3.6988,
+        "perm_std_spc": 0.2605,
+        "z_transfer": 5.32,
+        "p_empirical": 0.0196,
+        "gain_bits": 860.2,
+        "chars": 430,
+        "word_coverage": 0.6209,
+        "preview": "DIUANTIERIPASSORONTICIRCACINTANTACAUAUIEESUTOAUISATORCERTOIUIERAILDUCADIGLELRRIAISENEANDAUAAUAUOLTADIFRANCIAEDECINOALPRESENTEPOSSUTOINTENDERELACAUASAPARTICULAREDINOAMICODICAMPODATELIERSERADONIPOEDANOTITIAILOATUORDOERACON",
+        "train_spc": -2.1505
+      }
+    },
+    "syllabary": {
+      "Sept6_F1F2->Sept8_F3F4": {
+        "spc": -2.1447,
+        "perm_mean_spc": -3.6675,
+        "perm_std_spc": 0.2447,
+        "z_transfer": 6.22,
+        "p_empirical": 0.0196,
+        "gain_bits": 2302.4,
+        "chars": 1048,
+        "word_coverage": 0.5992,
+        "preview": "ELAIMTRESADELOSTATODIMILANOSIPUOORAMAIDIREEPPEDITASAUENDOILSECOLILIMIPERSUADOCHEBQUESTOARLOPOTRATEMTTARELAIMTRESADELREAMEDINAPOLIALCUNIIOINTENDODICOLOROCHEOLCHELFIPESALIDONTIDICERLESENDONESUTAMALORORICERCAREBASOLDIDISEIM",
+        "train_spc": -2.1501
+      },
+      "Sept8_F3F4->Sept6_F1F2": {
+        "spc": -2.1769,
+        "perm_mean_spc": -3.3181,
+        "perm_std_spc": 0.2045,
+        "z_transfer": 5.58,
+        "p_empirical": 0.0196,
+        "gain_bits": 3383.3,
+        "chars": 2055,
+        "word_coverage": 0.5917,
+        "preview": "PERDIFAREQUETECHEFARALOERATOREDILQUALENONECHEANDAREAUANTINEDIUERSOFINCHENONMITARERESOLITIENELQUALESIUEDECHEFINOATDELPASSATOCHESEUERAUANETARESOLITIENEFATTAEPOSSODAREATESIGNORIEUOSTREPOCHENIEUEANCHENONMOLTOFIDELECHETROUARM",
+        "train_spc": -2.2089
+      },
+      "F1_674r->F2_674v": {
+        "spc": -2.2456,
+        "perm_mean_spc": -3.6292,
+        "perm_std_spc": 0.251,
+        "z_transfer": 5.51,
+        "p_empirical": 0.0196,
+        "gain_bits": 1848.3,
+        "chars": 926,
+        "word_coverage": 0.5605,
+        "preview": "DELCHEATCHERDORAUICHENATODIPASSATIINMEPACILAESAUERNELATOTALECHETLUSICHENEEDOUERRELESITUTTOCHEGLIINTENDEREQUELCHEINESARASEGITOESELACOSAUUSNTOCHELALUFESIPUCHETREDEREENSARAALCUNOELECHEDITICHENIISITRATTAUANOEIERANOSUTEPROMES",
+        "train_spc": -2.1003
+      },
+      "F1_674r->F3_674bis_r": {
+        "spc": -2.1953,
+        "perm_mean_spc": -3.5565,
+        "perm_std_spc": 0.2448,
+        "z_transfer": 5.56,
+        "p_empirical": 0.0196,
+        "gain_bits": 1097.7,
+        "chars": 559,
+        "word_coverage": 0.5903,
+        "preview": "ELAIMPRESADELCHESTATODIMILANOSIPUCHECHERAMAIDIREEPPEDITAESAUENDOILSECOLIELIMISUADOIQUESTOAUALCHEPOTRATEMPTARELAIMPRESADELREAMEDINAPOLIEALCUNIICHEINTENDODICOLOROICHELIUFIPESALIDONTIDICERLESENDONESUTAMALORORICERCAREASOLDID",
+        "train_spc": -2.1003
+      },
+      "F1_674r->F4_674bis_v": {
+        "spc": -2.2285,
+        "perm_mean_spc": -3.559,
+        "perm_std_spc": 0.2684,
+        "z_transfer": 4.96,
+        "p_empirical": 0.0196,
+        "gain_bits": 852.3,
+        "chars": 444,
+        "word_coverage": 0.6036,
+        "preview": "DIUANTIERIPASSORONQUICIRCACINQUANTACAUALIEESUTOAUISATOCERTOIUIERAILDUCADIGSELRRIAISENEANDAUAALAUOLTADIBRANCIAEDEFINOALPRESENTENPOSSUTOINTENDERELACAUASAPARTICULAREDINOAMICODICAMPODATESIERSERADONIPOEDANOTITIAILOATLCHERDOER",
+        "train_spc": -2.1003
+      }
+    }
+  },
+  "language_controls": {
+    "it_uv": {
+      "spc": -2.2466,
+      "null_mean_spc": -2.7033,
+      "null_std_spc": 0.0068,
+      "null_max_spc": -2.6882,
+      "z_score": 67.42,
+      "p_empirical": 0.0625,
+      "gain_bits": 1894.3,
+      "word_coverage": 0.6505,
+      "real_to_null_compute_ratio": 1.0,
+      "preview": "EDIFAREMELOFARALOORATOREDI|ILMALEAEANDAREAUANTINEDIUERSO|FIN|AMUTARERESOLUTIONEILMALESIUEDEFINOALI|||DELPASSATOSEUERAUAN"
+    },
+    "la_uv": {
+      "spc": -2.5248,
+      "null_mean_spc": -2.6752,
+      "null_std_spc": 0.01,
+      "null_max_spc": -2.6554,
+      "z_score": 15.03,
+      "p_empirical": 0.0625,
+      "gain_bits": 628.0,
+      "word_coverage": 0.2011,
+      "real_to_null_compute_ratio": 1.0,
+      "preview": "ARITIUEREUOSTIUISEOUITEUERI|MARISESSARIUESDIATINERIDESTE|TIAS|TITIUEUETESITIONEMARISETIDERESTINESUM|||REAPISTITESTEDEUID"
+    },
+    "fr": {
+      "spc": -2.4427,
+      "null_mean_spc": -2.6465,
+      "null_std_spc": 0.0126,
+      "null_max_spc": -2.6261,
+      "z_score": 16.19,
+      "p_empirical": 0.0625,
+      "gain_bits": 833.4,
+      "word_coverage": 0.4201,
+      "real_to_null_compute_ratio": 1.0,
+      "preview": "TELEREDEOUSLERELEURETERETE|INDELESUNTEREMENTERETEMESSE|LENS|SDATERERESELATEUREINDELESEMETESLEREOI|||TENCESSETESEMEREMERE"
+    },
+    "en": {
+      "spc": -2.7811,
+      "null_mean_spc": -2.9348,
+      "null_std_spc": 0.0107,
+      "null_max_spc": -2.9167,
+      "z_score": 14.38,
+      "p_empirical": 0.0625,
+      "gain_bits": 627.2,
+      "word_coverage": 0.4977,
+      "real_to_null_compute_ratio": 1.0,
+      "preview": "TORUSATETHEUSASINEASENATOR|DESITPECEHOSATEISHERITORITWEN|URH|PAMESATATENIMEREITDESITERITOTURINEH|||OTDASHESENCETITASISIT"
+    }
+  },
+  "decoded_lines": {
+    "F1_674r": [
+      {
+        "line": 1,
+        "raw": "A^0 3^3 y^5 7^4 S^4 H 2 D y^5 7^5",
+        "homophonic": "EDIFAREMELOFARA",
+        "syllabary": "EDIFAREQUELOCHEFARA"
+      },
+      {
+        "line": 2,
+        "raw": "x^2 2 7^5 8^2 7^4 3^3 N_2 w c S^5 x^4 M φ α 3 y 3^5 7^4 3 g^5 y 8^3 t^4 3^3 g^4 d r^2 N_4 y^3 y D N_2 M 5^1 8^5 7^4 7^4 r^2 x^1 8^3 2 t^4 w c S^5 x^4",
+        "homophonic": "LOORATOREDI [N_2] ILMALEAEANDAREAUANTINEDIUERSO [N_4] FIN [N_2] AMUTARERESOLUTIONEILMALE",
+        "syllabary": "LOORATOREDI [N_2] ILQUALECHEECHEANDAREAUANTINEDIUERSO [N_4] FINCHE [N_2] CHEMUTARERESOLUTIONEILQUALE"
+      },
+      {
+        "line": 3,
+        "raw": "r^3 g^4 3^4 D y^3 t^2 3 H w X X X 3^4 c 6^5 6 r^5 8^2 α r^4 g^4 7^5 g^5 t^4 H 3 7^4 r^2 x^1 8^3 2 t^4 y^5 0 8^5 STOP",
+        "homophonic": "SIUEDEFINOALI [X]  [X]  [X] DELPASSATOSEUERAUANELARESOLUTIONEFATTA [STOP] ",
+        "syllabary": "SIUEDECHEFINOALI [X]  [X]  [X] DELPASSATOCHESEUERAUANELARESOLUTIONEFACONTA [STOP] "
+      },
+      {
+        "line": 4,
+        "raw": "w 2 6^2 6 r^2 3^5 7^4 3 H φ r^3 δ t^2 7^3 φ g^2 6 Ω 7^4 6^2 D t^1 2 g^4 F 3 y D E M 5^2 c 8^2 y^3 3^4 x^4 α Ω 7^2 g^5 d 5^3 3 6 r^4 y 8^4",
+        "homophonic": "IOPOSSODAREALESIGNORIEUOSTREPONUOUEANOAMOLTOFIDELETROUARMIASSENTE",
+        "syllabary": "IOPOSSODAREALESIGNORIEUOSTREPOCHENUOUEPERANCHEECHEMOLTOFIDELECHETROUARMIASSENTE"
+      },
+      {
+        "line": 5,
+        "raw": "3^5 c 2^5 Δ 6^2 F 5^3 α r^1 3 3^2 D g^2 6 Ω 7^4 r^3 δ t^2 7^3 φ α g^3 3 3^3 6^5 d 5^5 F 6^3 3 2^4 y 9^5 t^4 6^2 Ω 7^5 n H 2 w y 8^4 y 3^4 7^4",
+        "homophonic": "DALCAPOMISUADOUOSTRESIGNORIEUIADIPARMAPIACENZANEPOTRALLOINTENDERE",
+        "syllabary": "DALCAPOPERMICHESUADOCHEUOSTRESIGNORIECHEUIADIPARMAPERPIACENZANEPOTRALLOINTENDERE"
+      },
+      {
+        "line": 6,
+        "raw": "5^4 δ x^3 2 x^5 g^4 7^3 8^5 STOP",
+        "homophonic": "MEGLIOLAUERITA [STOP] ",
+        "syllabary": "MEGLIOLAUERITA [STOP] "
+      },
+      {
+        "line": 7,
+        "raw": "A^0 w c 2^5 Δ 6^2 3^4 c N_4 α B^0 r^3 7^3 Ω 7^5 φ 3^3 S^5 r^3 Ω 7^2 g^5 g^5 Γ w φ 7^3 S^5 Ω 7^2 2 2^3 y S^4 5^3 δ x^3 3 x^2 y 8^5 t^2",
+        "homophonic": "EILCAPODEL [N_4] QSIRITRAEDIMASITROUAUAUIERIMATROOCINMEMIGLIALONTANO",
+        "syllabary": "EILCAPODEL [N_4] CHESIRITRAEDIQUASITROUAUAUIERIQUATROOCINQUEMIGLIALONTANO"
+      },
+      {
+        "line": 8,
+        "raw": "3^5 Z^1 y^5 x^2 7^2 F r^3 3^3 2^4 g^5 L^5 3 y 3^5 7^4 3 H 3 g^2 0 8^5 3^3 Z^3 3 δ 7^5 6 A^0 w c r^3 δ t^2 7^4 4^3 3 y w 3 2^2 5^2 y^3 t^2 3 H w Ω 7^4",
+        "homophonic": "DABUFALOROSIDICEUAUAANDAREALAUOTTADIBIAGRASEILSIGNOREGIANIACOMOFINOALITRE",
+        "syllabary": "DABUFALOROPERSIDICEUAUAANDAREALAUOCONTADIBIAGRASEILSIGNOREGIANIACOMOFINOALITRE"
+      },
+      {
+        "line": 9,
+        "raw": "6^5 7^4 D r^3 Ω 7^5 y y^4 7^3 6 r^3 c^n 2^4 d 8^2 t^1 5^4 7^2 3^3 Γ 2 5^3 t^3 3^3 3 d 5^4 F y^5 y 8^4 7^3 φ y^3 t^2 3 5^3 x^5 t^2 F 3 H 2 δ H w 2",
+        "homophonic": "PARESITRANFERISSICERTONUMERODIUOMINIDIARMEFANTERIEFINOAMILANOALOGLIO",
+        "syllabary": "PARECHESITRANFERISSICERTONUMERODIUOMINIDIARMEPERFANTERIEFINOAMILANOPERALOGLIO"
+      },
+      {
+        "line": 10,
+        "raw": "3 r^5 y 0 7^3 6 8^2 y^5 t^2 t^4 c Z^2 d 4^2 3^3 6^2 d 8^5 8^4 r^3 t^4 r^4 F φ 6 r^4 y 3^2 r^3 5^2 y 6 Ω 7^3 3 H 2 w y c^n Ω 7^2 T^0 r^3",
+        "homophonic": "ASANTRISTOFANONELBORGODIPORTATESINESEESSENDOSIMONSTRIALOINTROESI",
+        "syllabary": "ASANCONRISTOFANONELBORGODIPORTATESINESEPERESSENDOSIMONSTRIALOINTROESI"
+      },
+      {
+        "line": 11,
+        "raw": "3^3 2^4 3 c 2^1 t^4 4^4 y 8^3 3^3 5^3 x^5 t^2 r^4 t^4 7^3 8^2 d t^2 w y 7^4 8^2 0 7^4 3^2 t^2 3 c 2^1 t^3 α M r^3 F^v E 3^4 5^2 y 6 Ω 7^5 t^4 c",
+        "homophonic": "DICEALCUNEGENTIDIMILANOSENERITORNOINRETOTREDONOALCUNIASIHODEMONSTRANEL",
+        "syllabary": "DICEALCUNEGENTIDIMILANOSENERITORNOINRETOCONREDONOALCUNICHECHESIUEDEMONSTRANEL"
+      },
+      {
+        "line": 12,
+        "raw": "6^2 6^1 x^2 3^3 5^3 x^5 t^2 S^4 H 3 L 7^2 Δ 8^5 3^3 6 6^2 r^3 8^3 2 t^4 g^4 d r^2 3^4 c N_4 D r^1 3 r^3 δ t^2 7^3 3 6 6^4 7^5 g^5 A^0 6 8^5 y 3^2 w c 7^4",
+        "homophonic": "POPULODIMILANOMELATROTADISPOSITIONEUERSODEL [N_4] SUASIGNORIASPERAUAESTANDOILRE",
+        "syllabary": "POPULODIMILANOQUELATROTADISPOSITIONEUERSODEL [N_4] CHESUASIGNORIASPERAUAESTANDOILRE"
+      },
+      {
+        "line": 13,
+        "raw": "3 Z^1 y^5 x^2 7^2 g^4 n H 2 t^2 3 T^m 3 c 2^1 t^3 5^5 y 3^5 8^3 3^4 H 3 2^3 0 8^5 3^3 5^3 x^5 t^2 y^5 0 H φ y 3^2 δ 7^5 y 3^3 6 r^3 5^4 2 f f φ d 8^4",
+        "homophonic": "ABUFALOROUELLONOAALCUNIMANDATIDELACITTADIMILANOFATLENDOGRANDISSIMEOERTE",
+        "syllabary": "ABUFALOROUELLONOANOALCUNIMANDATIDELACICONTADIMILANOFACONLENDOGRANDISSIMEOGGERTE"
+      },
+      {
+        "line": 14,
+        "raw": "3 T^m F L 7^2 5^4 0 8^4 y 3^2 3^5 7^4 x^2 7^2 g^4 0 8^2 g^5 δ x^3 φ t t f F M r^4 y 3^2 r^3 3^3 6^2 w g^4 7^3 y^3 2^5 8^5 8^5 c 3^3 6 6^2 r^3 8^3 2 t^4 g^4 d r^2 3^4 c N_4",
+        "homophonic": "ATROMETTENDODARELOROUETTOUAGLIEZZASENDOSIDIPOIUERIFICATATALDISPOSITIONEUERSODEL [N_4] ",
+        "syllabary": "ANOPERTROMECONTENDODARELOROUECONTOUAGLIEAAGPERCHESENDOSIDIPOIUERIFICATATALDISPOSITIONEUERSODEL [N_4] "
+      },
+      {
+        "line": 15,
+        "raw": "7^3 Ω 7^5 δ 4^2 D T^m t^4 φ 7^4 6 8^5 8^2 F 5^5 7^5 g^3 δ x^3 8^2 F w y 3^3 δ t^5 8^2 STOP",
+        "homophonic": "RITRAGGONEERESTATOMARAUIGLITOINDIGNATO [STOP] ",
+        "syllabary": "RITRAGGOCHENONEERESTATOPERMARAUIGLITOPERINDIGNATO [STOP] "
+      },
+      {
+        "line": 16,
+        "raw": "A^0 x^2 φ ψ φ d 2^3 8^2 3^4 N_20 r^3 3^3 2^4 Ω 7^2 g^5 d r^3 3 x^1 t^5 x^2 2^2 M 5^2 c 8^2 x^2 y 8^5 t^2 3^5 4^5 H φ 7^5 F Γ w φ 7^3",
+        "homophonic": "ELOEPERCITODE [N_20] SIDICETROUARSIALUNALOCOAMOLTOLONTANODAGALERAUIERI",
+        "syllabary": "ELOEPERCITODE [N_20] SIDICETROUARSIALUNALOCOCHEMOLTOLONTANODAGALERAPERUIERI"
+      },
+      {
+        "line": 17,
+        "raw": "w c 3^1 2^5 3^3 r^5 g^2 w 3 S^5 x^4 φ 3^4 c 8^1 0 8^2 3^4 0 x^5 7^5 8^2 α f 7^5 y 2^3 3 3 y 3^2 w y c^n 6^5 δ t^3 3 3^4 c Z^5 6 8^5 d 3^2",
+        "homophonic": "ILDUCADISAUOIAMALEEDELTUTTODETLARATORANCIAANDOINPAGNIADELBASTARDO",
+        "syllabary": "ILDUCADISAUOIAQUALEEDELTUCONTODECONLARATOCHEGRANCIAANDOINPAGNIADELBASTARDO"
+      },
+      {
+        "line": 18,
+        "raw": "3^3 r^5 g^2 w 3 F 5^2 y r^3 δ t^2 7^4 3^3 3 p c Ω 7^4 0 F w c 4^4 t^4 7^5 x^4 D y^1 3^3 5^3 x^5 t^2 w y 3^4 0 8^2 x^2 2^2 3 c 2^5 Δ 6^2 3^4 N_20 α Γ 3 g^4 7^4 x^5 7^4 6 6^2 6 8^5",
+        "homophonic": "DISAUOIAMONSIGNOREDIAULTRETILGENERALEFUDIMILANOINDETTOLOCOALCAPODE [N_20] UAUERELARESPOSTA",
+        "syllabary": "DISAUOIAPERMONSIGNOREDIAULTRECONPERILGENERALECHEFUDIMILANOINDECONTOLOCOALCAPODE [N_20] CHEUAUERELARESPOSTA"
+      }
+    ],
+    "F2_674v": [
+      {
+        "line": 1,
+        "raw": "3^4 H 2 3 0 2 d 3^2 7^5 4^3 2 t^5 8^2 3^3 6^5 6 r^5 8^3 w y 5^4 6^5 2^3 H 3 F α Γ 3 g^4 d t^4 x^5 8^2 8^5 x^4 c^n 0 x^1 r^3 2 t^4 A^0 3^2 g^4 d",
+        "homophonic": "DELOATORDORAGIONATODIPASSATIINMEPACILAUAUERNELATOTALETLUSIONEEDOUER",
+        "syllabary": "DELOACONORDORAGIONATODIPASSATIINMEPACILAPERCHEUAUERNELATOTALECONLUSIONEEDOUER"
+      },
+      {
+        "line": 2,
+        "raw": "7^4 Z^4 r^3 α 8^1 0 8^2 2 δ H w w y 8^4 y 3^4 7^4 S^4 H 2 D t^4 r^5 7^5 r^4 δ p w 8^2 F r^4 x^5 2^2 r^5 g^1 6 y 8^2 c^n α x^5 x^1 y^4",
+        "homophonic": "REBESITUTTOOGLIINTENDEREMELONESARASEGUITOSELACOSAUUSNTOLALUFE",
+        "syllabary": "REBESICHETUCONTOOGLIINTENDEREQUELOCHENESARASEGUITOPERSELACOSAUUSNTOCHELALUFE"
+      },
+      {
+        "line": 3,
+        "raw": "r^3 6^1 2 0 7^4 3^4 7^4 φ M Γ 3 7^5 F^0 3 c 2^1 t^2 A^0 x^4 c^n 3^3 8^3 2 t^3 D r^3 Ω 7^5 0 8^5 g^5 t^2 F D φ 7^5 t^2 r^1 8^4 L 7^2 5^4 6 r^4 T^0 D",
+        "homophonic": "SIPUOTREDEREEAUARAUALCUNOELEDITIONISITRATTAUANOERANOSUTETROMESSEE",
+        "syllabary": "SIPUOCONREDEREECHEUARAUALCUNOELEDITIONICHESITRACONTAUANOPERCHEERANOSUTETROMESSEECHE"
+      },
+      {
+        "line": 4,
+        "raw": "w 2 w y 8^4 y 3^2 3^3 0 Γ w t^4 6^1 2 r^5 α φ w c g^4 7^2 φ 7^5 t^2 x^4 r^2 H 2 6 0 7^3 L 8^4 A^0 N_4 y^1 6 r^3 2 Z x^3 4^5 8^2 3^5 7^4",
+        "homophonic": "IOINTENDODITUINEPUOSAEILUEROERANOLESOLOSTRITTEE [N_4] FUSSIONLIGATODARE",
+        "syllabary": "IOINTENDODICONUINEPUOSACHEEILUEROERANOLESOLOSCONRITTEE [N_4] FUSSIONELIGATODARE"
+      },
+      {
+        "line": 5,
+        "raw": "3 c 3^1 2^5 3^3 5^3 x^5 t^2 g^2 x^4 y 3^2 x^1 w 3 0 H φ L 8^5 d x^4 p t^2 6 8^5 8^2 3 Ω 7^4 y 8^5 2 S^5 7^5 y 8^5 5^3 x^5 f 7^5 y 0 Γ w 3^3",
+        "homophonic": "ALDUCADIMILANOUOLENDOLUIATLETTARLEUNOSTATOATRENTAOMARANTAMILARANTUIDI",
+        "syllabary": "ALDUCADIMILANOUOLENDOLUIACONLETTARLEUNOSTATOATRENTAOQUARANTAMILAGRANCONUIDI"
+      },
+      {
+        "line": 6,
+        "raw": "7^4 y 3^3 8^5 A^0 p t^5 6^4 y r^3 2 t^4 3^3 S^5 y 8^5 5^3 x^5 f 7^5 y 0 Γ w F x^2 c^n 3^2 0 8^2 3^3 2^4 y 8^2 x^5 y 2^4 F p t^5 5^2 δ x^3 φ 3^3 r^5 y 4^1 φ 7^4 4^3 2",
+        "homophonic": "RENDITAEUNAPENSIONEDIMANTAMILARANTUILODOTTODICENTOLANCEUNAMOGLIEDISANGUEREGIO",
+        "syllabary": "RENDITAEUNAPENSIONEDIQUANTAMILAGRANCONUIPERLODOCONTODICENTOLANCEPERUNAMOGLIEDISANGUEREGIO"
+      },
+      {
+        "line": 7,
+        "raw": "N_4 6^5 4^5 6 r^3 N_20 t^4 5^2 2^4 y 8^2 5^3 x^5 6 2^1 3^3 2^3 2 φ 3^1 4^4 y 8^2 5^3 x^5 3^3 L 7^4 r^4 y 8^4 F w c 7^4 6 8^5 y 8^4 w y 3^1 3^4 w",
+        "homophonic": " [N_4] PAGASSI [N_20] NEMOCENTOMILASCUDICIOEDUGENTOMILADITRESENTEILRESTANTEINDUDEI",
+        "syllabary": " [N_4] PAGASSI [N_20] NEMOCENTOMILASCUDICIOEDUGENTOMILADITRESENTEPERILRESTANTEINDUDEI"
+      },
+      {
+        "line": 8,
+        "raw": "3 n H w w y g^5 7^3 φ 6^5 δ Γ φ A^0 D 3^4 6 r^3 x^2 7^2 S^5 7^5 y 8^5 5^3 x^5 6 2^1 3^3 x^5 n H 2 3^3 6^4 y r^3 2 t^4 α 6^2 8^4 d r^3 r^4 d",
+        "homophonic": "ALLIINUARIEPAGUEEDESSILOROMARANTAMILASCUDILALLODIPENSIONEPOTERSISER",
+        "syllabary": "ALLIINUARIEPAGUEECHEDESSILOROQUARANTAMILASCUDILALLODIPENSIONECHEPOTERSISER"
+      },
+      {
+        "line": 9,
+        "raw": "g^3 7^4 3^3 x^2 7^2 w y r^1 3 3 f φ 3^3 A^0 c^n 5^4 6 8^2 D y^1 6 r^3 2 Z x^3 4^5 8^2 8^4 t^4 7^4 3^3 x^2 7^2 T 3 r^2 c 3^2 r^1 2 r^4 5^3 x^5 3 g^0",
+        "homophonic": "UIREDILOROINSUAAEDIEMESTOFUSSIONLIGATOTENEREDILOROHASOLDOSUOSEMILAAH",
+        "syllabary": "UIREDILOROINSUAAGEDIEMESTOCHEFUSSIONELIGATOTENEREDILOROUASOLDOSUOSEMILAAN"
+      },
+      {
+        "line": 10,
+        "raw": "3^3 6^5 2^4 F 4^1 φ d H 3 A^0 x^3 6^5 d 8^3 8^3 y^5 x^2 7^2 w c 4^2 r^2 t^2 δ 7^5 y 3^3 6 r^3 5^3 F 2 0^2 r^4 8^3 r^3 α r^1 3 3^2 t^2 c^n x^2 3 0 2 d 3^2",
+        "homophonic": "DIPACEGUERLAELIPARTITIFALOROILGOSONOGRANDISSIMIOHOSETISISUADONOLOATORDO",
+        "syllabary": "DIPACEPERGUERLAELIPARTITIFALOROILGOSONOGRANDISSIMIPEROCOSETISICHESUADONOLOACONORDO"
+      },
+      {
+        "line": 11,
+        "raw": "6^2 6 r^5 t^4 δ 6 w 7^4 3^3 D w 2 5^3 7^3 5^4 0 8^2 3 c r^1 H φ 6 r^2 A^0 D S^5 y 8^3 8^5 N_20 r^3 Ω 7^2 g^5 t^2 3 c L 7^4 r^4 y 8^4 w y 5^3 x^5 t^2",
+        "homophonic": "POSSANEGSIREDIIOMIRIMETTOALSULESSOEMANTITA [N_20] SITROUANOALTRESENTEINMILANO",
+        "syllabary": "POSSANEGSIREDICHEIOMIRIMECONTOALSULESSOECHEQUANTITA [N_20] SITROUANOALTRESENTEINMILANO"
+      },
+      {
+        "line": 12,
+        "raw": "F D t^1 5^4 7^2 r^4 t^4 Ω 7^2 g^3 w y 2^5 Δ 6^2 g^2 6 Ω 7^4 r^3 δ t^2 7^3 φ x^2 6^2 6 r^2 t^2 c^n y^5 2^3 c 5^4 y 8^4 w y 8^4 y 3^4 7^4 α g^3 3",
+        "homophonic": "NUMEROSENETROUIINCAPOUOSTRESIGNORIELOPOSSONOFACILMENTEINTENDEREUIA",
+        "syllabary": "PERCHENUMEROSENETROUIINCAPOUOSTRESIGNORIELOPOSSONOFACILMENTEINTENDERECHEUIA"
+      },
+      {
+        "line": 13,
+        "raw": "5^3 x^5 t^2 3^5 w c S^5 x^4 r^3 Ω 7^2 g^2 3 6 r^4 y 8^4 STOP",
+        "homophonic": "MILANODAILMALESITROUOASSENTE [STOP] ",
+        "syllabary": "MILANODAILQUALESITROUOASSENTE [STOP] "
+      }
+    ],
+    "F3_674bis_r": [
+      {
+        "line": 1,
+        "raw": "A^0 x^5 w Δ L 7^4 r^5 3^4 H 2 6 8^5 8^2 3^3 5^3 x^5 t^2 r^3 6^1 2",
+        "homophonic": "ELAITRESADELOSTATODIMILANOSIPUO",
+        "syllabary": "ELAITRESADELOSTATODIMILANOSIPUO"
+      },
+      {
+        "line": 2,
+        "raw": "2 7^5 5^5 w 3^3 7^4 φ ψ 6^4 3^3 8^5 F Γ 3 g^4 y 3^2 w c N_4 r^4 2^2 x^3 N_15 F x^3 N_20 5^3 α r^1 3 3^2 D Z",
+        "homophonic": "ORAMAIDIREEPPEDITAUAUENDOIL [N_4] SECOLI [N_15] LI [N_20] MISUADON",
+        "syllabary": "ORAMAIDIREEPPEDITAPERUAUENDOIL [N_4] SECOLI [N_15] PERLI [N_20] MICHESUADOCHENE"
+      },
+      {
+        "line": 3,
+        "raw": "S^4 6 8^2 3 n H 2 6^2 Ω 7^5 8^4 Δ L 8^5 7^4 x^5 w Δ L 7^4 r^5 3^4 c 7^4 3 5^4 3^3 t^5 6^2 x^3 F 3 c 2^1 t^3 w 2 w y 8^4 y 3^2",
+        "homophonic": "MESTOALLOPOTRATETTARELAITRESADELREAMEDINAPOLIALCUNIIOINTENDO",
+        "syllabary": "QUESTOALLOPOTRATETTARELAITRESADELREAMEDINAPOLIPERALCUNIIOINTENDO"
+      },
+      {
+        "line": 4,
+        "raw": "3^3 2^2 x^2 7^2 D 2 c D T^m y^3 6^4 r^5 x^3 3^2 y 8^3 3^3 2^4 d x^4 r^4 y 3^2 t^4 r^1 8^5 5^5 x^2 7^2 7^3 2^4 d 2^5 7^4",
+        "homophonic": "DICOLOROOLFIPESALIDONTIDICERLESENDONESUTAMALORORICERCARE",
+        "syllabary": "DICOLOROCHEOLCHENOFIPESALIDONTIDICERLESENDONESUTAMALORORICERCARE"
+      },
+      {
+        "line": 5,
+        "raw": "Z 3 r^2 c 3^3 3^3 r^4 w 5^4 r^3 x^3 N_22 D M 6^5 7^4 7^5 4^3 2 t^4 g^2 x^4 D g^2 δ x^3 t^2 y^5 7^4 p t^5 6 6^4 r^5",
+        "homophonic": "NASOLDIDISEIMESILI [N_22] APARERAGIONEUOLEUOGLINOFAREUNASPESA",
+        "syllabary": "NEASOLDIDISEIMESILI [N_22] CHECHEPARERAGIONEUOLECHEUOGLINOFAREUNASPESA"
+      },
+      {
+        "line": 6,
+        "raw": "8^5 x^4 T^~ y^5 7^4 S^5 c 0 f 7^1 0 8^2 A^0 x^2 φ ψ φ d 2^3 8^2 3^4 c 7^4 y^3 y 3^5 g^5 y 8^3 Γ φ 7^3 r^3 Ω 7^2 g^5 g^5 3 Z^3 t^5 6 2^2 A^0",
+        "homophonic": "TALEEFAREMALTRUTTOELOEPERCITODELREFINDAUANTIUERISITROUAUAABINASCOE",
+        "syllabary": "TALEEFAREQUALCONGRUCONTOELOEPERCITODELREFINDAUANTIUERISITROUAUAABINASCOE"
+      },
+      {
+        "line": 7,
+        "raw": "A^0 D g^2 6 Ω 7^4 r^3 δ t^2 7^3 φ g^4 d 7^5 n H 2 α x^5 2^2 6^3 3 3^4 H 3 x^4 0 8^4 7^5 3 c 3^1 2^5 3^3 5^3 x^5 t^2 φ r^1 8^2 y^5 0 8^2",
+        "homophonic": "EUOSTRESIGNORIEUERRALLOLACOPIADELALETTERAALDUCADIMILANOESUTOFATTO",
+        "syllabary": "ECHEUOSTRESIGNORIEUERRALLOCHELACOPIADELALECONTERAALDUCADIMILANOESUTOFACONTO"
+      },
+      {
+        "line": 8,
+        "raw": "p y 6^5 d 8^3 8^2 5^2 c 8^2 3^4 Z^2 x^4 F r^4 x^1 w M x^2 g^2 δ x^3 3 3 0 H φ L 8^5 7^4 w 2 5^3 α r^1 3 3^2 D x^1 w",
+        "homophonic": "UNPARTITOMOLTODEBOLESELUIALOUOGLIAATLETTAREIOMISUADOLUI",
+        "syllabary": "UNPARTITOMOLTODEBOLEPERSELUICHELOUOGLIAACONLETTAREIOMICHESUADOCHELUI"
+      },
+      {
+        "line": 9,
+        "raw": "y^5 2^3 c 5^4 y 8^4 Γ 3 Z^3 3 3 7^4 6 8^5 7^4 L 7^3 4^3 2 t^4 α p y 2^5 6 8^4 x^2 D w 2 Γ 2 x^4 0 8^2 S^5 x^4 6 0 7^3 g^4 p t^2 Γ 2 5^2 3^3 c^n 8^2",
+        "homophonic": "FACILMENTEUABIAARESTARETRIGIONEUNCASTELOIOUOLETTOMALESTRIUEUNOUOMODITO",
+        "syllabary": "FACILMENTEUABIAARESTARETRIGIONECHEUNCASTELOCHEIOUOLECONTOQUALESCONRIUEUNOUOMODITO"
+      },
+      {
+        "line": 10,
+        "raw": "S^4 M 6^5 2^4 3^4 7^3 5^5 7^4 STOP",
+        "homophonic": "MEAPACEDERIMARE [STOP] ",
+        "syllabary": "QUECHEPACEDERIMARE [STOP] "
+      }
+    ],
+    "F4_674bis_v": [
+      {
+        "line": 1,
+        "raw": "3^3 g^5 y 8^3 φ 7^3 6^5 6 r^2 7^2 y S^3 2^3 d 2^5 2^3 y S^5 y 8^5 2^5 g^5 H w F φ r^1 8^2 3 g^3 r^5 8^2 α 2^4 d 8^2 D g^3 φ 7^5",
+        "homophonic": "DIUANTIERIPASSORONMICIRCACINMANTACAUALIESUTOAUISATOCERTOUIERA",
+        "syllabary": "DIUANTIERIPASSORONQUICIRCACINQUANTACAUALIPERESUTOAUISATOCHECERTOCHEUIERA"
+      },
+      {
+        "line": 2,
+        "raw": "w c 3^1 2^5 3^3 δ Γ φ c d 7^3 3 D r^4 t^4 3 y 3^5 g^5 3 H 3 g^2 c 8^5 3^3 f 7^5 y 2^3 3 F 3^4 y^3 t^2 3 c L 7^4 r^4 y 8^4 M 6^2 6 r^1 8^2",
+        "homophonic": "ILDUCADIGUELRRIASENEANDAUAALAUOLTADIRANCIADEFINOALTRESENTEAPOSSUTO",
+        "syllabary": "ILDUCADIGUELRRIACHESENEANDAUAALAUOLTADIGRANCIAPERDEFINOALTRESENTECHEPOSSUTO"
+      },
+      {
+        "line": 3,
+        "raw": "w y 8^4 y 3^4 7^4 x^5 2^5 g^5 r^5 6^5 d 8^3 2^1 x^5 7^4 STOP",
+        "homophonic": "INTENDERELACAUASAPARTICULARE [STOP] ",
+        "syllabary": "INTENDERELACAUASAPARTICULARE [STOP] "
+      },
+      {
+        "line": 4,
+        "raw": "3^3 p t^2 3 5^3 2^2 3^3 2^5 Δ 6^2 3^5 8^4 Γ w φ d r^4 7^5 3^2 t^3 6^2 F 3^5 t^2 8^3 8^3 3",
+        "homophonic": "DIUNOAMICODICAPODATEUIERSERADONIPODANOTITIA",
+        "syllabary": "DIUNOAMICODICAPODATEUIERSERADONIPOPERDANOTITIA"
+      },
+      {
+        "line": 5,
+        "raw": "D x^2 3 0 H 2 d 3^2 φ 7^5 2^2 y 0 x^1 r^2 Ω 7^5 N_4 F x^3 N_20 F D x^3 6 6^5 δ t^2 x^3 c^n 3^2 0 8^2 3 x^3 2^3 α 3 y 3^5 d r^3",
+        "homophonic": "LOATLORDOERACONTLUSOTRA [N_4] LI [N_20] LISPAGNOLIDOTTOALICIANDARSI",
+        "syllabary": "CHELOACONLORDOERACONCONLUSOTRA [N_4] PERLI [N_20] PERCHELISPAGNOLIDOCONTOALICICHEANDARSI"
+      },
+      {
+        "line": 6,
+        "raw": "3 7^3 p t^3 7^4 D x^3 N_20 r^4 t^4 φ 7^5 t^2 6^5 d 8^3 8^3 7^3 8^3 7^5 y 3^2 r^3 F D w c 2^5 Δ 6^2 3^4 c N_4 r^4 t^4 3 y 3^5 g^5 3 H 3 g^2 0 8^5",
+        "homophonic": "ARIUNIRELI [N_20] SENEERANOPARTITIRITIRANDOSIILCAPODEL [N_4] SENEANDAUAALAUOTTA",
+        "syllabary": "ARIUNIRECHELI [N_20] SENEERANOPARTITIRITIRANDOSIPERCHEILCAPODEL [N_4] SENEANDAUAALAUOCONTA"
+      },
+      {
+        "line": 7,
+        "raw": "3^3 x^2 3^3 F w y 3 c Ω 7^4 6 0 7^3 g^4 D x^2 2 7^5 8^2 7^4 3^4 c N_2 F w 2 M 6^5 d 8^3 5^2 3^3 S^3 α g^4 d r^2 w c N_4",
+        "homophonic": "DILODIINALTRESTRIUELOORATOREDEL [N_2] IOAPARTIMODIMIUERSOIL [N_4] ",
+        "syllabary": "DILODIPERINALTRESCONRIUECHELOORATOREDEL [N_2] PERIOCHEPARTIMODIQUICHEUERSOIL [N_4] "
+      },
+      {
+        "line": 8,
+        "raw": "T^~ r^5 g^2 c^n 3^2 0 8^2 α y g^4 H w 7^4 α w 2 x^2 7^4 6 6^4 0 8^2 3 H 2 6^5 d x^5 7^4 D r^3 y^5",
+        "homophonic": "ESAUODOTTONUELIREIOLORESPETTOALOPARLARESIFA",
+        "syllabary": "ESAUODOCONTOCHENUELIRECHEIOLORESPECONTOALOPARLARECHESIFA"
+      }
+    ]
+  },
+  "elapsed_sec": 823.4
+}

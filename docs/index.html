@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>The Marignano Dispatch (1515) — Independent Blind C++20 Benchmark of ASF MAP CXXXVII doc. 666</title>
+<meta name="description" content="Independent 100% blind C++20 replication benchmark of Francesco Pandolfini's four-folio 1515 Medici cipher dispatch from five days before the Battle of Marignano (Catalogue #2393)."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --paper: #FAF8F4;
+    --paper-alt: #F3EFE7;
+    --surface: #FFFFFF;
+    --ink: #1A1815;
+    --ink-soft: #4A453E;
+    --muted: #787168;
+    --rule: #E4DDD0;
+    --rule-strong: #CEC4B3;
+    --crimson: #9B2C2C;
+    --crimson-soft: #FBF1F0;
+    --crimson-mid: #D4A19E;
+    --forest: #245C46;
+    --forest-soft: #EEF6F2;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Subtle top reading progress bar */
+  #progress {
+    position: fixed; top: 0; left: 0; height: 2.5px; width: 0%;
+    background: var(--crimson); z-index: 200; transition: width .08s linear;
+  }
+
+  /* Minimal sticky editorial navigation */
+  nav.site-nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(250, 248, 244, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--sans);
+  }
+  .nav-inner {
+    max-width: 1220px; margin: 0 auto; padding: 11px 28px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .nav-brand {
+    font-size: 12.5px; font-weight: 600; letter-spacing: .06em;
+    text-transform: uppercase; color: var(--ink); text-decoration: none;
+  }
+  .nav-brand span { color: var(--crimson); }
+  .nav-links { display: flex; gap: 22px; flex-wrap: wrap; }
+  .nav-links a {
+    font-size: 13px; color: var(--ink-soft); text-decoration: none; font-weight: 500;
+    transition: color .15s;
+  }
+  .nav-links a:hover { color: var(--crimson); }
+
+  /* Layout containers: narrow editorial measure vs wide interactive workstation */
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .wide  { max-width: 1220px; margin: 0 auto; padding: 0 28px; }
+
+  /* Masthead / Hero */
+  header.article-head {
+    padding: 64px 0 36px;
+    text-align: left;
+  }
+  .kicker {
+    font-family: var(--sans); font-size: 12px; font-weight: 600;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--crimson);
+    margin-bottom: 16px;
+  }
+  header.article-head h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(34px, 4.6vw, 52px);
+    line-height: 1.12; letter-spacing: -.018em;
+    margin: 0 0 20px; color: var(--ink);
+  }
+  .deck {
+    font-family: var(--serif); font-size: 21px; line-height: 1.55;
+    color: var(--ink-soft); margin: 0 0 28px; font-weight: 400;
+  }
+  .byline {
+    font-family: var(--sans); font-size: 13px; color: var(--muted);
+    border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+    padding: 13px 0; display: flex; flex-wrap: wrap; gap: 8px 24px;
+    justify-content: space-between;
+  }
+  .byline a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  .byline a:hover { color: var(--crimson); }
+
+  /* Hero artifact plate — clean, unencumbered, museum-style */
+  .hero-plate {
+    margin: 34px auto 48px;
+    max-width: 1080px;
+    padding: 0 28px;
+  }
+  .plate-frame {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    padding: 16px;
+    box-shadow: 0 2px 18px rgba(26, 24, 21, 0.045);
+  }
+  .plate-frame img {
+    width: 100%; display: block; border: 1px solid #DDD4C3;
+  }
+  .plate-caption {
+    font-family: var(--sans); font-size: 13px; line-height: 1.55;
+    color: var(--ink-soft); margin-top: 14px;
+    display: grid; grid-template-columns: 1.6fr 1fr; gap: 20px; align-items: start;
+  }
+  @media (max-width: 780px) { .plate-caption { grid-template-columns: 1fr; } }
+  .plate-caption strong { color: var(--ink); }
+  .plate-meta { font-size: 12px; color: var(--muted); text-align: right; }
+  @media (max-width: 780px) { .plate-meta { text-align: left; } }
+
+  /* Quiet inline stat ribbon (editorial hairline style, NOT SaaS KPI boxes) */
+  .fact-strip {
+    max-width: 1080px; margin: 0 auto 56px; padding: 0 28px;
+  }
+  .fact-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule);
+  }
+  @media (max-width: 760px) { .fact-grid { grid-template-columns: repeat(2, 1fr); } }
+  .fact-item {
+    padding: 18px 18px 18px 0;
+    border-right: 1px solid var(--rule);
+  }
+  .fact-item:not(:first-child) { padding-left: 20px; }
+  .fact-item:last-child { border-right: none; }
+  .fact-num {
+    font-family: var(--serif); font-size: 30px; font-weight: 600;
+    line-height: 1.1; color: var(--ink); font-variant-numeric: tabular-nums;
+  }
+  .fact-num span { color: var(--crimson); }
+  .fact-lbl {
+    font-family: var(--sans); font-size: 12px; color: var(--muted);
+    margin-top: 5px; line-height: 1.4;
+  }
+
+  /* Section headings */
+  section { padding: 48px 0; }
+  section.tinted { background: var(--paper-alt); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .sec-num {
+    font-family: var(--sans); font-size: 11.5px; font-weight: 600;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--crimson);
+    margin-bottom: 8px;
+  }
+  h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(26px, 3vw, 34px); line-height: 1.2;
+    margin: 0 0 18px; color: var(--ink);
+  }
+  h3 {
+    font-family: var(--sans); font-size: 14px; font-weight: 700;
+    letter-spacing: .04em; text-transform: uppercase; color: var(--ink);
+    margin: 28px 0 10px;
+  }
+  .prose p { margin: 0 0 20px; }
+  .prose p.lead::first-letter {
+    font-size: 56px; float: left; line-height: .84;
+    padding: 4px 10px 0 0; font-weight: 500; color: var(--crimson);
+  }
+
+  /* Quiet callout / caveat note (editorial marginalia style) */
+  .editorial-note {
+    border-left: 2.5px solid var(--crimson);
+    background: var(--surface);
+    padding: 18px 22px;
+    margin: 28px 0;
+    font-family: var(--sans); font-size: 14px; line-height: 1.62; color: var(--ink-soft);
+  }
+  .editorial-note strong { color: var(--ink); }
+
+  /* Interactive Phrase Breakdown Strip */
+  .phrase-explorer {
+    background: var(--surface); border: 1px solid var(--rule);
+    padding: 24px 28px; margin: 32px 0;
+  }
+  .phrase-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .ptab {
+    font-family: var(--sans); font-size: 12.5px; font-weight: 500;
+    background: transparent; color: var(--ink-soft);
+    border: 1px solid var(--rule-strong); padding: 6px 13px; border-radius: 3px;
+    cursor: pointer; transition: all .15s;
+  }
+  .ptab:hover { border-color: var(--ink); color: var(--ink); }
+  .ptab.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .phrase-meta { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin-bottom: 14px; }
+  .phrase-tokens { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .ptok {
+    border: 1px solid var(--rule); background: var(--paper);
+    padding: 8px 12px; min-width: 68px; text-align: center;
+    transition: border-color .15s, transform .15s;
+  }
+  .ptok:hover { border-color: var(--crimson); transform: translateY(-1px); }
+  .ptok-g { display: block; font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--crimson); }
+  .ptok-p { display: block; font-family: var(--sans); font-size: 13.5px; font-weight: 700; color: var(--ink); margin-top: 2px; }
+  .ptok-r { display: block; font-family: var(--sans); font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+  .phrase-en { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--ink); }
+
+  /* =========================================================
+     DIGITAL HUMANITIES SIDE-BY-SIDE MANUSCRIPT WORKSPACE
+     ========================================================= */
+  .viewer-shell {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    box-shadow: 0 2px 24px rgba(26, 24, 21, 0.05);
+  }
+  .viewer-topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px;
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper-alt);
+    font-family: var(--sans);
+  }
+  .folio-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+  .ftab {
+    background: transparent; border: 1px solid transparent;
+    padding: 7px 14px; cursor: pointer; text-align: left;
+    border-radius: 3px; transition: all .15s;
+  }
+  .ftab:hover { background: rgba(26,24,21,.05); }
+  .ftab.active {
+    background: var(--surface); border-color: var(--rule-strong);
+    box-shadow: 0 1px 3px rgba(0,0,0,.05);
+  }
+  .ftab-num { display: block; font-size: 13px; font-weight: 700; color: var(--ink); }
+  .ftab-sub { display: block; font-size: 11px; color: var(--muted); }
+  .mode-switch { display: flex; border: 1px solid var(--rule-strong); border-radius: 3px; overflow: hidden; }
+  .mbtn {
+    font-family: var(--sans); font-size: 12.5px; font-weight: 500;
+    background: var(--surface); color: var(--ink-soft);
+    border: none; border-right: 1px solid var(--rule);
+    padding: 7px 13px; cursor: pointer;
+  }
+  .mbtn:last-child { border-right: none; }
+  .mbtn.active { background: var(--ink); color: var(--paper); }
+
+  .viewer-split {
+    display: grid; grid-template-columns: 1.02fr 1fr; min-height: 700px;
+  }
+  @media (max-width: 960px) { .viewer-split { grid-template-columns: 1fr; } }
+
+  /* Left: Zoomable Manuscript Facsimile Pane */
+  .scan-pane {
+    background: #23201C;
+    border-right: 1px solid var(--rule);
+    display: flex; flex-direction: column;
+    position: relative;
+  }
+  .scan-toolbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 9px 14px; background: #1B1815; color: #D6CFC3;
+    font-family: var(--sans); font-size: 12px; gap: 10px;
+  }
+  .scan-tools { display: flex; gap: 6px; align-items: center; }
+  .stbtn {
+    background: #2E2A24; color: #EAE4D9; border: 1px solid #443E35;
+    padding: 4px 9px; border-radius: 3px; font-size: 12px; cursor: pointer;
+    font-family: var(--sans);
+  }
+  .stbtn:hover { background: #3D3830; }
+  .stbtn.active { background: var(--crimson); border-color: var(--crimson); color: #fff; }
+  .scan-stage {
+    flex: 1; overflow: hidden; position: relative; cursor: grab;
+    min-height: 580px; display: flex; align-items: center; justify-content: center;
+  }
+  .scan-stage:active { cursor: grabbing; }
+  .scan-stage img {
+    max-width: 96%; max-height: 660px; user-select: none; -webkit-user-drag: none;
+    transform-origin: center center; transition: filter .2s;
+    box-shadow: 0 8px 32px rgba(0,0,0,.45);
+  }
+  .scan-stage img.ink-boost { filter: contrast(1.38) brightness(1.04) sepia(0.15); }
+  .scan-foot {
+    padding: 8px 14px; background: #1B1815; color: #A69E91;
+    font-family: var(--sans); font-size: 11.5px;
+    display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+  .scan-foot a { color: #E8DFD0; text-underline-offset: 2px; }
+
+  /* Right: Scholarly Reading & Raw Inspection Pane */
+  .text-pane {
+    padding: 28px 32px; overflow-y: auto; max-height: 750px;
+    background: var(--surface);
+  }
+  .folio-heading { margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+  .folio-ref { font-family: var(--sans); font-size: 11.5px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--crimson); }
+  .folio-title { font-family: var(--serif); font-size: 22px; font-weight: 500; line-height: 1.28; margin: 5px 0 6px; }
+  .folio-sum { font-family: var(--sans); font-size: 12.5px; color: var(--muted); }
+
+  .clr-block, .enc-block {
+    margin-bottom: 18px; font-size: 16.5px; line-height: 1.68;
+  }
+  .clr-block { color: var(--ink-soft); padding-left: 14px; border-left: 2px solid var(--rule-strong); }
+  .enc-block { color: var(--ink); padding: 12px 16px; border-left: 3px solid var(--crimson); background: var(--crimson-soft); }
+  .clr-tag, .enc-tag {
+    display: block; font-family: var(--sans); font-size: 10.5px; font-weight: 700;
+    letter-spacing: .09em; text-transform: uppercase; margin-bottom: 4px;
+  }
+  .clr-tag { color: var(--muted); }
+  .enc-tag { color: var(--crimson); }
+  .nom {
+    background: rgba(155, 44, 44, 0.10); border-bottom: 1px solid rgba(155, 44, 44, 0.35);
+    padding: 0 3px; border-radius: 2px; font-weight: 600; cursor: help;
+  }
+  .nom-code { font-family: var(--mono); font-size: 10px; color: var(--crimson); margin-left: 2px; }
+  .unc { border-bottom: 1px dotted var(--muted); color: var(--ink-soft); cursor: help; }
+  .caret-ins { background: var(--forest-soft); border-bottom: 1px solid var(--forest); padding: 0 3px; }
+
+  /* Raw line-by-line C++20 inspection table */
+  .raw-intro {
+    font-family: var(--sans); font-size: 12.5px; color: var(--ink-soft);
+    background: var(--paper-alt); padding: 10px 14px; margin-bottom: 16px; border-left: 2px solid var(--ink);
+  }
+  .raw-row {
+    border-bottom: 1px solid var(--rule); padding: 10px 0;
+    font-family: var(--mono); font-size: 11.5px; line-height: 1.55; word-break: break-all;
+  }
+  .raw-lno { font-weight: 700; color: var(--crimson); margin-right: 8px; }
+  .raw-glyphs { color: var(--muted); display: block; margin-bottom: 3px; }
+  .raw-hom { color: var(--ink); display: block; }
+  .raw-syl { color: var(--forest); display: block; }
+
+  /* Interactive 15x5 Syllabary Matrix */
+  .matrix-wrap {
+    display: grid; grid-template-columns: 1.45fr 0.85fr; gap: 28px; align-items: start;
+    margin-top: 24px;
+  }
+  @media (max-width: 960px) { .matrix-wrap { grid-template-columns: 1fr; } }
+  .cv-table {
+    width: 100%; border-collapse: collapse; background: var(--surface);
+    border: 1px solid var(--rule); font-family: var(--sans);
+  }
+  .cv-table th, .cv-table td { border: 1px solid var(--rule); padding: 6px 8px; text-align: center; }
+  .cv-table thead th {
+    background: var(--paper-alt); font-size: 12px; font-weight: 700; color: var(--ink);
+    padding: 10px 8px;
+  }
+  .cv-table thead th small { display: block; font-weight: 400; color: var(--muted); font-size: 10.5px; }
+  .cv-rowhdr {
+    text-align: left !important; background: var(--paper-alt); white-space: nowrap;
+    padding: 6px 10px !important; font-size: 12.5px;
+  }
+  .cv-rowhdr code { font-family: var(--mono); color: var(--crimson); font-weight: 700; font-size: 13px; }
+  .cv-cons { font-weight: 700; color: var(--ink); margin-left: 6px; }
+  .cv-blind { float: right; font-family: var(--mono); font-size: 10px; color: var(--muted); font-weight: 400; }
+  .cv-cell { cursor: pointer; transition: background .12s; }
+  .cv-cell:hover, .cv-cell.selected { background: var(--crimson-soft); outline: 1.5px solid var(--crimson); }
+  .cv-cell.no-ex { opacity: .52; }
+  .cv-g { display: block; font-family: var(--mono); font-size: 11px; color: var(--muted); }
+  .cv-v { display: block; font-size: 13px; font-weight: 700; color: var(--ink); }
+
+  .inspector-card {
+    background: var(--surface); border: 1px solid var(--rule); padding: 22px 24px;
+    font-family: var(--sans); position: sticky; top: 72px;
+  }
+  .insp-glyph { font-family: var(--mono); font-size: 32px; font-weight: 700; color: var(--crimson); line-height: 1; }
+  .insp-val { font-family: var(--serif); font-size: 28px; font-weight: 600; color: var(--ink); margin-left: 12px; }
+  .insp-meta { font-size: 13px; color: var(--ink-soft); margin: 12px 0 18px; line-height: 1.55; }
+  .mini-list { border-top: 1px solid var(--rule); padding-top: 14px; font-size: 13px; color: var(--ink-soft); line-height: 1.6; }
+  .mini-list dt { font-weight: 700; color: var(--ink); margin-top: 10px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+  .mini-list dd { margin: 3px 0 0; }
+  .mini-list code { font-family: var(--mono); font-size: 12px; color: var(--crimson); background: var(--paper-alt); padding: 1px 4px; border-radius: 2px; }
+
+  /* Clean Tufte Charts & Data Tables */
+  .stats-split {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 36px; margin: 28px 0 36px;
+  }
+  @media (max-width: 860px) { .stats-split { grid-template-columns: 1fr; } }
+  .chart-panel {
+    background: var(--surface); border: 1px solid var(--rule); padding: 24px 26px;
+    font-family: var(--sans);
+  }
+  .chart-title { font-size: 15px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
+  .chart-sub { font-size: 12.5px; color: var(--muted); margin: 0 0 20px; line-height: 1.5; }
+
+  .lrow { margin-bottom: 18px; }
+  .lrow:last-child { margin-bottom: 0; }
+  .lrow-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 5px; }
+  .lname { color: var(--ink-soft); font-weight: 500; }
+  .lname.is-win { color: var(--ink); font-weight: 700; }
+  .lstat { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .lstat strong { color: var(--ink); }
+  .ltrack { height: 10px; background: var(--paper-alt); overflow: hidden; }
+  .lfill { height: 100%; }
+  .bar-win { background: var(--crimson); }
+  .bar-ctrl { background: #B8AFA1; }
+  .lprev { font-size: 11px; margin-top: 4px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .lprev code { font-family: var(--mono); font-size: 10.5px; color: var(--ink-soft); }
+  .ltag.is-win { color: var(--crimson); font-weight: 600; }
+
+  /* 50-Null Strip Plot */
+  .null-row { margin-bottom: 24px; }
+  .null-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 8px; }
+  .null-axis {
+    position: relative; height: 42px; background: var(--paper-alt);
+    border-top: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong);
+  }
+  .null-cluster {
+    position: absolute; top: 9px; height: 22px;
+    background: rgba(120, 113, 104, 0.25); border: 1px solid #787168;
+  }
+  .null-mean { position: absolute; top: 6px; height: 28px; width: 2px; background: #4A453E; }
+  .real-marker {
+    position: absolute; top: 4px; height: 32px; width: 3.5px; background: var(--crimson);
+  }
+  .null-legend {
+    display: flex; justify-content: space-between; font-family: var(--mono);
+    font-size: 11px; color: var(--muted); margin-top: 6px;
+  }
+  .null-legend strong { color: var(--crimson); }
+
+  /* Academic Table */
+  table.data-table {
+    width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 13px;
+    background: var(--surface); border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink);
+  }
+  table.data-table th, table.data-table td {
+    padding: 10px 12px; border-bottom: 1px solid var(--rule); text-align: left;
+  }
+  table.data-table th {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .06em;
+    color: var(--muted); font-weight: 600; background: var(--paper-alt);
+  }
+  table.data-table td.num, table.data-table th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  table.data-table td.strong { font-weight: 700; color: var(--crimson); }
+  table.data-table td.muted { color: var(--muted); }
+
+  footer {
+    border-top: 1px solid var(--rule); padding: 40px 0 64px;
+    font-family: var(--sans); font-size: 13px; color: var(--muted);
+  }
+  footer a { color: var(--ink); text-underline-offset: 2px; }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#"><span>#2393</span> &middot; Marignano 1515</a>
+    <div class="nav-links">
+      <a href="#story">The Dispatch</a>
+      <a href="#manuscript">Manuscript Viewer</a>
+      <a href="#cipher">Cipher System</a>
+      <a href="#verification">Verification</a>
+      <a href="#caveats">Scope &amp; Caveats</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="article-head">
+    <div class="prose">
+      <div class="kicker">Archivio di Stato di Firenze &middot; MAP CXXXVII, doc. 666 &middot; Catalogue #2393 &middot; Independent Blind Benchmark</div>
+      <h1>Five Days Before Marignano: Blind-Replicating a 1515 Medici War Cipher</h1>
+      <p class="deck">
+        On September 8, 1515, Florentine ambassador Francesco Pandolfini sealed a four-page intelligence dispatch to Lorenzo de' Medici and handed it to a courier nicknamed <em>"il Diavolaccio."</em> Using our C++20 engine <strong>CodeBreaker v2</strong>, we independently decrypted all 49 cipher lines 100% blind from pixels alone — benchmarking directly against WAINUT's key-assisted reading and George Lasry's CTTS blind solution.
+      </p>
+      <div class="byline">
+        <span><strong>Dates:</strong> 6 &amp; 8 September 1515 (Vercelli) &middot; <strong>Method:</strong> 100% blind C++20 parallel tempering</span>
+        <span>
+          <a href="https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=666&c=" target="_blank" rel="noopener">Florence Archive Record</a>
+          &nbsp;&middot;&nbsp;
+          <a class="repo-link" href="#reproduce">Source &amp; Reproduction</a>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <figure class="hero-plate">
+    <div class="plate-frame">
+      <img src="assets/p4_postscript.jpg" alt="Folio 4 breaking-news cipher postscript beginning Suggellando la presente ho havuto lettere"/>
+      <figcaption class="plate-caption">
+        <div>
+          <strong>Folio 4 (c. 674 <em>bis</em> v) — Breaking-news postscript.</strong> Pandolfini begins in plain ink — <em>"Suggellando la pr[esen]te ho havuto l[ette]re"</em> ("While sealing this letter, I received letters…") — then drops straight into five lines of cipher reporting that the Swiss were withdrawing, <strong>King Francis I's army was marching toward Lodi</strong>, and that neither he nor Pope Leo X's ambassador dared approach the King <strong>without a safe-conduct</strong>. Five days later, the Swiss ambushed Francis I on that exact road to Lodi at the Battle of Marignano.
+        </div>
+        <div class="plate-meta">
+          ASF MAP CXXXVII, doc. 666, image A0001466<br>
+          MiC &mdash; Archivio di Stato di Firenze (non-commercial study)
+        </div>
+      </figcaption>
+    </div>
+  </figure>
+
+  <div class="fact-strip">
+    <div class="fact-grid">
+      <div class="fact-item">
+        <div class="fact-num">Z = <span>44.9</span></div>
+        <div class="fact-lbl">Beats 50/50 strict 1.00&times; matched-budget item-level nulls (p = 0.0196)</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-num"><span>10 / 10</span></div>
+        <div class="fact-lbl">Zero-refit cross-folio transfers pass (Sept 6 &harr; Sept 8, all p = 0.0196)</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-num">+<span>1,061</span> b</div>
+        <div class="fact-lbl">Italian margin over French, Latin &amp; English controls (65.0% dict coverage)</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-num"><span>92.5%</span></div>
+        <div class="fact-lbl">711/769 exact unmodified key words (728/769 = 94.7% readable across 49 lines)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 1: THE STORY -->
+  <section id="story">
+    <div class="prose">
+      <div class="sec-num">I &middot; The Historical Context</div>
+      <h2>The Phantom Peace Before the Bloodiest Battle of the Renaissance</h2>
+      <p class="lead">
+        In early September 1515, King Francis I of France crossed the Alps to seize the Duchy of Milan from Massimiliano Sforza and his Swiss defenders. Holed up in Vercelli alongside Pope Leo X's nuncio (Ludovico di Canossa), Florentine ambassador <strong>Francesco Pandolfini</strong> sent an urgent cipher copy of his report directly to <strong>Lorenzo de' Medici</strong> — Captain-General of Florence's army and future dedicatee of Machiavelli's <em>The Prince</em>.
+      </p>
+      <p>
+        Standard printed editions of Pandolfini's correspondence (Desjardins &amp; Canestrini, 1861) omitted this letter, leaving its four folios in the State Archive of Florence unglossed. First solved on <code>cyphersolver.com</code> in November 2026 — key-assisted by WAINUT (PR <code>#504</code>) and independently blind in CTTS by George Lasry (PR <code>#986</code>) — the dispatch makes an ideal zero-leakage ground-truth benchmark for our C++20 solver. When CodeBreaker v2 broke all four folios independently from manuscript pixels alone, a remarkable real-time thriller emerged:
+      </p>
+      <p>
+        On <strong>6 September</strong> (Folios 1–2), Pandolfini reports Marshal Gian Giacomo Trivulzio's failed advance to Milan's <em>Porta Ticinese</em>, Francis I's anger at Buffalora over broken Milanese promises of food supplies, and the secret French buy-out terms offered to Sforza — an estate of 30,000–40,000 francs, 100 lances, and <em>"una moglie di sangue regio"</em> (<strong>a wife of royal blood</strong>). On <strong>8 September</strong> (Folios 3–4), believing the 1-million-crown Treaty of Gallarate had ended the war, Pandolfini warns that Francis I could invade the <strong>Kingdom of Naples that very year</strong>, predicts Sforza will end up <em>"a prisoner in a castle"</em> (which came true weeks later in Castello Sforzesco), spots the <strong>Duke of Guelders</strong> slipping past Vercelli with 50 horsemen, and dispatches the courier <strong>"il Diavolaccio"</strong> via Turin and Genoa — just five days before hardline Swiss cantons tore up the treaty and struck Francis I at <strong>Marignano</strong>.
+      </p>
+
+      <div class="phrase-explorer">
+        <div class="sec-num" style="margin-bottom:6px">Interactive Decode Walkthrough</div>
+        <div class="phrase-tabs" id="phrase-tabs"></div>
+        <div class="phrase-meta" id="phrase-meta"></div>
+        <div class="phrase-tokens" id="phrase-tokens"></div>
+        <div class="phrase-en" id="phrase-en"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: DIGITAL HUMANITIES MANUSCRIPT WORKSPACE -->
+  <section id="manuscript" class="tinted">
+    <div class="wide">
+      <div class="prose" style="margin:0 0 24px;padding:0;max-width:760px">
+        <div class="sec-num">II &middot; Interactive Four-Folio Edition</div>
+        <h2>Inspect the Original 1515 Manuscript Side by Side</h2>
+        <p style="margin-bottom:0;font-family:var(--sans);font-size:14.5px;color:var(--ink-soft)">
+          Drag to pan or use the zoom &amp; ink-contrast controls on the left. Switch between <strong>English</strong>, <strong>Diplomatic 1515 Italian</strong>, and the untouched <strong>Raw Blind C++20 Output</strong> on the right. Clear-text passages appear in gray; newly decrypted ciphertext is marked with a crimson border.
+        </p>
+      </div>
+
+      <div class="viewer-shell">
+        <div class="viewer-topbar">
+          <div class="folio-tabs"><button class="ftab active" data-fid="F1_674r" onclick="selectFolio('F1_674r', this)"><span class="ftab-num">Folio 1</span><span class="ftab-sub">c. 674r</span></button><button class="ftab " data-fid="F2_674v" onclick="selectFolio('F2_674v', this)"><span class="ftab-num">Folio 2</span><span class="ftab-sub">c. 674v</span></button><button class="ftab " data-fid="F3_674bis_r" onclick="selectFolio('F3_674bis_r', this)"><span class="ftab-num">Folio 3</span><span class="ftab-sub">c. 674 bis r</span></button><button class="ftab " data-fid="F4_674bis_v" onclick="selectFolio('F4_674bis_v', this)"><span class="ftab-num">Folio 4</span><span class="ftab-sub">c. 674 bis v</span></button></div>
+          <div class="mode-switch">
+            <button class="mbtn active" data-mode="eng" onclick="setViewMode('eng', this)">English Reading</button>
+            <button class="mbtn" data-mode="dip" onclick="setViewMode('dip', this)">Diplomatic 1515 Italian</button>
+            <button class="mbtn" data-mode="raw" onclick="setViewMode('raw', this)">Raw Blind C++20</button>
+          </div>
+        </div>
+
+        <div class="viewer-split">
+          <div class="scan-pane">
+            <div class="scan-toolbar">
+              <span id="scan-label">Folio 1 &middot; c. 674r</span>
+              <div class="scan-tools">
+                <button class="stbtn" onclick="zoomScan(0.28)" title="Zoom in (+)">+</button>
+                <button class="stbtn" onclick="zoomScan(-0.28)" title="Zoom out (-)">&minus;</button>
+                <button class="stbtn" onclick="resetScan()" title="Reset view (0)">Reset</button>
+                <button class="stbtn" id="btn-boost" onclick="toggleBoost()">Ink Boost</button>
+              </div>
+            </div>
+            <div class="scan-stage" id="scan-stage">
+              <img id="scan-img" src="assets/2393_p1.jpg" alt="1515 Manuscript Scan"/>
+            </div>
+            <div class="scan-foot">
+              <span>Scroll or drag to inspect ink strokes</span>
+              <a id="scan-asf" href="https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133979" target="_blank" rel="noopener">Open native image at Archivio di Stato di Firenze &nearr;</a>
+            </div>
+          </div>
+
+          <div class="text-pane" id="text-pane"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CIPHER SYSTEM -->
+  <section id="cipher">
+    <div class="wide">
+      <div class="prose" style="margin:0 0 12px;padding:0;max-width:760px">
+        <div class="sec-num">III &middot; Cryptographic Architecture</div>
+        <h2>How Pandolfini's 1515 Reverse-Vowel Syllabary Works</h2>
+        <p style="font-size:17px">
+          Most glyphs on the manuscript pair a base consonant with a tiny superscript digit <code>1–5</code>. Without a key, CodeBreaker v2 decomposed each superscripted sign into <code>[BASE_S, ^SUP]</code> while keeping bare signs distinct — and automatically converged on <strong>exact reverse alphabetical vowel order</strong> (<code>^5 = A</code> down to <code>^1 = U</code>) across 15 consonant rows, achieving ~2:1 compression. Click any cell below to inspect verified words from the letter.
+        </p>
+      </div>
+
+      <div class="matrix-wrap">
+        <div style="overflow-x:auto">
+          <table class="cv-table">
+            <thead>
+              <tr>
+                <th style="text-align:left">Base &middot; Cons <small>blind hom/syl</small></th>
+                <th>^5 &rarr; A<small>241 hits</small></th>
+                <th>^4 &rarr; E<small>260 hits</small></th>
+                <th>^3 &rarr; I<small>250 hits</small></th>
+                <th>^2 &rarr; O<small>247 hits</small></th>
+                <th>^1 &rarr; U<small>55 hits</small></th>
+              </tr>
+            </thead>
+            <tbody><tr><th class="cv-rowhdr"><code>2</code> <span class="cv-cons">C</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">C/C</span></th><td class="cv-cell has-ex" data-glyph="2^5" data-syl="CA" data-ex="CAMPO" data-desc="sweeping 2" onclick="inspectCell(this)"><span class="cv-g">2<sup>5</sup></span><span class="cv-v">CA</span></td><td class="cv-cell has-ex" data-glyph="2^4" data-syl="CE" data-ex="PIACENZA" data-desc="sweeping 2" onclick="inspectCell(this)"><span class="cv-g">2<sup>4</sup></span><span class="cv-v">CE</span></td><td class="cv-cell has-ex" data-glyph="2^3" data-syl="CI" data-ex="CITTA" data-desc="sweeping 2" onclick="inspectCell(this)"><span class="cv-g">2<sup>3</sup></span><span class="cv-v">CI</span></td><td class="cv-cell has-ex" data-glyph="2^2" data-syl="CO" data-ex="LOCO" data-desc="sweeping 2" onclick="inspectCell(this)"><span class="cv-g">2<sup>2</sup></span><span class="cv-v">CO</span></td><td class="cv-cell has-ex" data-glyph="2^1" data-syl="CU" data-ex="ALCUNI" data-desc="sweeping 2" onclick="inspectCell(this)"><span class="cv-g">2<sup>1</sup></span><span class="cv-v">CU</span></td></tr><tr><th class="cv-rowhdr"><code>3</code> <span class="cv-cons">D</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">D/D</span></th><td class="cv-cell has-ex" data-glyph="3^5" data-syl="DA" data-ex="DA" data-desc="numeral 3" onclick="inspectCell(this)"><span class="cv-g">3<sup>5</sup></span><span class="cv-v">DA</span></td><td class="cv-cell has-ex" data-glyph="3^4" data-syl="DE" data-ex="DE" data-desc="numeral 3" onclick="inspectCell(this)"><span class="cv-g">3<sup>4</sup></span><span class="cv-v">DE</span></td><td class="cv-cell has-ex" data-glyph="3^3" data-syl="DI" data-ex="DI" data-desc="numeral 3" onclick="inspectCell(this)"><span class="cv-g">3<sup>3</sup></span><span class="cv-v">DI</span></td><td class="cv-cell has-ex" data-glyph="3^2" data-syl="DO" data-ex="ACORDO" data-desc="numeral 3" onclick="inspectCell(this)"><span class="cv-g">3<sup>2</sup></span><span class="cv-v">DO</span></td><td class="cv-cell has-ex" data-glyph="3^1" data-syl="DU" data-ex="DUCA" data-desc="numeral 3" onclick="inspectCell(this)"><span class="cv-g">3<sup>1</sup></span><span class="cv-v">DU</span></td></tr><tr><th class="cv-rowhdr"><code>4</code> <span class="cv-cons">G</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">G/G</span></th><td class="cv-cell has-ex" data-glyph="4^5" data-syl="GA" data-ex="GALLERA" data-desc="numeral 4" onclick="inspectCell(this)"><span class="cv-g">4<sup>5</sup></span><span class="cv-v">GA</span></td><td class="cv-cell has-ex" data-glyph="4^4" data-syl="GE" data-ex="GENERALE" data-desc="numeral 4" onclick="inspectCell(this)"><span class="cv-g">4<sup>4</sup></span><span class="cv-v">GE</span></td><td class="cv-cell has-ex" data-glyph="4^3" data-syl="GI" data-ex="GIANIACOMO" data-desc="numeral 4" onclick="inspectCell(this)"><span class="cv-g">4<sup>3</sup></span><span class="cv-v">GI</span></td><td class="cv-cell has-ex" data-glyph="4^2" data-syl="GO" data-ex="BORGO" data-desc="numeral 4" onclick="inspectCell(this)"><span class="cv-g">4<sup>2</sup></span><span class="cv-v">GO</span></td><td class="cv-cell has-ex" data-glyph="4^1" data-syl="GU" data-ex="GUERRA" data-desc="numeral 4" onclick="inspectCell(this)"><span class="cv-g">4<sup>1</sup></span><span class="cv-v">GU</span></td></tr><tr><th class="cv-rowhdr"><code>5</code> <span class="cv-cons">M</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">M/M</span></th><td class="cv-cell has-ex" data-glyph="5^5" data-syl="MA" data-ex="PARMA" data-desc="flat-top 5" onclick="inspectCell(this)"><span class="cv-g">5<sup>5</sup></span><span class="cv-v">MA</span></td><td class="cv-cell has-ex" data-glyph="5^4" data-syl="ME" data-ex="MEGLIO" data-desc="flat-top 5" onclick="inspectCell(this)"><span class="cv-g">5<sup>4</sup></span><span class="cv-v">ME</span></td><td class="cv-cell has-ex" data-glyph="5^3" data-syl="MI" data-ex="MILANO" data-desc="flat-top 5" onclick="inspectCell(this)"><span class="cv-g">5<sup>3</sup></span><span class="cv-v">MI</span></td><td class="cv-cell has-ex" data-glyph="5^2" data-syl="MO" data-ex="MOLTO" data-desc="flat-top 5" onclick="inspectCell(this)"><span class="cv-g">5<sup>2</sup></span><span class="cv-v">MO</span></td><td class="cv-cell has-ex" data-glyph="5^1" data-syl="MU" data-ex="MUTARE" data-desc="flat-top 5" onclick="inspectCell(this)"><span class="cv-g">5<sup>1</sup></span><span class="cv-v">MU</span></td></tr><tr><th class="cv-rowhdr"><code>6</code> <span class="cv-cons">P</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">P/P</span></th><td class="cv-cell has-ex" data-glyph="6^5" data-syl="PA" data-ex="PASSATO" data-desc="numeral 6" onclick="inspectCell(this)"><span class="cv-g">6<sup>5</sup></span><span class="cv-v">PA</span></td><td class="cv-cell has-ex" data-glyph="6^4" data-syl="PE" data-ex="PENSIONE" data-desc="numeral 6" onclick="inspectCell(this)"><span class="cv-g">6<sup>4</sup></span><span class="cv-v">PE</span></td><td class="cv-cell has-ex" data-glyph="6^3" data-syl="PI" data-ex="PIACENZA" data-desc="numeral 6" onclick="inspectCell(this)"><span class="cv-g">6<sup>3</sup></span><span class="cv-v">PI</span></td><td class="cv-cell has-ex" data-glyph="6^2" data-syl="PO" data-ex="POPULO" data-desc="numeral 6" onclick="inspectCell(this)"><span class="cv-g">6<sup>2</sup></span><span class="cv-v">PO</span></td><td class="cv-cell has-ex" data-glyph="6^1" data-syl="PU" data-ex="PUO" data-desc="numeral 6" onclick="inspectCell(this)"><span class="cv-g">6<sup>1</sup></span><span class="cv-v">PU</span></td></tr><tr><th class="cv-rowhdr"><code>7</code> <span class="cv-cons">R</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">R/R</span></th><td class="cv-cell has-ex" data-glyph="7^5" data-syl="RA" data-ex="ORATORE" data-desc="barred 7" onclick="inspectCell(this)"><span class="cv-g">7<sup>5</sup></span><span class="cv-v">RA</span></td><td class="cv-cell has-ex" data-glyph="7^4" data-syl="RE" data-ex="RE" data-desc="barred 7" onclick="inspectCell(this)"><span class="cv-g">7<sup>4</sup></span><span class="cv-v">RE</span></td><td class="cv-cell has-ex" data-glyph="7^3" data-syl="RI" data-ex="SIGNORIA" data-desc="barred 7" onclick="inspectCell(this)"><span class="cv-g">7<sup>3</sup></span><span class="cv-v">RI</span></td><td class="cv-cell has-ex" data-glyph="7^2" data-syl="RO" data-ex="LORO" data-desc="barred 7" onclick="inspectCell(this)"><span class="cv-g">7<sup>2</sup></span><span class="cv-v">RO</span></td><td class="cv-cell has-ex" data-glyph="7^1" data-syl="RU" data-ex="FRUCTO" data-desc="barred 7" onclick="inspectCell(this)"><span class="cv-g">7<sup>1</sup></span><span class="cv-v">RU</span></td></tr><tr><th class="cv-rowhdr"><code>8</code> <span class="cv-cons">T</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">T/T</span></th><td class="cv-cell has-ex" data-glyph="8^5" data-syl="TA" data-ex="VERITA" data-desc="numeral 8" onclick="inspectCell(this)"><span class="cv-g">8<sup>5</sup></span><span class="cv-v">TA</span></td><td class="cv-cell has-ex" data-glyph="8^4" data-syl="TE" data-ex="ASSENTE" data-desc="numeral 8" onclick="inspectCell(this)"><span class="cv-g">8<sup>4</sup></span><span class="cv-v">TE</span></td><td class="cv-cell has-ex" data-glyph="8^3" data-syl="TI" data-ex="AVANTI" data-desc="numeral 8" onclick="inspectCell(this)"><span class="cv-g">8<sup>3</sup></span><span class="cv-v">TI</span></td><td class="cv-cell has-ex" data-glyph="8^2" data-syl="TO" data-ex="STATO" data-desc="numeral 8" onclick="inspectCell(this)"><span class="cv-g">8<sup>2</sup></span><span class="cv-v">TO</span></td><td class="cv-cell has-ex" data-glyph="8^1" data-syl="TU" data-ex="TUCTO" data-desc="numeral 8" onclick="inspectCell(this)"><span class="cv-g">8<sup>1</sup></span><span class="cv-v">TU</span></td></tr><tr><th class="cv-rowhdr"><code>9</code> <span class="cv-cons">Z</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">Z/Z</span></th><td class="cv-cell has-ex" data-glyph="9^5" data-syl="ZA" data-ex="PIACENZA" data-desc="closed loop 9" onclick="inspectCell(this)"><span class="cv-g">9<sup>5</sup></span><span class="cv-v">ZA</span></td><td class="cv-cell no-ex" data-glyph="9^4" data-syl="ZE" data-ex="—" data-desc="closed loop 9" onclick="inspectCell(this)"><span class="cv-g">9<sup>4</sup></span><span class="cv-v">ZE</span></td><td class="cv-cell no-ex" data-glyph="9^3" data-syl="ZI" data-ex="—" data-desc="closed loop 9" onclick="inspectCell(this)"><span class="cv-g">9<sup>3</sup></span><span class="cv-v">ZI</span></td><td class="cv-cell no-ex" data-glyph="9^2" data-syl="ZO" data-ex="—" data-desc="closed loop 9" onclick="inspectCell(this)"><span class="cv-g">9<sup>2</sup></span><span class="cv-v">ZO</span></td><td class="cv-cell no-ex" data-glyph="9^1" data-syl="ZU" data-ex="—" data-desc="closed loop 9" onclick="inspectCell(this)"><span class="cv-g">9<sup>1</sup></span><span class="cv-v">ZU</span></td></tr><tr><th class="cv-rowhdr"><code>Z</code> <span class="cv-cons">B</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">B/B</span></th><td class="cv-cell has-ex" data-glyph="Z^5" data-syl="BA" data-ex="BASTARDO" data-desc="flat-base 2" onclick="inspectCell(this)"><span class="cv-g">Z<sup>5</sup></span><span class="cv-v">BA</span></td><td class="cv-cell has-ex" data-glyph="Z^4" data-syl="BE" data-ex="DOVEREBESI" data-desc="flat-base 2" onclick="inspectCell(this)"><span class="cv-g">Z<sup>4</sup></span><span class="cv-v">BE</span></td><td class="cv-cell has-ex" data-glyph="Z^3" data-syl="BI" data-ex="BIAGRAS / BINASCO" data-desc="flat-base 2" onclick="inspectCell(this)"><span class="cv-g">Z<sup>3</sup></span><span class="cv-v">BI</span></td><td class="cv-cell has-ex" data-glyph="Z^2" data-syl="BO" data-ex="DEBOLE" data-desc="flat-base 2" onclick="inspectCell(this)"><span class="cv-g">Z<sup>2</sup></span><span class="cv-v">BO</span></td><td class="cv-cell has-ex" data-glyph="Z^1" data-syl="BU" data-ex="BUFALORO" data-desc="flat-base 2" onclick="inspectCell(this)"><span class="cv-g">Z<sup>1</sup></span><span class="cv-v">BU</span></td></tr><tr><th class="cv-rowhdr"><code>S</code> <span class="cv-cons">QU</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">M/QU</span></th><td class="cv-cell has-ex" data-glyph="S^5" data-syl="QUA" data-ex="QUALE / QUATTRO" data-desc="tall curved S" onclick="inspectCell(this)"><span class="cv-g">S<sup>5</sup></span><span class="cv-v">QUA</span></td><td class="cv-cell has-ex" data-glyph="S^4" data-syl="QUE" data-ex="QUELLO / CINQUE" data-desc="tall curved S" onclick="inspectCell(this)"><span class="cv-g">S<sup>4</sup></span><span class="cv-v">QUE</span></td><td class="cv-cell has-ex" data-glyph="S^3" data-syl="QUI" data-ex="QUI" data-desc="tall curved S" onclick="inspectCell(this)"><span class="cv-g">S<sup>3</sup></span><span class="cv-v">QUI</span></td><td class="cv-cell no-ex" data-glyph="S^2" data-syl="QUO" data-ex="—" data-desc="tall curved S" onclick="inspectCell(this)"><span class="cv-g">S<sup>2</sup></span><span class="cv-v">QUO</span></td><td class="cv-cell no-ex" data-glyph="S^1" data-syl="QUU" data-ex="—" data-desc="tall curved S" onclick="inspectCell(this)"><span class="cv-g">S<sup>1</sup></span><span class="cv-v">QUU</span></td></tr><tr><th class="cv-rowhdr"><code>g</code> <span class="cv-cons">V</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">U/U</span></th><td class="cv-cell has-ex" data-glyph="g^5" data-syl="VA" data-ex="AVANTI" data-desc="hooked g" onclick="inspectCell(this)"><span class="cv-g">g<sup>5</sup></span><span class="cv-v">VA</span></td><td class="cv-cell has-ex" data-glyph="g^4" data-syl="VE" data-ex="VEDE / VERITA" data-desc="hooked g" onclick="inspectCell(this)"><span class="cv-g">g<sup>4</sup></span><span class="cv-v">VE</span></td><td class="cv-cell has-ex" data-glyph="g^3" data-syl="VI" data-ex="VIA" data-desc="hooked g" onclick="inspectCell(this)"><span class="cv-g">g<sup>3</sup></span><span class="cv-v">VI</span></td><td class="cv-cell has-ex" data-glyph="g^2" data-syl="VO" data-ex="VOSTRE" data-desc="hooked g" onclick="inspectCell(this)"><span class="cv-g">g<sup>2</sup></span><span class="cv-v">VO</span></td><td class="cv-cell has-ex" data-glyph="g^1" data-syl="VU" data-ex="HAVUTO" data-desc="hooked g" onclick="inspectCell(this)"><span class="cv-g">g<sup>1</sup></span><span class="cv-v">VU</span></td></tr><tr><th class="cv-rowhdr"><code>r</code> <span class="cv-cons">S</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">S/S</span></th><td class="cv-cell has-ex" data-glyph="r^5" data-syl="SA" data-ex="SAVOIA" data-desc="lowercase r" onclick="inspectCell(this)"><span class="cv-g">r<sup>5</sup></span><span class="cv-v">SA</span></td><td class="cv-cell has-ex" data-glyph="r^4" data-syl="SE" data-ex="PRESENTE" data-desc="lowercase r" onclick="inspectCell(this)"><span class="cv-g">r<sup>4</sup></span><span class="cv-v">SE</span></td><td class="cv-cell has-ex" data-glyph="r^3" data-syl="SI" data-ex="SIGNORIA" data-desc="lowercase r" onclick="inspectCell(this)"><span class="cv-g">r<sup>3</sup></span><span class="cv-v">SI</span></td><td class="cv-cell has-ex" data-glyph="r^2" data-syl="SO" data-ex="RESOLUTIONE" data-desc="lowercase r" onclick="inspectCell(this)"><span class="cv-g">r<sup>2</sup></span><span class="cv-v">SO</span></td><td class="cv-cell has-ex" data-glyph="r^1" data-syl="SU" data-ex="SUTO" data-desc="lowercase r" onclick="inspectCell(this)"><span class="cv-g">r<sup>1</sup></span><span class="cv-v">SU</span></td></tr><tr><th class="cv-rowhdr"><code>t</code> <span class="cv-cons">N</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">N/N</span></th><td class="cv-cell has-ex" data-glyph="t^5" data-syl="NA" data-ex="NAPOLI / BINASCO" data-desc="crossed t" onclick="inspectCell(this)"><span class="cv-g">t<sup>5</sup></span><span class="cv-v">NA</span></td><td class="cv-cell has-ex" data-glyph="t^4" data-syl="NE" data-ex="NE" data-desc="crossed t" onclick="inspectCell(this)"><span class="cv-g">t<sup>4</sup></span><span class="cv-v">NE</span></td><td class="cv-cell has-ex" data-glyph="t^3" data-syl="NI" data-ex="ALCUNI" data-desc="crossed t" onclick="inspectCell(this)"><span class="cv-g">t<sup>3</sup></span><span class="cv-v">NI</span></td><td class="cv-cell has-ex" data-glyph="t^2" data-syl="NO" data-ex="MILANO" data-desc="crossed t" onclick="inspectCell(this)"><span class="cv-g">t<sup>2</sup></span><span class="cv-v">NO</span></td><td class="cv-cell has-ex" data-glyph="t^1" data-syl="NU" data-ex="NUMERO" data-desc="crossed t" onclick="inspectCell(this)"><span class="cv-g">t<sup>1</sup></span><span class="cv-v">NU</span></td></tr><tr><th class="cv-rowhdr"><code>x</code> <span class="cv-cons">L</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">L/L</span></th><td class="cv-cell has-ex" data-glyph="x^5" data-syl="LA" data-ex="LA" data-desc="crossed x" onclick="inspectCell(this)"><span class="cv-g">x<sup>5</sup></span><span class="cv-v">LA</span></td><td class="cv-cell has-ex" data-glyph="x^4" data-syl="LE" data-ex="LE" data-desc="crossed x" onclick="inspectCell(this)"><span class="cv-g">x<sup>4</sup></span><span class="cv-v">LE</span></td><td class="cv-cell has-ex" data-glyph="x^3" data-syl="LI" data-ex="MEGLIO / MIGLIA" data-desc="crossed x" onclick="inspectCell(this)"><span class="cv-g">x<sup>3</sup></span><span class="cv-v">LI</span></td><td class="cv-cell has-ex" data-glyph="x^2" data-syl="LO" data-ex="LORO" data-desc="crossed x" onclick="inspectCell(this)"><span class="cv-g">x<sup>2</sup></span><span class="cv-v">LO</span></td><td class="cv-cell has-ex" data-glyph="x^1" data-syl="LU" data-ex="LUI" data-desc="crossed x" onclick="inspectCell(this)"><span class="cv-g">x<sup>1</sup></span><span class="cv-v">LU</span></td></tr><tr><th class="cv-rowhdr"><code>y</code> <span class="cv-cons">F</span><span class="cv-blind" title="Recovered blind by homophonic / syllabary">F/F</span></th><td class="cv-cell has-ex" data-glyph="y^5" data-syl="FA" data-ex="FARE / FANTERIE" data-desc="tailed y" onclick="inspectCell(this)"><span class="cv-g">y<sup>5</sup></span><span class="cv-v">FA</span></td><td class="cv-cell has-ex" data-glyph="y^4" data-syl="FE" data-ex="TRANFERISSI" data-desc="tailed y" onclick="inspectCell(this)"><span class="cv-g">y<sup>4</sup></span><span class="cv-v">FE</span></td><td class="cv-cell has-ex" data-glyph="y^3" data-syl="FI" data-ex="FINO / FIDELE" data-desc="tailed y" onclick="inspectCell(this)"><span class="cv-g">y<sup>3</sup></span><span class="cv-v">FI</span></td><td class="cv-cell no-ex" data-glyph="y^2" data-syl="FO" data-ex="—" data-desc="tailed y" onclick="inspectCell(this)"><span class="cv-g">y<sup>2</sup></span><span class="cv-v">FO</span></td><td class="cv-cell has-ex" data-glyph="y^1" data-syl="FU" data-ex="FU / FUSSI" data-desc="tailed y" onclick="inspectCell(this)"><span class="cv-g">y<sup>1</sup></span><span class="cv-v">FU</span></td></tr></tbody>
+          </table>
+        </div>
+
+        <aside class="inspector-card">
+          <div class="sec-num" style="margin-bottom:10px">Selected Syllable</div>
+          <div style="display:flex;align-items:baseline">
+            <span class="insp-glyph" id="insp-g">5³</span>
+            <span class="insp-val" id="insp-v">MI</span>
+          </div>
+          <div class="insp-meta" id="insp-m">
+            Base glyph: <strong>flat-top 5</strong> + superscript <code>^3</code> (I).<br>
+            Verified in manuscript: <strong>MILANO</strong>.
+          </div>
+
+          <dl class="mini-list">
+            <dt>Bare Single Vowels (no superscript)</dt>
+            <dd><code>3</code>=A &middot; <code>φ</code>=E &middot; <code>w</code>=I &middot; <code>2</code>=O &middot; <code>p</code>=U</dd>
+
+            <dt>Universal Geminator (#)</dt>
+            <dd>Double-barred cross <code>#</code> writes <strong>LL</strong> (<em>ALLA, QUELLO, CAVALLI</em>) or doubles the prior consonant: <code>n#</code>=NN (<em>POTRANNO, ANNI</em>), <code>0#</code>=CC (<em>ACCORDO</em>), <code>δ#</code>=GG (<em>OGGI, ALLOGGIO</em>), <code>d#</code>=RR (<em>GUERRA</em>).</dd>
+
+            <dt>Latinate -CT- &amp; Pre-R Prefixes</dt>
+            <dd><code>0</code>=C in <em>FACTA, DECTO, TUCTO, LECTERA</em> (mirroring clear text <em>"sopradecta"</em>). Pre-R prefixes before <code>7^k</code>: <code>Ω</code>=T, <code>L</code>=P, <code>f</code>=F, <code>Z</code>=B.</dd>
+
+            <dt>Logograms &amp; 5 Dotted Nomenclators</dt>
+            <dd><code>D</code>=che &amp; <code>S</code>=qu (recovered blind under strict 1.00&times; syllabary), <code>M</code>=non, <code>α</code>=per, <code>c^n</code>=con, <code>T^~</code>=senza, <code>T^m</code>=Sua Maestà, <code>F^v</code>=esser.<br>
+            <code>.2.</code> Pope Leo X &middot; <code>.4.</code> King Francis I &middot; <code>.15.</code> Venetians &middot; <code>.20.</code> Swiss &middot; <code>.22.</code> mercenaries [?].</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: STATISTICAL PROOF -->
+  <section id="verification" class="tinted">
+    <div class="wide">
+      <div class="prose" style="margin:0 0 12px;padding:0;max-width:760px">
+        <div class="sec-num">IV &middot; Anti-Hallucination Statistical Audit</div>
+        <h2>How We Know This Isn't Pareidolia</h2>
+        <p style="font-size:17px">
+          Naively shuffling split tokens <code>[BASE_S, ^SUP]</code> destroys alternating CV syntax and artificially inflates Z-scores, while giving real solves more search steps than nulls biases the comparison. Every null replicate below therefore shuffles <strong>whole atomic visual glyphs</strong> <em>before</em> splitting and executes the <strong>exact same 1.00&times; MCMC compute budget</strong> as the real solve (<code>16&times;4&times;150k = 9.60M</code> steps for homophonic &amp; language controls; <code>16&times;4&times;80k = 5.12M</code> steps for syllabary).
+        </p>
+      </div>
+
+      <div class="stats-split">
+        <div class="chart-panel">
+          <div class="chart-title">1. Four-Language Blind Control (Strict 1.00&times; Compute)</div>
+          <div class="chart-sub">Identical blind 4-gram solver run against 16th-c. Italian (U=V), French, Latin (U=V), and English (15 item-level nulls each). Italian wins by +1,061 to +1,267 bits.</div>
+          
+      <div class="lrow">
+        <div class="lrow-head">
+          <span class="lname is-win">16th-c. Italian (U=V)</span>
+          <span class="lstat"><strong>+1,894 bits</strong> &middot; Z = 67.4 &middot; 65.0% dict</span>
+        </div>
+        <div class="ltrack"><div class="lfill bar-win" style="width:100.0%"></div></div>
+        <div class="lprev"><code>EDIFAREMELOFARALOORATOREDI|ILMALEAEANDAREAUANTINEDIU…</code> <span class="ltag is-win">Readable Renaissance Italian</span></div>
+      </div>
+      <div class="lrow">
+        <div class="lrow-head">
+          <span class="lname ">French</span>
+          <span class="lstat"><strong>+833 bits</strong> &middot; Z = 16.2 &middot; 42.0% dict</span>
+        </div>
+        <div class="ltrack"><div class="lfill bar-ctrl" style="width:44.0%"></div></div>
+        <div class="lprev"><code>TELEREDEOUSLERELEURETERETE|INDELESUNTEREMENTERETEMES…</code> <span class="ltag ">Gibberish control</span></div>
+      </div>
+      <div class="lrow">
+        <div class="lrow-head">
+          <span class="lname ">Latin (U=V)</span>
+          <span class="lstat"><strong>+628 bits</strong> &middot; Z = 15.0 &middot; 20.1% dict</span>
+        </div>
+        <div class="ltrack"><div class="lfill bar-ctrl" style="width:33.2%"></div></div>
+        <div class="lprev"><code>ARITIUEREUOSTIUISEOUITEUERI|MARISESSARIUESDIATINERID…</code> <span class="ltag ">Gibberish control</span></div>
+      </div>
+      <div class="lrow">
+        <div class="lrow-head">
+          <span class="lname ">English</span>
+          <span class="lstat"><strong>+627 bits</strong> &middot; Z = 14.4 &middot; 49.8% dict</span>
+        </div>
+        <div class="ltrack"><div class="lfill bar-ctrl" style="width:33.1%"></div></div>
+        <div class="lprev"><code>TORUSATETHEUSASINEASENATOR|DESITPECEHOSATEISHERITORI…</code> <span class="ltag ">Gibberish control</span></div>
+      </div>
+          <div style="margin-top:14px;padding-top:10px;border-top:1px solid var(--rule);font-size:11.5px;line-height:1.52;color:var(--muted)">
+            <strong style="color:var(--ink)">Note on wrong-language Z-scores (14.4&ndash;16.2):</strong> because the real Italian ciphertext retains syllable-to-syllable mutual information and repeated function words destroyed by glyph shuffling, even a wrong-language 4-gram model beats shuffled nulls by +627&ndash;833 bits while outputting gibberish; only Italian captures the true signal (+1,061 to +1,267 bits margin) and transfers across folios.
+          </div>
+        </div>
+
+        <div class="chart-panel">
+          <div class="chart-title">2. Fifty Strict 1.00&times; Item-Level Nulls</div>
+          <div class="chart-sub">Log-probability per character (<code>spc</code>) on all 4 folios vs. 50 matched-budget atomic-item shuffle nulls. Zero of 50 nulls come anywhere near the real letter.</div>
+
+          <div class="null-row">
+            <div class="null-head">
+              <strong>Blind Homophonic</strong>
+              <span style="font-family:var(--mono);font-size:12px;color:var(--crimson)"><strong>Z = 44.87</strong> &middot; p = 0.0196 &middot; +1,896 b</span>
+            </div>
+            <div class="null-axis">
+              <div class="null-cluster" style="left:10.1%;width:7.2%"></div>
+              <div class="null-mean" style="left:12.7%"></div>
+              <div class="real-marker" style="left:88.9%"></div>
+            </div>
+            <div class="null-legend">
+              <span>50 nulls: -2.719 .. -2.676 (mean -2.704)</span>
+              <strong>Real: -2.247</strong>
+            </div>
+          </div>
+
+          <div class="null-row" style="margin-bottom:0">
+            <div class="null-head">
+              <strong>Blind Syllabary (14% multi-char cap)</strong>
+              <span style="font-family:var(--mono);font-size:12px;color:var(--crimson)"><strong>Z = 46.44</strong> &middot; p = 0.0196 &middot; +1,981 b</span>
+            </div>
+            <div class="null-axis">
+              <div class="null-cluster" style="left:28.5%;width:5.5%"></div>
+              <div class="null-mean" style="left:30.6%"></div>
+              <div class="real-marker" style="left:98.0%"></div>
+            </div>
+            <div class="null-legend">
+              <span>50 nulls: -2.609 .. -2.576 (mean -2.596)</span>
+              <strong>Real: -2.181</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="overflow-x:auto">
+        <div class="chart-title" style="font-family:var(--sans);margin-bottom:6px">3. Zero-Refit Cross-Folio Leave-One-Out Transfer (10 / 10 Pass)</div>
+        <div class="chart-sub" style="font-family:var(--sans);margin-bottom:14px">
+          Keys are trained 100% blind on one folio set, frozen untouched, and scored on unseen folios against 50 partition-preserving random key permutations (permuting superscripts among superscripts and bases among bases).
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Train &rarr; Held-Out Test (Zero Refit)</th>
+              <th class="num">Hom spc</th><th class="num">Hom Z_tr</th><th class="num">Hom Gain</th>
+              <th class="num">Syl spc</th><th class="num">Syl Z_tr</th><th class="num">Syl Gain</th>
+              <th class="num">Emp. p</th>
+            </tr>
+          </thead>
+          <tbody><tr><td>Sept 6 (Folios 1–2) &rarr; Unseen Sept 8 (Folios 3–4)</td><td class='num'>-2.298</td><td class='num strong'>Z = 5.81</td><td class='num'>+2,092 b</td><td class='num'>-2.145</td><td class='num strong'>Z = 6.22</td><td class='num'>+2,302 b</td><td class='num muted'>0.0196</td></tr><tr><td>Sept 8 (Folios 3–4) &rarr; Unseen Sept 6 (Folios 1–2)</td><td class='num'>-2.298</td><td class='num strong'>Z = 8.07</td><td class='num'>+4,270 b</td><td class='num'>-2.177</td><td class='num strong'>Z = 5.58</td><td class='num'>+3,383 b</td><td class='num muted'>0.0196</td></tr><tr><td>Folio 1 (c. 674r) &rarr; Unseen Folio 2 (c. 674v)</td><td class='num'>-2.352</td><td class='num strong'>Z = 5.95</td><td class='num'>+1,725 b</td><td class='num'>-2.246</td><td class='num strong'>Z = 5.51</td><td class='num'>+1,848 b</td><td class='num muted'>0.0196</td></tr><tr><td>Folio 1 (c. 674r) &rarr; Unseen Folio 3 (c. 674 bis r)</td><td class='num'>-2.327</td><td class='num strong'>Z = 6.41</td><td class='num'>+1,029 b</td><td class='num'>-2.195</td><td class='num strong'>Z = 5.56</td><td class='num'>+1,098 b</td><td class='num muted'>0.0196</td></tr><tr><td>Folio 1 (c. 674r) &rarr; Unseen Folio 4 (c. 674 bis v)</td><td class='num'>-2.312</td><td class='num strong'>Z = 5.32</td><td class='num'>+860 b</td><td class='num'>-2.228</td><td class='num strong'>Z = 4.96</td><td class='num'>+852 b</td><td class='num muted'>0.0196</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: PRIOR ART, BENCHMARK COMPARISON & CAVEATS -->
+  <section id="caveats">
+    <div class="prose">
+      <div class="sec-num">V &middot; Prior-Art Record &amp; Ground-Truth Benchmark</div>
+      <h2>Independent Blind Replication &mdash; Not a First Decryption</h2>
+      <div class="editorial-note">
+        <strong>Prior-art record (verified live December 2026):</strong> Catalogue <code>#2393</code> (<code>ASF MAP CXXXVII doc. 666</code>) was already solved twice on <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pandolfini1515" target="_blank" rel="noopener"><code>dbourdeau/cyphersolver</code></a> (<a href="https://cyphersolver.com/solve/2393.html" target="_blank" rel="noopener"><code>cyphersolver.com/solve/2393.html</code></a>) in November 2026 &mdash; first key-assisted by <strong>WAINUT</strong> (<a href="https://github.com/dbourdeau/cyphersolver/pull/504" target="_blank" rel="noopener">PR #504</a>, 13 Nov 2026: <code>592/771 = 76.8%</code> verbatim using Brice Dudout's <code>pandolfini1514</code> key v6) and independently ciphertext-only by <strong>George Lasry</strong> (<a href="https://github.com/dbourdeau/cyphersolver/pull/986" target="_blank" rel="noopener">PR #986</a>, 25/30 Nov 2026: <code>770/785 = 98.1%</code> verbatim in CTTS). We present this edition strictly as an <strong>independent 100% blind C++20 replication benchmark</strong>.
+      </div>
+      <p>
+        <strong>1. Why our pipeline ran strictly blind &amp; related archival keys:</strong> Because <code>targets/pandolfini1515/</code> was integrated without a generated site page, <code>catalogue.json</code> still listed <code>#2393</code> as <code>open</code> and <code>results.json</code> omitted it. We transcribed all 49 lines visually from the four ASF IIIF scans and ran CodeBreaker v2 100% blind &mdash; without downloading or consulting Brice Dudout's <code>MAP LXXII</code> (<code>#2389</code>) pairs, Gabbrielli's 19th-century key no. 120 (<code>DECODE R5807</code> / <code>acciaiuoli1513</code>), WAINUT <code>#504</code>, or Lasry <code>#986</code> &mdash; catching the live repository collision prior to any external submission.
+      </p>
+      <p>
+        <strong>2. Ground-truth comparison &amp; deterministic word-read audit:</strong> Deterministic replay of our blind key with zero per-line overrides (<code>repro/marignano1515/word_audit.py</code>, mapping <code>1,942/1,949 = 99.64%</code> of raw tokens) reads <strong>711 / 769 cipher words (92.46%) exact unmodified</strong> (Folio 1: <code>96.1%</code>, Folio 2: <code>90.1%</code>, Folio 3: <code>90.1%</code>, Folio 4: <code>91.0%</code>) and <strong>728 / 769 (94.67%)</strong> including 17 single-character paleographic/scribal slips (<code>41/769 = 5.33%</code> uncertain, plus single-occurrence code <code>.22.</code>). That sits cleanly between WAINUT's key-assisted <code>76.8%</code> verbatim and George Lasry's human-verified CTTS <code>98.1%</code> verbatim &mdash; honestly measuring the <code>5.6%</code> paleographic gap between automated blind reads and expert human CTTS transcription. Under a modern-leaning Gutenberg Italian 4-gram model, blind <code>homophonic</code> mapped Latinate <code>0 = C</code> (<em>FACTA/DECTO</em>) to <code>T</code> (<code>65.1%</code> dictionary coverage), whereas strict <code>1.00&times;</code> blind <code>syllabary</code> stretched <code>0</code> to <code>CON</code> and assigned <code>CHE</code> to both <code>D</code> and <code>M</code> (converging on <code>M = NON</code> in deeper runs); both untouched raw outputs are visible line-by-line above.
+      </p>
+      <p>
+        <strong>3. Archival twin &amp; companion benchmarks in this repository:</strong> The separate archival original sent to the <em>Otto di Pratica</em> (<code>ASF Otto di Pratica, Responsive, filza 12, fol. 274b</code>, cited by Emil Usteri, <em>Marignano</em>, 1974) is not digitized online. Alongside this Medici benchmark, the <a class="repo-link" href="#reproduce"><code>code-breaking</code> repository</a> includes our <strong>51.78-billion-evaluation Cicada 3301 <em>Liber Primus</em> exhaustion study</strong> (<code>engine/lp/</code> &amp; <code>results/liber_primus/FINAL_REPORT.md</code>) and full anti-hallucination error log (<code>results/ADVERSARIAL_AUDIT.md</code>).
+      </p>
+      <div id="reproduce" class="editorial-note" style="border-left-color:var(--ink)">
+        <strong>Reproduce every number locally</strong> (<a class="repo-link" href="#reproduce"><code>code-breaking</code> repository</a>):<br>
+        <code style="font-family:var(--mono);font-size:12.5px">make all &amp;&amp; make lp &amp;&amp; make selftest &amp;&amp; python3 tests/test_stress.py &amp;&amp; python3 repro/marignano1515/word_audit.py &amp;&amp; python3 repro/marignano1515/audit_2393_final.py</code>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wide" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+    <span><strong>CodeBreaker v2</strong> &middot; 42.15M evals/s C++20 Cryptanalysis Engine &middot; 26/26 Stress Suite Passing</span>
+    <span>
+      <a class="repo-link" href="#reproduce">Source &amp; Reproduction</a> &middot;
+      Scans: <a href="https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=666&c=" target="_blank" rel="noopener">MiC &mdash; Archivio di Stato di Firenze (MAP CXXXVII, doc. 666, non-commercial study)</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+const FOLIOS = [{"id": "F1_674r", "tab": "Folio 1", "folio_ref": "c. 674r · 6 September 1515", "title": "Trivulzio at Porta Ticinese, Francis I at Buffalora & the Mission to the Swiss Camp", "img": "assets/2393_p1.jpg", "asf_url": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133979", "summary": "18 cipher lines (including a bottom-margin scribal caret °//° adding Sebastiano Ferrero).", "eng": "<div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><em>Copy of the letter of the Magnificent Ambassador Francesco Pandolfini to the Lords of the Otto di Pratica.</em><br>Most Illustrious Lord and honored compadre: On the 3rd and 4th of this month was my last letter via Modena addressed to Lord Lorenzo [de' Medici]; and not knowing whether they had safe delivery, a copy is sent herewith. Today, in the company of the Pope's orator [Ludovico di Canossa] and Raffaello Girolami, I have come here to Vercelli to stay for some days, eagerly awaiting instruction from Your Lordships — resolved, until I receive particular orders from you,</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>to do whatever the orator of <span class=\"nom\" title=\"Code .2. in manuscript\">Pope Leo X<sup class=\"nom-code\">.2.</sup></span> does, who will not go forward nor toward <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span> unless <span class=\"nom\" title=\"Code .2. in manuscript\">the Pope<sup class=\"nom-code\">.2.</sup></span> changes his resolution — who clearly, up through the 30th of last month [30 August], stood by the decision already made.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>I can give Your Lordships little news, and that not very reliable, being absent from the camp; and I persuade myself that Your Lordships will be able to learn the truth better by way of Parma and Piacenza.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>As for the camp of <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span>, from what can be gathered here, yesterday [5 Sept] it lay four or five miles from <strong>Buffalora</strong>, and was said to be heading toward <strong>Abbiategrasso</strong> (<em>Biagras</em>). And Lord <strong>Gian Giacomo [Trivulzio]</strong>, back on the 3rd, appears to have moved with men-at-arms and infantry all the way to Milan and encamped at <strong>San Cristoforo in the suburb of Porta Ticinese</strong>; yet when Milanese forces showed themselves to oppose him, he pulled back. Some think this was because there did not appear among the people of Milan that eager disposition toward <span class=\"nom\" title=\"Code .4. in manuscript\">the King<sup class=\"nom-code\">.4.</sup></span> that His Lordship had hoped for; for while the King was at Buffalora, envoys from the city of Milan had come to His Majesty making enormous offers and promising provisions — and since no such goodwill materialized afterward, I gather His Majesty remained both <strong>astonished and indignant</strong>.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>Meanwhile the army of the <span class=\"nom\" title=\"Code .20. in manuscript\">Swiss<sup class=\"nom-code\">.20.</sup></span> is said to be at <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">Luna[te?]</span>, not far from <strong>Gallarate</strong>; and yesterday the <strong>Duke of Savoy</strong> — now wholly declared for France — went in company with the <strong>Grand Bastard of Savoy</strong>, <strong>Monsignore di Lautrec</strong>, <span class='caret-ins' title='Inserted via bottom-margin scribal caret °//°'>and the former Treasurer-General of Milan [Sebastiano Ferrero]</span> to that place, to the camp of the <span class=\"nom\" title=\"Code .20. in manuscript\">Swiss<sup class=\"nom-code\">.20.</sup></span>, to obtain their answer…</div>", "dip": "<div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><em>Copia di l[ette]ra del mag[nifi]co or[ator]e Franc[esc]o Pandulphini a S[ignori] Otto di pratica.</em><br>Ill[ustrissi]me D[omi]ne D[omine] et comp[ate]r hon[orandissime]: Alli III et IIII del p[rese]nte fu la ultima mia per via di Modona addiritta al S[igno]re Lorenzo… Io oggi in compagnia dello or[ator]e del papa et di Raffaello Girolami me ne sono venuto qui in Verzelli… cum resolutione fino a tanto che non habbi particular adviso da V.S.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>et di fare quello che farà lo oratore di <span class=\"nom\" title=\"Code .2. in manuscript\">Nostro Signore<sup class=\"nom-code\">.2.</sup></span>, il quale non è per andare avanti né diverso <span class=\"nom\" title=\"Code .4. in manuscript\">il Re<sup class=\"nom-code\">.4.</sup></span> fin che <span class=\"nom\" title=\"Code .2. in manuscript\">Nostro Signore<sup class=\"nom-code\">.2.</sup></span> non muta resolutione, il quale si vede che fino alli XXX del passato perseverava nella resolutione facta.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>Io posso dare alle Signorie Vostre poche nuove et anche non molto fidele per trovarmi assente dal campo, et mi persuado che Vostre Signorie per via di Parma et Piacenza ne potranno intendere meglio la verità.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>Et il campo del <span class=\"nom\" title=\"Code .4. in manuscript\">Re<sup class=\"nom-code\">.4.</sup></span>, per quanto si ritrae di qua, si trovava hieri quattro o cinque miglia lontano da Bufaloro, et si diceva andare alla volta di Biagras. Et il Signore Gianiacomo fino alli tre pare che si tranferissi con certo numero di homini di arme et fanterie fino a Milano, et alloggiò a San Cristofano nel borgo di Porta Tesinese; et essendosi monstri allo incontro alcune genti di Milano, se ne ritornò in reto. Credono alcuni per non si esser demonsta nel populo di Milano quella prompta dispositione verso del <span class=\"nom\" title=\"Code .4. in manuscript\">Re<sup class=\"nom-code\">.4.</sup></span> che Sua Signoria sperava; et stando il Re a Bufaloro, vennono a Sua Maestà alcuni mandati della cictà di Milano, faccendo grandissime offerte et promectendo dare loro vectovaglie etc.; et non sendosi di poi verificata tal dispositione verso del <span class=\"nom\" title=\"Code .4. in manuscript\">Re<sup class=\"nom-code\">.4.</sup></span>, ritraggo che Sua Maestà ne è restato et maravigliato et indignato.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>Et lo exercito de' <span class=\"nom\" title=\"Code .20. in manuscript\">Svizzeri<sup class=\"nom-code\">.20.</sup></span> si dice trovarsi a <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">Luna[te?]</span>, loco non molto lontano da Gallera; et hieri il Duca di Savoia, quale è del tucto declarato per Francia, andò in compagnia del Bastardo di Savoia et Monsignore di Alatrec <span class='caret-ins'>°//° et il Generale che fu di Milano °//°</span> in decto loco al campo de' <span class=\"nom\" title=\"Code .20. in manuscript\">Svizzeri<sup class=\"nom-code\">.20.</sup></span> per havere la resposta…</div>", "raw": [{"line": 1, "raw": "A^0 3^3 y^5 7^4 S^4 H 2 D y^5 7^5", "homophonic": "EDIFAREMELOFARA", "syllabary": "EDIFAREQUELOCHEFARA"}, {"line": 2, "raw": "x^2 2 7^5 8^2 7^4 3^3 N_2 w c S^5 x^4 M φ α 3 y 3^5 7^4 3 g^5 y 8^3 t^4 3^3 g^4 d r^2 N_4 y^3 y D N_2 M 5^1 8^5 7^4 7^4 r^2 x^1 8^3 2 t^4 w c S^5 x^4", "homophonic": "LOORATOREDI [N_2] ILMALEAEANDAREAUANTINEDIUERSO [N_4] FIN [N_2] AMUTARERESOLUTIONEILMALE", "syllabary": "LOORATOREDI [N_2] ILQUALECHEECHEANDAREAUANTINEDIUERSO [N_4] FINCHE [N_2] CHEMUTARERESOLUTIONEILQUALE"}, {"line": 3, "raw": "r^3 g^4 3^4 D y^3 t^2 3 H w X X X 3^4 c 6^5 6 r^5 8^2 α r^4 g^4 7^5 g^5 t^4 H 3 7^4 r^2 x^1 8^3 2 t^4 y^5 0 8^5 STOP", "homophonic": "SIUEDEFINOALI [X]  [X]  [X] DELPASSATOSEUERAUANELARESOLUTIONEFATTA [STOP] ", "syllabary": "SIUEDECHEFINOALI [X]  [X]  [X] DELPASSATOCHESEUERAUANELARESOLUTIONEFACONTA [STOP] "}, {"line": 4, "raw": "w 2 6^2 6 r^2 3^5 7^4 3 H φ r^3 δ t^2 7^3 φ g^2 6 Ω 7^4 6^2 D t^1 2 g^4 F 3 y D E M 5^2 c 8^2 y^3 3^4 x^4 α Ω 7^2 g^5 d 5^3 3 6 r^4 y 8^4", "homophonic": "IOPOSSODAREALESIGNORIEUOSTREPONUOUEANOAMOLTOFIDELETROUARMIASSENTE", "syllabary": "IOPOSSODAREALESIGNORIEUOSTREPOCHENUOUEPERANCHEECHEMOLTOFIDELECHETROUARMIASSENTE"}, {"line": 5, "raw": "3^5 c 2^5 Δ 6^2 F 5^3 α r^1 3 3^2 D g^2 6 Ω 7^4 r^3 δ t^2 7^3 φ α g^3 3 3^3 6^5 d 5^5 F 6^3 3 2^4 y 9^5 t^4 6^2 Ω 7^5 n H 2 w y 8^4 y 3^4 7^4", "homophonic": "DALCAPOMISUADOUOSTRESIGNORIEUIADIPARMAPIACENZANEPOTRALLOINTENDERE", "syllabary": "DALCAPOPERMICHESUADOCHEUOSTRESIGNORIECHEUIADIPARMAPERPIACENZANEPOTRALLOINTENDERE"}, {"line": 6, "raw": "5^4 δ x^3 2 x^5 g^4 7^3 8^5 STOP", "homophonic": "MEGLIOLAUERITA [STOP] ", "syllabary": "MEGLIOLAUERITA [STOP] "}, {"line": 7, "raw": "A^0 w c 2^5 Δ 6^2 3^4 c N_4 α B^0 r^3 7^3 Ω 7^5 φ 3^3 S^5 r^3 Ω 7^2 g^5 g^5 Γ w φ 7^3 S^5 Ω 7^2 2 2^3 y S^4 5^3 δ x^3 3 x^2 y 8^5 t^2", "homophonic": "EILCAPODEL [N_4] QSIRITRAEDIMASITROUAUAUIERIMATROOCINMEMIGLIALONTANO", "syllabary": "EILCAPODEL [N_4] CHESIRITRAEDIQUASITROUAUAUIERIQUATROOCINQUEMIGLIALONTANO"}, {"line": 8, "raw": "3^5 Z^1 y^5 x^2 7^2 F r^3 3^3 2^4 g^5 L^5 3 y 3^5 7^4 3 H 3 g^2 0 8^5 3^3 Z^3 3 δ 7^5 6 A^0 w c r^3 δ t^2 7^4 4^3 3 y w 3 2^2 5^2 y^3 t^2 3 H w Ω 7^4", "homophonic": "DABUFALOROSIDICEUAUAANDAREALAUOTTADIBIAGRASEILSIGNOREGIANIACOMOFINOALITRE", "syllabary": "DABUFALOROPERSIDICEUAUAANDAREALAUOCONTADIBIAGRASEILSIGNOREGIANIACOMOFINOALITRE"}, {"line": 9, "raw": "6^5 7^4 D r^3 Ω 7^5 y y^4 7^3 6 r^3 c^n 2^4 d 8^2 t^1 5^4 7^2 3^3 Γ 2 5^3 t^3 3^3 3 d 5^4 F y^5 y 8^4 7^3 φ y^3 t^2 3 5^3 x^5 t^2 F 3 H 2 δ H w 2", "homophonic": "PARESITRANFERISSICERTONUMERODIUOMINIDIARMEFANTERIEFINOAMILANOALOGLIO", "syllabary": "PARECHESITRANFERISSICERTONUMERODIUOMINIDIARMEPERFANTERIEFINOAMILANOPERALOGLIO"}, {"line": 10, "raw": "3 r^5 y 0 7^3 6 8^2 y^5 t^2 t^4 c Z^2 d 4^2 3^3 6^2 d 8^5 8^4 r^3 t^4 r^4 F φ 6 r^4 y 3^2 r^3 5^2 y 6 Ω 7^3 3 H 2 w y c^n Ω 7^2 T^0 r^3", "homophonic": "ASANTRISTOFANONELBORGODIPORTATESINESEESSENDOSIMONSTRIALOINTROESI", "syllabary": "ASANCONRISTOFANONELBORGODIPORTATESINESEPERESSENDOSIMONSTRIALOINTROESI"}, {"line": 11, "raw": "3^3 2^4 3 c 2^1 t^4 4^4 y 8^3 3^3 5^3 x^5 t^2 r^4 t^4 7^3 8^2 d t^2 w y 7^4 8^2 0 7^4 3^2 t^2 3 c 2^1 t^3 α M r^3 F^v E 3^4 5^2 y 6 Ω 7^5 t^4 c", "homophonic": "DICEALCUNEGENTIDIMILANOSENERITORNOINRETOTREDONOALCUNIASIHODEMONSTRANEL", "syllabary": "DICEALCUNEGENTIDIMILANOSENERITORNOINRETOCONREDONOALCUNICHECHESIUEDEMONSTRANEL"}, {"line": 12, "raw": "6^2 6^1 x^2 3^3 5^3 x^5 t^2 S^4 H 3 L 7^2 Δ 8^5 3^3 6 6^2 r^3 8^3 2 t^4 g^4 d r^2 3^4 c N_4 D r^1 3 r^3 δ t^2 7^3 3 6 6^4 7^5 g^5 A^0 6 8^5 y 3^2 w c 7^4", "homophonic": "POPULODIMILANOMELATROTADISPOSITIONEUERSODEL [N_4] SUASIGNORIASPERAUAESTANDOILRE", "syllabary": "POPULODIMILANOQUELATROTADISPOSITIONEUERSODEL [N_4] CHESUASIGNORIASPERAUAESTANDOILRE"}, {"line": 13, "raw": "3 Z^1 y^5 x^2 7^2 g^4 n H 2 t^2 3 T^m 3 c 2^1 t^3 5^5 y 3^5 8^3 3^4 H 3 2^3 0 8^5 3^3 5^3 x^5 t^2 y^5 0 H φ y 3^2 δ 7^5 y 3^3 6 r^3 5^4 2 f f φ d 8^4", "homophonic": "ABUFALOROUELLONOAALCUNIMANDATIDELACITTADIMILANOFATLENDOGRANDISSIMEOERTE", "syllabary": "ABUFALOROUELLONOANOALCUNIMANDATIDELACICONTADIMILANOFACONLENDOGRANDISSIMEOGGERTE"}, {"line": 14, "raw": "3 T^m F L 7^2 5^4 0 8^4 y 3^2 3^5 7^4 x^2 7^2 g^4 0 8^2 g^5 δ x^3 φ t t f F M r^4 y 3^2 r^3 3^3 6^2 w g^4 7^3 y^3 2^5 8^5 8^5 c 3^3 6 6^2 r^3 8^3 2 t^4 g^4 d r^2 3^4 c N_4", "homophonic": "ATROMETTENDODARELOROUETTOUAGLIEZZASENDOSIDIPOIUERIFICATATALDISPOSITIONEUERSODEL [N_4] ", "syllabary": "ANOPERTROMECONTENDODARELOROUECONTOUAGLIEAAGPERCHESENDOSIDIPOIUERIFICATATALDISPOSITIONEUERSODEL [N_4] "}, {"line": 15, "raw": "7^3 Ω 7^5 δ 4^2 D T^m t^4 φ 7^4 6 8^5 8^2 F 5^5 7^5 g^3 δ x^3 8^2 F w y 3^3 δ t^5 8^2 STOP", "homophonic": "RITRAGGONEERESTATOMARAUIGLITOINDIGNATO [STOP] ", "syllabary": "RITRAGGOCHENONEERESTATOPERMARAUIGLITOPERINDIGNATO [STOP] "}, {"line": 16, "raw": "A^0 x^2 φ ψ φ d 2^3 8^2 3^4 N_20 r^3 3^3 2^4 Ω 7^2 g^5 d r^3 3 x^1 t^5 x^2 2^2 M 5^2 c 8^2 x^2 y 8^5 t^2 3^5 4^5 H φ 7^5 F Γ w φ 7^3", "homophonic": "ELOEPERCITODE [N_20] SIDICETROUARSIALUNALOCOAMOLTOLONTANODAGALERAUIERI", "syllabary": "ELOEPERCITODE [N_20] SIDICETROUARSIALUNALOCOCHEMOLTOLONTANODAGALERAPERUIERI"}, {"line": 17, "raw": "w c 3^1 2^5 3^3 r^5 g^2 w 3 S^5 x^4 φ 3^4 c 8^1 0 8^2 3^4 0 x^5 7^5 8^2 α f 7^5 y 2^3 3 3 y 3^2 w y c^n 6^5 δ t^3 3 3^4 c Z^5 6 8^5 d 3^2", "homophonic": "ILDUCADISAUOIAMALEEDELTUTTODETLARATORANCIAANDOINPAGNIADELBASTARDO", "syllabary": "ILDUCADISAUOIAQUALEEDELTUCONTODECONLARATOCHEGRANCIAANDOINPAGNIADELBASTARDO"}, {"line": 18, "raw": "3^3 r^5 g^2 w 3 F 5^2 y r^3 δ t^2 7^4 3^3 3 p c Ω 7^4 0 F w c 4^4 t^4 7^5 x^4 D y^1 3^3 5^3 x^5 t^2 w y 3^4 0 8^2 x^2 2^2 3 c 2^5 Δ 6^2 3^4 N_20 α Γ 3 g^4 7^4 x^5 7^4 6 6^2 6 8^5", "homophonic": "DISAUOIAMONSIGNOREDIAULTRETILGENERALEFUDIMILANOINDETTOLOCOALCAPODE [N_20] UAUERELARESPOSTA", "syllabary": "DISAUOIAPERMONSIGNOREDIAULTRECONPERILGENERALECHEFUDIMILANOINDECONTOLOCOALCAPODE [N_20] CHEUAUERELARESPOSTA"}]}, {"id": "F2_674v", "tab": "Folio 2", "folio_ref": "c. 674v · 6 & 8 September 1515", "title": "Secret Buy-Out Terms for Sforza ('a Wife of Royal Blood') & News of Gallarate", "img": "assets/2393_p2.jpg", "asf_url": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133980", "summary": "13 cipher lines detailing the buy-out terms, followed by the clear 8 Sept dusk postscript.", "eng": "<div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>…concerning the accord discussed in recent days <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[?]</span>, and to reach its final conclusion; by the end of today [6 Sept] one ought to learn what came of it. The terms under negotiation and promised, as I learn from someone in a position to know the truth, were as follows: that <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span> would be obliged to give the <strong>Duke of Milan [Massimiliano Sforza]</strong>, should he agree to accept them, an estate yielding <strong>30,000 or 40,000 francs</strong> of annual income, a pension of <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[?]</span> thousand francs, the command (<em>condotta</em>) of <strong>100 lances</strong>, and <strong>a wife of royal blood</strong>;</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>that <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span> would pay the <span class=\"nom\" title=\"Code .20. in manuscript\">Swiss<sup class=\"nom-code\">.20.</sup></span> <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[600,000/700,000?]</span> crowns — namely <strong>200,000 immediately</strong> and the remainder over <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[2–3?]</span> years in installments — plus an annual pension of <strong>40,000 crowns</strong> so as to employ them in his <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[defense?]</span>, with an obligation to keep <strong>6,000</strong> of them in his pay in peace and war. The terms he offers them are enormous, so <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[many expect]</span> the accord may go through, though I leave it to the outcome. As for how many <span class=\"nom\" title=\"Code .20. in manuscript\">Swiss<sup class=\"nom-code\">.20.</sup></span> are presently in Milan and in the field, Your Lordships can easily learn via Milan, from which I am absent.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span>Nothing else occurs to me for the present save to commend myself to Your Lordships, whom may God preserve. <strong>6 September 1515, in Vercelli.</strong><br><em>Your Most Excellent Lordships' orator, Francesco Pandolfini.</em></div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><strong>Held until the 8th [September] at the 24th hour [dusk]:</strong> Just a short while ago a special messenger arrived from <strong>Sebastiano Ferrero</strong>, former Treasurer-General of Milan, sent here to his son the Bishop of Vercelli [Agostino Ferrero], informing him that <strong>yesterday [7 Sept, at Gallarate] the accord was concluded between the Most Christian King and the Swiss</strong>; so that Your Lordships may learn as much as I know, I enclose the copy of that letter…</div>", "dip": "<div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>…dello acordo ragionato di passati <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[in mepacila?]</span>, et per haverne la totale conclusione; et doverebesi per tucto oggi intendere quello che ne sarà seguito. Et le conditioni che si tractavano et che erano sute promesse, io intendo di chi ne può sapere il vero, erano le sottoscripte: et che <span class=\"nom\" title=\"Code .4. in manuscript\">il Re<sup class=\"nom-code\">.4.</sup></span> fussi obligato dare al Duca di Milano, volendo lui acceptarle, uno stato a trenta o quaranta mila franchi di rendita, et una pensione di <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[quanta?]</span> mila franchi, et lo condocto di cento lance, et <strong>una moglie di sangue regio</strong>;</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>che <span class=\"nom\" title=\"Code .4. in manuscript\">il Re<sup class=\"nom-code\">.4.</sup></span> pagassi alli <span class=\"nom\" title=\"Code .20. in manuscript\">Svizzeri<sup class=\"nom-code\">.20.</sup></span> <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[sei/sette?]</span>cento mila scudi, cioè dugento mila di presente et il restante in <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[due/tre?]</span> anni in varie paghe, et che dessi loro quaranta mila scudi l'anno di pensione per potersi servire di loro in sua <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[difesa?]</span>, et con questo che fussi obligato tenere di loro a soldo suo se[i]mila di pace et guerra. Et li partiti fa loro sono grandissimi, onde <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[si persuadono?]</span> che lo acordo possa riuscire, di che io mi rimecto al successo. Et che quantità de' <span class=\"nom\" title=\"Code .20. in manuscript\">Svizzeri<sup class=\"nom-code\">.20.</sup></span> si trovano al presente in Milano, et che numero se ne trovi in campo, Vostre Signorie lo possono facilmente intendere per via [di] Milano, da il quale si trovò assente.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span>Né altro per la presente mi occorre che a V.S. raccomandarmi: quas conservet Deus die VI Septembris 1515 in Verzelli. E.V.D. or[ator] Franciscus Pandulphinus.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span>Tenuta a dì VIII et hor[e] XXIII: Et poco fa è venuto uno homo aposta da Sebastiano Ferriero general[e] che fu di Milano mandato qui al Vescovo di Verzelli suo figlolo, dandoli notitia come hieri fu concluso lo accordo fra il X[ristianissi]mo et li svizeri: et perché V.S. ne intendino quel tanto che io ne so, mando a quelle la copia della sopradecta l[ette]ra…</div>", "raw": [{"line": 1, "raw": "3^4 H 2 3 0 2 d 3^2 7^5 4^3 2 t^5 8^2 3^3 6^5 6 r^5 8^3 w y 5^4 6^5 2^3 H 3 F α Γ 3 g^4 d t^4 x^5 8^2 8^5 x^4 c^n 0 x^1 r^3 2 t^4 A^0 3^2 g^4 d", "homophonic": "DELOATORDORAGIONATODIPASSATIINMEPACILAUAUERNELATOTALETLUSIONEEDOUER", "syllabary": "DELOACONORDORAGIONATODIPASSATIINMEPACILAPERCHEUAUERNELATOTALECONLUSIONEEDOUER"}, {"line": 2, "raw": "7^4 Z^4 r^3 α 8^1 0 8^2 2 δ H w w y 8^4 y 3^4 7^4 S^4 H 2 D t^4 r^5 7^5 r^4 δ p w 8^2 F r^4 x^5 2^2 r^5 g^1 6 y 8^2 c^n α x^5 x^1 y^4", "homophonic": "REBESITUTTOOGLIINTENDEREMELONESARASEGUITOSELACOSAUUSNTOLALUFE", "syllabary": "REBESICHETUCONTOOGLIINTENDEREQUELOCHENESARASEGUITOPERSELACOSAUUSNTOCHELALUFE"}, {"line": 3, "raw": "r^3 6^1 2 0 7^4 3^4 7^4 φ M Γ 3 7^5 F^0 3 c 2^1 t^2 A^0 x^4 c^n 3^3 8^3 2 t^3 D r^3 Ω 7^5 0 8^5 g^5 t^2 F D φ 7^5 t^2 r^1 8^4 L 7^2 5^4 6 r^4 T^0 D", "homophonic": "SIPUOTREDEREEAUARAUALCUNOELEDITIONISITRATTAUANOERANOSUTETROMESSEE", "syllabary": "SIPUOCONREDEREECHEUARAUALCUNOELEDITIONICHESITRACONTAUANOPERCHEERANOSUTETROMESSEECHE"}, {"line": 4, "raw": "w 2 w y 8^4 y 3^2 3^3 0 Γ w t^4 6^1 2 r^5 α φ w c g^4 7^2 φ 7^5 t^2 x^4 r^2 H 2 6 0 7^3 L 8^4 A^0 N_4 y^1 6 r^3 2 Z x^3 4^5 8^2 3^5 7^4", "homophonic": "IOINTENDODITUINEPUOSAEILUEROERANOLESOLOSTRITTEE [N_4] FUSSIONLIGATODARE", "syllabary": "IOINTENDODICONUINEPUOSACHEEILUEROERANOLESOLOSCONRITTEE [N_4] FUSSIONELIGATODARE"}, {"line": 5, "raw": "3 c 3^1 2^5 3^3 5^3 x^5 t^2 g^2 x^4 y 3^2 x^1 w 3 0 H φ L 8^5 d x^4 p t^2 6 8^5 8^2 3 Ω 7^4 y 8^5 2 S^5 7^5 y 8^5 5^3 x^5 f 7^5 y 0 Γ w 3^3", "homophonic": "ALDUCADIMILANOUOLENDOLUIATLETTARLEUNOSTATOATRENTAOMARANTAMILARANTUIDI", "syllabary": "ALDUCADIMILANOUOLENDOLUIACONLETTARLEUNOSTATOATRENTAOQUARANTAMILAGRANCONUIDI"}, {"line": 6, "raw": "7^4 y 3^3 8^5 A^0 p t^5 6^4 y r^3 2 t^4 3^3 S^5 y 8^5 5^3 x^5 f 7^5 y 0 Γ w F x^2 c^n 3^2 0 8^2 3^3 2^4 y 8^2 x^5 y 2^4 F p t^5 5^2 δ x^3 φ 3^3 r^5 y 4^1 φ 7^4 4^3 2", "homophonic": "RENDITAEUNAPENSIONEDIMANTAMILARANTUILODOTTODICENTOLANCEUNAMOGLIEDISANGUEREGIO", "syllabary": "RENDITAEUNAPENSIONEDIQUANTAMILAGRANCONUIPERLODOCONTODICENTOLANCEPERUNAMOGLIEDISANGUEREGIO"}, {"line": 7, "raw": "N_4 6^5 4^5 6 r^3 N_20 t^4 5^2 2^4 y 8^2 5^3 x^5 6 2^1 3^3 2^3 2 φ 3^1 4^4 y 8^2 5^3 x^5 3^3 L 7^4 r^4 y 8^4 F w c 7^4 6 8^5 y 8^4 w y 3^1 3^4 w", "homophonic": " [N_4] PAGASSI [N_20] NEMOCENTOMILASCUDICIOEDUGENTOMILADITRESENTEILRESTANTEINDUDEI", "syllabary": " [N_4] PAGASSI [N_20] NEMOCENTOMILASCUDICIOEDUGENTOMILADITRESENTEPERILRESTANTEINDUDEI"}, {"line": 8, "raw": "3 n H w w y g^5 7^3 φ 6^5 δ Γ φ A^0 D 3^4 6 r^3 x^2 7^2 S^5 7^5 y 8^5 5^3 x^5 6 2^1 3^3 x^5 n H 2 3^3 6^4 y r^3 2 t^4 α 6^2 8^4 d r^3 r^4 d", "homophonic": "ALLIINUARIEPAGUEEDESSILOROMARANTAMILASCUDILALLODIPENSIONEPOTERSISER", "syllabary": "ALLIINUARIEPAGUEECHEDESSILOROQUARANTAMILASCUDILALLODIPENSIONECHEPOTERSISER"}, {"line": 9, "raw": "g^3 7^4 3^3 x^2 7^2 w y r^1 3 3 f φ 3^3 A^0 c^n 5^4 6 8^2 D y^1 6 r^3 2 Z x^3 4^5 8^2 8^4 t^4 7^4 3^3 x^2 7^2 T 3 r^2 c 3^2 r^1 2 r^4 5^3 x^5 3 g^0", "homophonic": "UIREDILOROINSUAAEDIEMESTOFUSSIONLIGATOTENEREDILOROHASOLDOSUOSEMILAAH", "syllabary": "UIREDILOROINSUAAGEDIEMESTOCHEFUSSIONELIGATOTENEREDILOROUASOLDOSUOSEMILAAN"}, {"line": 10, "raw": "3^3 6^5 2^4 F 4^1 φ d H 3 A^0 x^3 6^5 d 8^3 8^3 y^5 x^2 7^2 w c 4^2 r^2 t^2 δ 7^5 y 3^3 6 r^3 5^3 F 2 0^2 r^4 8^3 r^3 α r^1 3 3^2 t^2 c^n x^2 3 0 2 d 3^2", "homophonic": "DIPACEGUERLAELIPARTITIFALOROILGOSONOGRANDISSIMIOHOSETISISUADONOLOATORDO", "syllabary": "DIPACEPERGUERLAELIPARTITIFALOROILGOSONOGRANDISSIMIPEROCOSETISICHESUADONOLOACONORDO"}, {"line": 11, "raw": "6^2 6 r^5 t^4 δ 6 w 7^4 3^3 D w 2 5^3 7^3 5^4 0 8^2 3 c r^1 H φ 6 r^2 A^0 D S^5 y 8^3 8^5 N_20 r^3 Ω 7^2 g^5 t^2 3 c L 7^4 r^4 y 8^4 w y 5^3 x^5 t^2", "homophonic": "POSSANEGSIREDIIOMIRIMETTOALSULESSOEMANTITA [N_20] SITROUANOALTRESENTEINMILANO", "syllabary": "POSSANEGSIREDICHEIOMIRIMECONTOALSULESSOECHEQUANTITA [N_20] SITROUANOALTRESENTEINMILANO"}, {"line": 12, "raw": "F D t^1 5^4 7^2 r^4 t^4 Ω 7^2 g^3 w y 2^5 Δ 6^2 g^2 6 Ω 7^4 r^3 δ t^2 7^3 φ x^2 6^2 6 r^2 t^2 c^n y^5 2^3 c 5^4 y 8^4 w y 8^4 y 3^4 7^4 α g^3 3", "homophonic": "NUMEROSENETROUIINCAPOUOSTRESIGNORIELOPOSSONOFACILMENTEINTENDEREUIA", "syllabary": "PERCHENUMEROSENETROUIINCAPOUOSTRESIGNORIELOPOSSONOFACILMENTEINTENDERECHEUIA"}, {"line": 13, "raw": "5^3 x^5 t^2 3^5 w c S^5 x^4 r^3 Ω 7^2 g^2 3 6 r^4 y 8^4 STOP", "homophonic": "MILANODAILMALESITROUOASSENTE [STOP] ", "syllabary": "MILANODAILQUALESITROUOASSENTE [STOP] "}]}, {"id": "F3_674bis_r", "tab": "Folio 3", "folio_ref": "c. 674 bis r · 8 September 1515", "title": "One Million Gold Crowns, Warning of a Naples Invasion & Sforza 'Prisoner in a Castle'", "img": "assets/2393_p3.jpg", "asf_url": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133981", "summary": "Clear breakdown of the 1M gold crown Treaty of Gallarate interleaved with two stark cipher warnings (10 lines).", "eng": "<div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span>…in which not all the particulars are given, since the General wrote them to the Bishop in another letter. The sum the Most Christian King is giving the Swiss, I gather, is <strong>one million gold crowns</strong> — 300,000 for three pay installments, 400,000 for the Treaty of Dijon [1513], and 300,000 for restoring the alpine valleys — with an obligation to keep 6,000 of them permanently in his pay. According to the General, the Swiss must even restore <strong>Bellinzona</strong>. Having the courier <strong>\"il Diavolaccio\" (\"the Little Devil\")</strong> here, I thought it best to dispatch him post-haste… until I have specific orders from you, I will not leave the Pope's orator, doing whatever he specifically does.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>And the conquest of the State of Milan can by now be called finished, since <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span> has with him the <span class=\"nom\" title=\"Code .15. in manuscript\">Venetians<sup class=\"nom-code\">.15.</sup></span> and the <span class=\"nom\" title=\"Code .20. in manuscript\">Swiss<sup class=\"nom-code\">.20.</sup></span>; I persuade myself that <strong>this very year he will be able to attempt the conquest of the Kingdom of Naples</strong>. And I also hear <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[from those who sought?]</span> six months' pay for <span class=\"nom\" title=\"Code .22. in manuscript\">[mercenaries?]<sup class=\"nom-code\">.22.</sup></span>, that it hardly seems reasonable they would incur such an expense without producing some fruit. And the King's army, since the day before yesterday [6 Sept], has been encamped at <strong>Binasco</strong>.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span>I will not write Your Lordships any particulars of the King's army or of Milan, both because I do not know them well and because I persuade myself you will learn everything by way of Piacenza.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>And as Your Lordships will see from the copy of the letter, a <strong>very weak offer</strong> has been made to the Duke of Milan [Massimiliano Sforza]; and if he refuses to accept it, I persuade myself that <strong>he will easily end up a prisoner in a castle</strong> — as I read in a letter written by a man of standing <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[?]</span>.</div>", "dip": "<div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span>…nella qual non si narrano tucti li particulari per haverli il d[ec]to General[e] per altra scripti al sopradecto Vescovo. La somma de' dan[ar]i che dà il X[ristianissi]mo alli svizeri ritragho che sono <strong>un milion d'oro</strong>, cioè trecento mila per 3 paghe, 400 mila per lo accordo di Digiuno et 300 mila per restituir le valli: et ha Sua M[aest]à obligho di haver a tener VI mila di loro sempre a soldo suo… trovandomi io qui <strong>il Diavolaccio corriere</strong> mi è parso spacciarlo in diligentia… non mi partirò dallo or[ator]e del papa, facendo quello che particularmente farà lui.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>Et la impresa dello Stato di Milano si può oramai dire expedita, havendo il <span class=\"nom\" title=\"Code .4. in manuscript\">Re<sup class=\"nom-code\">.4.</sup></span> seco li <span class=\"nom\" title=\"Code .15. in manuscript\">Veneziani<sup class=\"nom-code\">.15.</sup></span> et li <span class=\"nom\" title=\"Code .20. in manuscript\">Svizzeri<sup class=\"nom-code\">.20.</sup></span>; mi persuado che <strong>questo anno potrà temptare la impresa del Reame di Napoli</strong>; et io intendo di coloro che <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[essendone suta a loro ricercata?]</span> a soldi di sei mesi li <span class=\"nom\" title=\"Code .22. in manuscript\">[.22.?]<sup class=\"nom-code\">.22.</sup></span>, che non pare ragionevole che voglino fare una spesa tale senza fare qualche fructo. Et lo exercito del Re fin d'avanti hieri si trovava a Binasco.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span>Io non scriverò alle S.V. alcuno particulare dello esercito del Re et di Milano et per non li intendere bene et per persuadermi che quelle ne intenderanno il tutto per via di Piacenza.</div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>Et che Vostre Signorie vedranno per la copia della lectera, al Duca di Milano è suto facto <strong>un partito molto debole</strong>, et se lui non lo voglia acceptare, io mi persuado che lui <strong>facilmente habbia a restare prigione [in] un castello</strong> — che io ho lecto quale scrive uno homo di conto <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[che non pare de rimare?]</span>.</div>", "raw": [{"line": 1, "raw": "A^0 x^5 w Δ L 7^4 r^5 3^4 H 2 6 8^5 8^2 3^3 5^3 x^5 t^2 r^3 6^1 2", "homophonic": "ELAITRESADELOSTATODIMILANOSIPUO", "syllabary": "ELAITRESADELOSTATODIMILANOSIPUO"}, {"line": 2, "raw": "2 7^5 5^5 w 3^3 7^4 φ ψ 6^4 3^3 8^5 F Γ 3 g^4 y 3^2 w c N_4 r^4 2^2 x^3 N_15 F x^3 N_20 5^3 α r^1 3 3^2 D Z", "homophonic": "ORAMAIDIREEPPEDITAUAUENDOIL [N_4] SECOLI [N_15] LI [N_20] MISUADON", "syllabary": "ORAMAIDIREEPPEDITAPERUAUENDOIL [N_4] SECOLI [N_15] PERLI [N_20] MICHESUADOCHENE"}, {"line": 3, "raw": "S^4 6 8^2 3 n H 2 6^2 Ω 7^5 8^4 Δ L 8^5 7^4 x^5 w Δ L 7^4 r^5 3^4 c 7^4 3 5^4 3^3 t^5 6^2 x^3 F 3 c 2^1 t^3 w 2 w y 8^4 y 3^2", "homophonic": "MESTOALLOPOTRATETTARELAITRESADELREAMEDINAPOLIALCUNIIOINTENDO", "syllabary": "QUESTOALLOPOTRATETTARELAITRESADELREAMEDINAPOLIPERALCUNIIOINTENDO"}, {"line": 4, "raw": "3^3 2^2 x^2 7^2 D 2 c D T^m y^3 6^4 r^5 x^3 3^2 y 8^3 3^3 2^4 d x^4 r^4 y 3^2 t^4 r^1 8^5 5^5 x^2 7^2 7^3 2^4 d 2^5 7^4", "homophonic": "DICOLOROOLFIPESALIDONTIDICERLESENDONESUTAMALORORICERCARE", "syllabary": "DICOLOROCHEOLCHENOFIPESALIDONTIDICERLESENDONESUTAMALORORICERCARE"}, {"line": 5, "raw": "Z 3 r^2 c 3^3 3^3 r^4 w 5^4 r^3 x^3 N_22 D M 6^5 7^4 7^5 4^3 2 t^4 g^2 x^4 D g^2 δ x^3 t^2 y^5 7^4 p t^5 6 6^4 r^5", "homophonic": "NASOLDIDISEIMESILI [N_22] APARERAGIONEUOLEUOGLINOFAREUNASPESA", "syllabary": "NEASOLDIDISEIMESILI [N_22] CHECHEPARERAGIONEUOLECHEUOGLINOFAREUNASPESA"}, {"line": 6, "raw": "8^5 x^4 T^~ y^5 7^4 S^5 c 0 f 7^1 0 8^2 A^0 x^2 φ ψ φ d 2^3 8^2 3^4 c 7^4 y^3 y 3^5 g^5 y 8^3 Γ φ 7^3 r^3 Ω 7^2 g^5 g^5 3 Z^3 t^5 6 2^2 A^0", "homophonic": "TALEEFAREMALTRUTTOELOEPERCITODELREFINDAUANTIUERISITROUAUAABINASCOE", "syllabary": "TALEEFAREQUALCONGRUCONTOELOEPERCITODELREFINDAUANTIUERISITROUAUAABINASCOE"}, {"line": 7, "raw": "A^0 D g^2 6 Ω 7^4 r^3 δ t^2 7^3 φ g^4 d 7^5 n H 2 α x^5 2^2 6^3 3 3^4 H 3 x^4 0 8^4 7^5 3 c 3^1 2^5 3^3 5^3 x^5 t^2 φ r^1 8^2 y^5 0 8^2", "homophonic": "EUOSTRESIGNORIEUERRALLOLACOPIADELALETTERAALDUCADIMILANOESUTOFATTO", "syllabary": "ECHEUOSTRESIGNORIEUERRALLOCHELACOPIADELALECONTERAALDUCADIMILANOESUTOFACONTO"}, {"line": 8, "raw": "p y 6^5 d 8^3 8^2 5^2 c 8^2 3^4 Z^2 x^4 F r^4 x^1 w M x^2 g^2 δ x^3 3 3 0 H φ L 8^5 7^4 w 2 5^3 α r^1 3 3^2 D x^1 w", "homophonic": "UNPARTITOMOLTODEBOLESELUIALOUOGLIAATLETTAREIOMISUADOLUI", "syllabary": "UNPARTITOMOLTODEBOLEPERSELUICHELOUOGLIAACONLETTAREIOMICHESUADOCHELUI"}, {"line": 9, "raw": "y^5 2^3 c 5^4 y 8^4 Γ 3 Z^3 3 3 7^4 6 8^5 7^4 L 7^3 4^3 2 t^4 α p y 2^5 6 8^4 x^2 D w 2 Γ 2 x^4 0 8^2 S^5 x^4 6 0 7^3 g^4 p t^2 Γ 2 5^2 3^3 c^n 8^2", "homophonic": "FACILMENTEUABIAARESTARETRIGIONEUNCASTELOIOUOLETTOMALESTRIUEUNOUOMODITO", "syllabary": "FACILMENTEUABIAARESTARETRIGIONECHEUNCASTELOCHEIOUOLECONTOQUALESCONRIUEUNOUOMODITO"}, {"line": 10, "raw": "S^4 M 6^5 2^4 3^4 7^3 5^5 7^4 STOP", "homophonic": "MEAPACEDERIMARE [STOP] ", "syllabary": "QUECHEPACEDERIMARE [STOP] "}]}, {"id": "F4_674bis_v", "tab": "Folio 4", "folio_ref": "c. 674 bis v · 8 September 1515 (Night)", "title": "Duke of Guelders, 'il Diavolaccio' & the Breaking-News 'Suggellando' Postscript", "img": "assets/2393_p4.jpg", "asf_url": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133982", "summary": "8 cipher lines (including the 5-line postscript added while sealing the envelope) + autograph note to Lorenzo de' Medici.", "eng": "<div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>The day before yesterday [6 Sept] about <strong>fifty horsemen</strong> passed through here [Vercelli], and it has been reliably reported that among them was the <strong>Duke of Guelders [Charles II of Egmond]</strong>, heading back toward France; up to the present I have not been able to learn the specific reason.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><strong><em>Il Diavolaccio</em></strong> departs at this very instant; and so that he arrives safely — since travel through Lombardy is perilous — I am routing him via <strong>Turin, Savona, and the Genoa road</strong>. I have paid him 20 gold ducats in coin and promised him Your Lordships will satisfy him there; please reimburse Francesco Giraldi. Fare well.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><strong><em>While sealing the present letter, I received letters…</em></strong></div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>…from a friend in the camp, dated yesterday evening [7 Sept] <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[?]</span>, giving notice that <strong>the accord was concluded between <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span> and the <span class=\"nom\" title=\"Code .20. in manuscript\">Swiss<sup class=\"nom-code\">.20.</sup></span></strong>, and that the <strong>Spanish</strong> were <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[moving?]</span> to unite; that the <span class=\"nom\" title=\"Code .20. in manuscript\">Swiss<sup class=\"nom-code\">.20.</sup></span> <strong>had already departed, withdrawing</strong>; and that <strong>the camp of <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span> was marching toward Lodi</strong>. And in other letters he writes that the orator of <span class=\"nom\" title=\"Code .2. in manuscript\">Pope Leo X<sup class=\"nom-code\">.2.</sup></span> and I must not depart from here toward <span class=\"nom\" title=\"Code .4. in manuscript\">King Francis I<sup class=\"nom-code\">.4.</sup></span> <strong>without a safe-conduct</strong> <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[?]</span> out of regard for the talk that is going around.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><em>[Autograph cover note directly to Lorenzo de' Medici:]</em> Most Illustrious Lord, since I am sending Your Lordship the copy of what I write to Florence, nothing else remains for me to say save to commend myself to you, begging you to order me what I am to do: for not knowing what the troops of Our Lord [Pope Leo X] and of Your Lordship are doing, I remain suspended and uncertain, and in this place I intend to await your orders.</div>", "dip": "<div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>D'avant'hieri passoron qui circa cinquanta cavalli, et è suto avisato per certo che vi era il <strong>Duca di Gheldria</strong>, che se ne andava alla volta di Francia; et fino al presente non [ho] possuto intendere la causa particulare.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><strong>Il Diavolaccio</strong> parte in q[ue]sto punto: et perché venga securo, passandosi mal volentieri per Lombardia, lo mando per Turino et ad Savona, et per il cammino di Genova. Io li ho pagato ducati XX d'oro in oro: et promessoli che V.S. costì lo contenteranno; quelle si degnino farne pagarli ad Francesco Giraldi… quae bene valeant.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><strong>Suggellando la pr[esen]te ho havuto l[ette]re</strong></div><div class=\"enc-block\"><span class=\"enc-tag\">Decrypted cipher</span>di uno amico di campo, date hier sera <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[da ?]</span>, et dà notitia che <strong>lo accordo era concluso tra <span class=\"nom\" title=\"Code .4. in manuscript\">il Re<sup class=\"nom-code\">.4.</sup></span> et li <span class=\"nom\" title=\"Code .20. in manuscript\">Svizzeri<sup class=\"nom-code\">.20.</sup></span></strong>, et che li <strong>Spagnoli</strong> <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[condocto?]</span> per andarsi a riunire; che li <span class=\"nom\" title=\"Code .20. in manuscript\">Svizzeri<sup class=\"nom-code\">.20.</sup></span> <strong>se ne erano partiti ritirandosi</strong>, et che <strong>il campo del <span class=\"nom\" title=\"Code .4. in manuscript\">Re<sup class=\"nom-code\">.4.</sup></span> se ne andava alla volta di Lodi</strong>; et in altre scrive che lo oratore del <span class=\"nom\" title=\"Code .2. in manuscript\">Papa<sup class=\"nom-code\">.2.</sup></span> et io non partimo di qui per verso il <span class=\"nom\" title=\"Code .4. in manuscript\">Re<sup class=\"nom-code\">.4.</sup></span> <strong>senza salvo condocto</strong> <span class=\"unc\" title=\"Uncertain / unresolved reading (41/769 cipher words = 5.33% across 4 folios)\">[?]</span> respecto allo parlare che si fa.</div><div class=\"clr-block\"><span class=\"clr-tag\">Clear text</span><em>[Nota autografa a Lorenzo de' Medici:]</em> Ill[ustrissi]mo S[igno]re, per mandare io a V[ost]ra S[ignori]a la copia di q[ue]llo scrivo a Firenze, no[n] mi achade altro dire che a quella racomandarmi pregandola a volermi ordinare quello che io habbia a fare: ché per no[n] sapere q[ue]l faccino le genti di N[ostro] S[ignore] et di V.S. sto sospeso et ambiguo et in q[uesto] luogo penso attenderne l'ordine.</div>", "raw": [{"line": 1, "raw": "3^3 g^5 y 8^3 φ 7^3 6^5 6 r^2 7^2 y S^3 2^3 d 2^5 2^3 y S^5 y 8^5 2^5 g^5 H w F φ r^1 8^2 3 g^3 r^5 8^2 α 2^4 d 8^2 D g^3 φ 7^5", "homophonic": "DIUANTIERIPASSORONMICIRCACINMANTACAUALIESUTOAUISATOCERTOUIERA", "syllabary": "DIUANTIERIPASSORONQUICIRCACINQUANTACAUALIPERESUTOAUISATOCHECERTOCHEUIERA"}, {"line": 2, "raw": "w c 3^1 2^5 3^3 δ Γ φ c d 7^3 3 D r^4 t^4 3 y 3^5 g^5 3 H 3 g^2 c 8^5 3^3 f 7^5 y 2^3 3 F 3^4 y^3 t^2 3 c L 7^4 r^4 y 8^4 M 6^2 6 r^1 8^2", "homophonic": "ILDUCADIGUELRRIASENEANDAUAALAUOLTADIRANCIADEFINOALTRESENTEAPOSSUTO", "syllabary": "ILDUCADIGUELRRIACHESENEANDAUAALAUOLTADIGRANCIAPERDEFINOALTRESENTECHEPOSSUTO"}, {"line": 3, "raw": "w y 8^4 y 3^4 7^4 x^5 2^5 g^5 r^5 6^5 d 8^3 2^1 x^5 7^4 STOP", "homophonic": "INTENDERELACAUASAPARTICULARE [STOP] ", "syllabary": "INTENDERELACAUASAPARTICULARE [STOP] "}, {"line": 4, "raw": "3^3 p t^2 3 5^3 2^2 3^3 2^5 Δ 6^2 3^5 8^4 Γ w φ d r^4 7^5 3^2 t^3 6^2 F 3^5 t^2 8^3 8^3 3", "homophonic": "DIUNOAMICODICAPODATEUIERSERADONIPODANOTITIA", "syllabary": "DIUNOAMICODICAPODATEUIERSERADONIPOPERDANOTITIA"}, {"line": 5, "raw": "D x^2 3 0 H 2 d 3^2 φ 7^5 2^2 y 0 x^1 r^2 Ω 7^5 N_4 F x^3 N_20 F D x^3 6 6^5 δ t^2 x^3 c^n 3^2 0 8^2 3 x^3 2^3 α 3 y 3^5 d r^3", "homophonic": "LOATLORDOERACONTLUSOTRA [N_4] LI [N_20] LISPAGNOLIDOTTOALICIANDARSI", "syllabary": "CHELOACONLORDOERACONCONLUSOTRA [N_4] PERLI [N_20] PERCHELISPAGNOLIDOCONTOALICICHEANDARSI"}, {"line": 6, "raw": "3 7^3 p t^3 7^4 D x^3 N_20 r^4 t^4 φ 7^5 t^2 6^5 d 8^3 8^3 7^3 8^3 7^5 y 3^2 r^3 F D w c 2^5 Δ 6^2 3^4 c N_4 r^4 t^4 3 y 3^5 g^5 3 H 3 g^2 0 8^5", "homophonic": "ARIUNIRELI [N_20] SENEERANOPARTITIRITIRANDOSIILCAPODEL [N_4] SENEANDAUAALAUOTTA", "syllabary": "ARIUNIRECHELI [N_20] SENEERANOPARTITIRITIRANDOSIPERCHEILCAPODEL [N_4] SENEANDAUAALAUOCONTA"}, {"line": 7, "raw": "3^3 x^2 3^3 F w y 3 c Ω 7^4 6 0 7^3 g^4 D x^2 2 7^5 8^2 7^4 3^4 c N_2 F w 2 M 6^5 d 8^3 5^2 3^3 S^3 α g^4 d r^2 w c N_4", "homophonic": "DILODIINALTRESTRIUELOORATOREDEL [N_2] IOAPARTIMODIMIUERSOIL [N_4] ", "syllabary": "DILODIPERINALTRESCONRIUECHELOORATOREDEL [N_2] PERIOCHEPARTIMODIQUICHEUERSOIL [N_4] "}, {"line": 8, "raw": "T^~ r^5 g^2 c^n 3^2 0 8^2 α y g^4 H w 7^4 α w 2 x^2 7^4 6 6^4 0 8^2 3 H 2 6^5 d x^5 7^4 D r^3 y^5", "homophonic": "ESAUODOTTONUELIREIOLORESPETTOALOPARLARESIFA", "syllabary": "ESAUODOCONTOCHENUELIRECHEIOLORESPECONTOALOPARLARECHESIFA"}]}];
+const PHRASES = [{"title": "The Road to Marignano", "folio": "Folio 4 · Lines 6–7 (Postscript L3–4)", "en": "…toward Lodi", "tokens": [["3", "A", "bare vowel"], ["H", "LL", "geminator #"], ["3", "A", "bare vowel"], ["g^2", "VO", "V + ^2(O)"], ["0", "L/C", "coda"], ["8^5", "TA", "T + ^5(A)"], ["3^3", "DI", "D + ^3(I)"], ["x^2", "LO", "L + ^2(O)"], ["3^3", "DI", "D + ^3(I)"]]}, {"title": "The Secret Peace Deal", "folio": "Folio 4 · Line 5 (Postscript L2)", "en": "…between [King Francis I] and the [Swiss]", "tokens": [["Ω", "T", "pre-R prefix"], ["7^5", "RA", "R + ^5(A)"], [".4.", "[IL RE]", "nomenclator: Francis I"], ["F", "ET", "logogram"], ["x^3", "LI", "L + ^3(I)"], [".20.", "[SVIZZERI]", "nomenclator: Swiss"]]}, {"title": "Without a Safe-Conduct", "folio": "Folio 4 · Line 8 (Postscript L5)", "en": "…without a safe-conduct", "tokens": [["T^~", "SENZA", "logogram"], ["r^5", "SA", "S + ^5(A)"], ["g^2", "VO", "V + ^2(O)"], ["c^n", "CON", "logogram"], ["3^2", "DO", "D + ^2(O)"], ["0", "C", "Latinate -CT-"], ["8^2", "TO", "T + ^2(O)"]]}, {"title": "A Wife of Royal Blood", "folio": "Folio 2 · Line 6", "en": "…a wife of royal blood (offered to Sforza)", "tokens": [["p", "U", "bare vowel"], ["t^5", "NA", "N + ^5(A)"], ["5^2", "MO", "M + ^2(O)"], ["δ", "G", "bare G"], ["x^3", "LI", "L + ^3(I)"], ["φ", "E", "bare E"], ["3^3", "DI", "D + ^3(I)"], ["r^5", "SA", "S + ^5(A)"], ["y", "N", "bare N"], ["4^1", "GU", "G + ^1(U)"], ["φ", "E", "bare E"], ["7^4", "RE", "R + ^4(E)"], ["4^3", "GI", "G + ^3(I)"], ["2", "O", "bare O"]]}, {"title": "City of Milan (2.0× Compression)", "folio": "Folio 1 · Line 13", "en": "…of the city of Milan", "tokens": [["3^4", "DE", "D + ^4(E)"], ["H", "LL", "geminator #"], ["3", "A", "bare A"], ["2^3", "CI", "C + ^3(I)"], ["0", "C", "Latinate -CT-"], ["8^5", "TA", "T + ^5(A)"], ["3^3", "DI", "D + ^3(I)"], ["5^3", "MI", "M + ^3(I)"], ["x^5", "LA", "L + ^5(A)"], ["t^2", "NO", "N + ^2(O)"]]}];
+
+let currentFolioId = FOLIOS[0].id;
+let currentMode = 'eng';
+let scale = 1.0, tx = 0, ty = 0, dragging = false, sx = 0, sy = 0;
+
+// Scroll progress bar
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('progress').style.width = pct + '%';
+}, { passive: true });
+
+// Phrase Explorer
+function renderPhrase(idx) {
+  const p = PHRASES[idx];
+  document.querySelectorAll('.ptab').forEach((b, i) => b.classList.toggle('active', i === idx));
+  document.getElementById('phrase-meta').textContent = p.folio + ' — hover any token to see how each glyph decodes';
+  document.getElementById('phrase-tokens').innerHTML = p.tokens.map(([g, pt, role]) =>
+    `<div class="ptok"><span class="ptok-g">${g.replace('^','<sup>').replace(/<sup>(.+)/, '<sup>$1</sup>')}</span><span class="ptok-p">${pt}</span><span class="ptok-r">${role}</span></div>`
+  ).join('');
+  document.getElementById('phrase-en').textContent = '“' + p.en + '”';
+}
+document.getElementById('phrase-tabs').innerHTML = PHRASES.map((p, i) =>
+  `<button class="ptab ${i===0?'active':''}" onclick="renderPhrase(${i})">${p.title}</button>`
+).join('');
+renderPhrase(0);
+
+// Manuscript Viewer
+function getFolio(id) { return FOLIOS.find(f => f.id === id) || FOLIOS[0]; }
+
+function renderFolioPane() {
+  const f = getFolio(currentFolioId);
+  document.getElementById('scan-img').src = f.img;
+  document.getElementById('scan-label').textContent = f.tab + ' · ' + f.folio_ref;
+  document.getElementById('scan-asf').href = f.asf_url;
+  resetScan();
+
+  const pane = document.getElementById('text-pane');
+  let bodyHtml = '';
+  if (currentMode === 'eng') {
+    bodyHtml = f.eng;
+  } else if (currentMode === 'dip') {
+    bodyHtml = f.dip;
+  } else {
+    bodyHtml = '<div class="raw-intro"><strong>Untouched Blind C++20 Output:</strong> Raw neutral glyph transcription (gray), blind <code>homophonic</code> decode (ink), and blind <code>syllabary</code> decode (green) — zero human edits.</div>'
+      + f.raw.map(r =>
+        `<div class="raw-row"><span class="raw-lno">L${String(r.line).padStart(2,'0')}</span>`
+        + `<span class="raw-glyphs">${r.raw}</span>`
+        + `<span class="raw-hom"><b>HOM:</b> ${r.homophonic}</span>`
+        + `<span class="raw-syl"><b>SYL:</b> ${r.syllabary}</span></div>`
+      ).join('');
+  }
+  pane.innerHTML = `<div class="folio-heading"><div class="folio-ref">${f.folio_ref}</div><div class="folio-title">${f.title}</div><div class="folio-sum">${f.summary}</div></div>` + bodyHtml;
+  pane.scrollTop = 0;
+}
+
+function selectFolio(id, btn) {
+  currentFolioId = id;
+  document.querySelectorAll('.ftab').forEach(b => b.classList.toggle('active', b.dataset.fid === id));
+  renderFolioPane();
+}
+function setViewMode(mode, btn) {
+  currentMode = mode;
+  document.querySelectorAll('.mbtn').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+  renderFolioPane();
+}
+
+// Pan & Zoom controls on manuscript facsimile
+const stage = document.getElementById('scan-stage');
+const img = document.getElementById('scan-img');
+function applyTransform() { img.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`; }
+function zoomScan(delta) { scale = Math.max(1.0, Math.min(4.2, scale + delta)); if (scale === 1.0) { tx = 0; ty = 0; } applyTransform(); }
+function resetScan() { scale = 1.0; tx = 0; ty = 0; applyTransform(); }
+function toggleBoost() {
+  img.classList.toggle('ink-boost');
+  document.getElementById('btn-boost').classList.toggle('active');
+}
+stage.addEventListener('wheel', e => {
+  e.preventDefault();
+  zoomScan(e.deltaY < 0 ? 0.22 : -0.22);
+}, { passive: false });
+stage.addEventListener('mousedown', e => { dragging = true; sx = e.clientX - tx; sy = e.clientY - ty; });
+window.addEventListener('mousemove', e => { if (!dragging) return; tx = e.clientX - sx; ty = e.clientY - sy; applyTransform(); });
+window.addEventListener('mouseup', () => { dragging = false; });
+
+// CV Matrix cell inspector
+function inspectCell(td) {
+  document.querySelectorAll('.cv-cell.selected').forEach(c => c.classList.remove('selected'));
+  td.classList.add('selected');
+  const [b, s] = td.dataset.glyph.split('^');
+  const vMap = { '5':'A', '4':'E', '3':'I', '2':'O', '1':'U' };
+  document.getElementById('insp-g').innerHTML = `${b}<sup>${s}</sup>`;
+  document.getElementById('insp-v').textContent = td.dataset.syl;
+  const ex = td.dataset.ex === '—'
+    ? 'Not attested in #2393 (predicted by the 15&times;5 grid).'
+    : `Verified in manuscript: <strong>${td.dataset.ex}</strong>.`;
+  document.getElementById('insp-m').innerHTML =
+    `Base glyph: <strong>${td.dataset.desc}</strong> + superscript <code>^${s}</code> (${vMap[s]}).<br>${ex}`;
+}
+
+// Auto-resolve GitHub repository link when hosted on *.github.io
+(function resolveRepoLinks() {
+  if (location.hostname.endsWith('.github.io')) {
+    const user = location.hostname.split('.')[0];
+    const segs = location.pathname.split('/').filter(Boolean);
+    const repo = segs[0] || 'code-breaking';
+    const url = `https://github.com/${user}/${repo}`;
+    document.querySelectorAll('a.repo-link').forEach(a => {
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = `GitHub (${repo}) ↗`;
+    });
+  }
+})();
+
+// Initialize
+renderFolioPane();
+</script>
+</body>
+</html>

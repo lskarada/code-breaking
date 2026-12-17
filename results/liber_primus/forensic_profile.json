@@ -1,0 +1,3442 @@
+{
+  "english_ref": {
+    "ioc": 0.06099,
+    "dbl_rate": 0.02862,
+    "mean_wl": 4.147,
+    "wl_hist": [
+      0.0313,
+      0.2503,
+      0.2282,
+      0.1537,
+      0.0909,
+      0.0793,
+      0.0627,
+      0.0401,
+      0.0326,
+      0.0166,
+      0.0085,
+      0.004,
+      0.0014,
+      0.0005
+    ]
+  },
+  "solved_lp_ref": {
+    "mean_wl": 4.007,
+    "wl_hist": [
+      0.039,
+      0.2423,
+      0.2369,
+      0.1777,
+      0.0754,
+      0.0875,
+      0.0633,
+      0.0336,
+      0.0202,
+      0.0121,
+      0.0054,
+      0.0027,
+      0.0027,
+      0.0013
+    ],
+    "word_prime_sum_rate": 0.1696
+  },
+  "unsolved_aggregate": {
+    "n_pages_with_runes": 55,
+    "n_runes": 12956,
+    "n_words": 2928,
+    "ioc": 0.03448,
+    "entropy": 4.8565,
+    "chi2_unif": 26.36,
+    "best_period": 120,
+    "best_pioc": 0.03511,
+    "best_pioc_z": 2.85,
+    "top5_periods": [
+      [
+        120,
+        0.03511
+      ],
+      [
+        90,
+        0.03503
+      ],
+      [
+        111,
+        0.03495
+      ],
+      [
+        140,
+        0.03492
+      ],
+      [
+        60,
+        0.0349
+      ]
+    ],
+    "doublets": {
+      "pairs": 12955,
+      "doublets": 86,
+      "rate": 0.00663836356619066,
+      "ratio_vs_unif": 0.19251254341952914,
+      "z_vs_unif": -17.36902649966344,
+      "in_word_pairs": 10028,
+      "in_word_doublets": 63,
+      "in_word_rate": 0.006282409254088552,
+      "cross_word_pairs": 2927,
+      "cross_word_doublets": 23,
+      "cross_word_rate": 0.007857874957294158,
+      "cross_line_pairs": 593,
+      "cross_line_doublets": 4,
+      "cross_line_rate": 0.006745362563237774,
+      "diff_nz_chi2": 41.38029372911648,
+      "diff_ioc": 0.03532461477709297,
+      "sum_ioc": 0.03447437767352662,
+      "pdiff_ioc": 0.03491412507529686,
+      "mi_bits": 0.07112652505644272,
+      "mi_excess_bits": 0.027472611044210095,
+      "dbl_by_rune": {
+        "AE": 7,
+        "X": 6,
+        "W": 6,
+        "G": 5,
+        "TH": 4,
+        "J": 4,
+        "N": 4,
+        "OE": 4,
+        "F": 4,
+        "O": 4,
+        "E": 4,
+        "EA": 3,
+        "L": 3,
+        "S": 3,
+        "NG": 2,
+        "Y": 2,
+        "U": 2,
+        "IA": 2,
+        "M": 2,
+        "H": 2,
+        "D": 2,
+        "R": 2,
+        "EO": 2,
+        "T": 2,
+        "I": 2,
+        "C": 1,
+        "A": 1,
+        "P": 1
+      }
+    },
+    "cross_page_pairs": 54,
+    "cross_page_doublets": 0,
+    "cross_page_dbl_rate": 0.0,
+    "word_prime_sum_rate": 0.2114,
+    "top_lag_anomalies": [
+      [
+        1,
+        0.00663836356619066,
+        -17.36902649966344
+      ],
+      [
+        99,
+        0.0398226646962744,
+        3.3183517686721453
+      ],
+      [
+        11,
+        0.029818462726921593,
+        -2.9084131730798815
+      ],
+      [
+        76,
+        0.030434782608695653,
+        -2.517762982248846
+      ],
+      [
+        82,
+        0.030526642846046295,
+        -2.4600544925388697
+      ],
+      [
+        114,
+        0.030758448839744587,
+        -2.313029185157679
+      ],
+      [
+        47,
+        0.03772561778604075,
+        2.0192652462799314
+      ],
+      [
+        91,
+        0.037699183832102606,
+        1.9993891688389167
+      ],
+      [
+        103,
+        0.031276744728857074,
+        -1.9919876238630347
+      ],
+      [
+        129,
+        0.0375769860450612,
+        1.9205860080240549
+      ],
+      [
+        142,
+        0.03722491025440924,
+        1.7011899504259547
+      ],
+      [
+        21,
+        0.03177425589485891,
+        -1.6882294647042537
+      ]
+    ],
+    "unigram_table": [
+      [
+        "F",
+        2,
+        458,
+        0.03535
+      ],
+      [
+        "U",
+        3,
+        450,
+        0.03473
+      ],
+      [
+        "TH",
+        5,
+        455,
+        0.03512
+      ],
+      [
+        "O",
+        7,
+        458,
+        0.03535
+      ],
+      [
+        "R",
+        11,
+        424,
+        0.03273
+      ],
+      [
+        "C",
+        13,
+        443,
+        0.03419
+      ],
+      [
+        "G",
+        17,
+        438,
+        0.03381
+      ],
+      [
+        "W",
+        19,
+        401,
+        0.03095
+      ],
+      [
+        "H",
+        23,
+        414,
+        0.03195
+      ],
+      [
+        "N",
+        29,
+        446,
+        0.03442
+      ],
+      [
+        "I",
+        31,
+        471,
+        0.03635
+      ],
+      [
+        "J",
+        37,
+        450,
+        0.03473
+      ],
+      [
+        "EO",
+        41,
+        399,
+        0.0308
+      ],
+      [
+        "P",
+        43,
+        445,
+        0.03435
+      ],
+      [
+        "X",
+        47,
+        458,
+        0.03535
+      ],
+      [
+        "S",
+        53,
+        434,
+        0.0335
+      ],
+      [
+        "T",
+        59,
+        442,
+        0.03412
+      ],
+      [
+        "B",
+        61,
+        445,
+        0.03435
+      ],
+      [
+        "E",
+        67,
+        439,
+        0.03388
+      ],
+      [
+        "M",
+        71,
+        436,
+        0.03365
+      ],
+      [
+        "L",
+        73,
+        460,
+        0.0355
+      ],
+      [
+        "NG",
+        79,
+        454,
+        0.03504
+      ],
+      [
+        "OE",
+        83,
+        492,
+        0.03797
+      ],
+      [
+        "D",
+        89,
+        439,
+        0.03388
+      ],
+      [
+        "A",
+        97,
+        482,
+        0.0372
+      ],
+      [
+        "AE",
+        101,
+        445,
+        0.03435
+      ],
+      [
+        "Y",
+        103,
+        448,
+        0.03458
+      ],
+      [
+        "IA",
+        107,
+        470,
+        0.03628
+      ],
+      [
+        "EA",
+        109,
+        460,
+        0.0355
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "LP1_S0_WARNING",
+      "name": "A Warning",
+      "pages": "P00-P00",
+      "lp2_pages": "LP1",
+      "is_solved": true,
+      "n_runes": 184,
+      "n_words": 45,
+      "mean_wl": 4.089,
+      "wl_l1_en": 0.3982,
+      "wl_l1_lp": 0.4139,
+      "ioc": 0.06403,
+      "entropy": 4.1648,
+      "chi2_unif": 184.8,
+      "best_period": 52,
+      "best_pioc": 0.10256,
+      "best_pioc_z": 5.7,
+      "top5_periods": [
+        [
+          52,
+          0.10256
+        ],
+        [
+          59,
+          0.09322
+        ],
+        [
+          37,
+          0.09099
+        ],
+        [
+          57,
+          0.09064
+        ],
+        [
+          46,
+          0.08696
+        ]
+      ],
+      "doublets": 5,
+      "dbl_rate": 0.02732,
+      "dbl_ratio": 0.792,
+      "dbl_z": -0.53,
+      "in_word_dbl_rate": 0.02878,
+      "cross_word_dbl_rate": 0.02273,
+      "diff_nz_chi2": 50.72,
+      "diff_ioc": 0.03891,
+      "sum_ioc": 0.04005,
+      "pdiff_ioc": 0.03639,
+      "mi_bits": 1.6063,
+      "mi_excess": -1.4841,
+      "mean_prime": 62.05,
+      "word_prime_sum_rate": 0.1333,
+      "rep_words_3p": 3,
+      "kasiski_reps": {
+        "3": 14,
+        "4": 7,
+        "5": 3,
+        "6": 2
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          44
+        ],
+        [
+          4,
+          33
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          46,
+          32
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "exploit_score": 46.308
+    },
+    {
+      "section_id": "LP1_S1_WELCOME",
+      "name": "Welcome",
+      "pages": "P01-P02",
+      "lp2_pages": "LP1",
+      "is_solved": true,
+      "n_runes": 515,
+      "n_words": 124,
+      "mean_wl": 4.153,
+      "wl_l1_en": 0.296,
+      "wl_l1_lp": 0.2781,
+      "ioc": 0.04049,
+      "entropy": 4.6694,
+      "chi2_unif": 117.54,
+      "best_period": 117,
+      "best_pioc": 0.05385,
+      "best_pioc_z": 3.14,
+      "top5_periods": [
+        [
+          117,
+          0.05385
+        ],
+        [
+          115,
+          0.05333
+        ],
+        [
+          138,
+          0.05193
+        ],
+        [
+          139,
+          0.05156
+        ],
+        [
+          103,
+          0.05049
+        ]
+      ],
+      "doublets": 16,
+      "dbl_rate": 0.03113,
+      "dbl_ratio": 0.903,
+      "dbl_z": -0.42,
+      "in_word_dbl_rate": 0.03069,
+      "cross_word_dbl_rate": 0.03252,
+      "diff_nz_chi2": 26.92,
+      "diff_ioc": 0.03443,
+      "sum_ioc": 0.03529,
+      "pdiff_ioc": 0.0355,
+      "mi_bits": 1.1048,
+      "mi_excess": 0.0045,
+      "mean_prime": 50.52,
+      "word_prime_sum_rate": 0.2177,
+      "rep_words_3p": 6,
+      "kasiski_reps": {
+        "3": 23,
+        "4": 8,
+        "5": 4,
+        "6": 2
+      },
+      "kasiski_top_factors": [
+        [
+          3,
+          30
+        ],
+        [
+          11,
+          29
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          51,
+          21
+        ]
+      ],
+      "exploit_score": 20.516
+    },
+    {
+      "section_id": "LP1_S2_WISDOM",
+      "name": "Some Wisdom",
+      "pages": "P03-P03",
+      "lp2_pages": "LP1",
+      "is_solved": true,
+      "n_runes": 157,
+      "n_words": 31,
+      "mean_wl": 5.065,
+      "wl_l1_en": 0.6989,
+      "wl_l1_lp": 0.6904,
+      "ioc": 0.05251,
+      "entropy": 4.2856,
+      "chi2_unif": 109.54,
+      "best_period": 29,
+      "best_pioc": 0.08161,
+      "best_pioc_z": 4.81,
+      "top5_periods": [
+        [
+          29,
+          0.08161
+        ],
+        [
+          47,
+          0.07801
+        ],
+        [
+          33,
+          0.06768
+        ],
+        [
+          35,
+          0.06571
+        ],
+        [
+          41,
+          0.06504
+        ]
+      ],
+      "doublets": 7,
+      "dbl_rate": 0.04487,
+      "dbl_ratio": 1.301,
+      "dbl_z": 0.71,
+      "in_word_dbl_rate": 0.01587,
+      "cross_word_dbl_rate": 0.16667,
+      "diff_nz_chi2": 29.71,
+      "diff_ioc": 0.0349,
+      "sum_ioc": 0.0359,
+      "pdiff_ioc": 0.0359,
+      "mi_bits": 1.9741,
+      "mi_excess": -1.6512,
+      "mean_prime": 44.76,
+      "word_prime_sum_rate": 0.1613,
+      "rep_words_3p": 3,
+      "kasiski_reps": {
+        "3": 15,
+        "4": 8,
+        "5": 4,
+        "6": 2
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          47
+        ],
+        [
+          3,
+          34
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          12,
+          24
+        ]
+      ],
+      "exploit_score": 27.067
+    },
+    {
+      "section_id": "LP1_S3_KOAN1",
+      "name": "Koan 1",
+      "pages": "P04-P07",
+      "lp2_pages": "LP1",
+      "is_solved": true,
+      "n_runes": 778,
+      "n_words": 210,
+      "mean_wl": 3.705,
+      "wl_l1_en": 0.2859,
+      "wl_l1_lp": 0.26,
+      "ioc": 0.06563,
+      "entropy": 4.149,
+      "chi2_unif": 729.78,
+      "best_period": 112,
+      "best_pioc": 0.0858,
+      "best_pioc_z": 13.53,
+      "top5_periods": [
+        [
+          112,
+          0.0858
+        ],
+        [
+          126,
+          0.0842
+        ],
+        [
+          100,
+          0.08143
+        ],
+        [
+          98,
+          0.08066
+        ],
+        [
+          119,
+          0.08043
+        ]
+      ],
+      "doublets": 14,
+      "dbl_rate": 0.01802,
+      "dbl_ratio": 0.523,
+      "dbl_z": -2.52,
+      "in_word_dbl_rate": 0.01585,
+      "cross_word_dbl_rate": 0.02392,
+      "diff_nz_chi2": 219.13,
+      "diff_ioc": 0.04342,
+      "sum_ioc": 0.04168,
+      "pdiff_ioc": 0.04114,
+      "mi_bits": 1.2142,
+      "mi_excess": 0.4863,
+      "mean_prime": 56.76,
+      "word_prime_sum_rate": 0.1524,
+      "rep_words_3p": 80,
+      "kasiski_reps": {
+        "3": 131,
+        "4": 107,
+        "5": 100,
+        "6": 90
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          1379
+        ],
+        [
+          3,
+          1098
+        ],
+        [
+          4,
+          749
+        ],
+        [
+          7,
+          746
+        ],
+        [
+          14,
+          636
+        ]
+      ],
+      "exploit_score": 135.31
+    },
+    {
+      "section_id": "LP1_S4_LOSS_DIVINITY",
+      "name": "The Loss of Divinity",
+      "pages": "P08-P11",
+      "lp2_pages": "LP1",
+      "is_solved": true,
+      "n_runes": 755,
+      "n_words": 182,
+      "mean_wl": 4.148,
+      "wl_l1_en": 0.185,
+      "wl_l1_lp": 0.2351,
+      "ioc": 0.06122,
+      "entropy": 4.2616,
+      "chi2_unif": 612.53,
+      "best_period": 134,
+      "best_pioc": 0.08483,
+      "best_pioc_z": 11.54,
+      "top5_periods": [
+        [
+          134,
+          0.08483
+        ],
+        [
+          128,
+          0.07396
+        ],
+        [
+          67,
+          0.0735
+        ],
+        [
+          145,
+          0.07264
+        ],
+        [
+          116,
+          0.07241
+        ]
+      ],
+      "doublets": 18,
+      "dbl_rate": 0.02387,
+      "dbl_ratio": 0.692,
+      "dbl_z": -1.6,
+      "in_word_dbl_rate": 0.02618,
+      "cross_word_dbl_rate": 0.01657,
+      "diff_nz_chi2": 125.99,
+      "diff_ioc": 0.03915,
+      "sum_ioc": 0.03943,
+      "pdiff_ioc": 0.03918,
+      "mi_bits": 1.1517,
+      "mi_excess": 0.4016,
+      "mean_prime": 43.46,
+      "word_prime_sum_rate": 0.1374,
+      "rep_words_3p": 48,
+      "kasiski_reps": {
+        "3": 168,
+        "4": 145,
+        "5": 120,
+        "6": 100
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          956
+        ],
+        [
+          4,
+          518
+        ],
+        [
+          3,
+          375
+        ],
+        [
+          8,
+          359
+        ],
+        [
+          16,
+          241
+        ]
+      ],
+      "exploit_score": 112.271
+    },
+    {
+      "section_id": "LP1_S5_KOAN2",
+      "name": "Koan 2",
+      "pages": "P12-P13",
+      "lp2_pages": "LP1",
+      "is_solved": true,
+      "n_runes": 319,
+      "n_words": 88,
+      "mean_wl": 3.625,
+      "wl_l1_en": 0.4284,
+      "wl_l1_lp": 0.3683,
+      "ioc": 0.03898,
+      "entropy": 4.7056,
+      "chi2_unif": 69.45,
+      "best_period": 104,
+      "best_pioc": 0.09135,
+      "best_pioc_z": 5.66,
+      "top5_periods": [
+        [
+          104,
+          0.09135
+        ],
+        [
+          65,
+          0.06718
+        ],
+        [
+          13,
+          0.06618
+        ],
+        [
+          91,
+          0.06593
+        ],
+        [
+          26,
+          0.0646
+        ]
+      ],
+      "doublets": 9,
+      "dbl_rate": 0.0283,
+      "dbl_ratio": 0.821,
+      "dbl_z": -0.6,
+      "in_word_dbl_rate": 0.0303,
+      "cross_word_dbl_rate": 0.02299,
+      "diff_nz_chi2": 32.35,
+      "diff_ioc": 0.03502,
+      "sum_ioc": 0.03438,
+      "pdiff_ioc": 0.03601,
+      "mi_bits": 1.6852,
+      "mi_excess": -0.0932,
+      "mean_prime": 54.41,
+      "word_prime_sum_rate": 0.2159,
+      "rep_words_3p": 2,
+      "kasiski_reps": {
+        "3": 23,
+        "4": 17,
+        "5": 14,
+        "6": 11
+      },
+      "kasiski_top_factors": [
+        [
+          13,
+          146
+        ],
+        [
+          5,
+          62
+        ],
+        [
+          2,
+          55
+        ],
+        [
+          4,
+          53
+        ],
+        [
+          8,
+          53
+        ]
+      ],
+      "exploit_score": 17.106
+    },
+    {
+      "section_id": "LP1_S6_INSTRUCTION",
+      "name": "An Instruction",
+      "pages": "P14-P14",
+      "lp2_pages": "LP1",
+      "is_solved": true,
+      "n_runes": 89,
+      "n_words": 18,
+      "mean_wl": 4.944,
+      "wl_l1_en": 0.6429,
+      "wl_l1_lp": 0.6004,
+      "ioc": 0.05746,
+      "entropy": 4.0554,
+      "chi2_unif": 86.63,
+      "best_period": 28,
+      "best_pioc": 0.21429,
+      "best_pioc_z": 9.7,
+      "top5_periods": [
+        [
+          28,
+          0.21429
+        ],
+        [
+          14,
+          0.14422
+        ],
+        [
+          7,
+          0.08974
+        ],
+        [
+          24,
+          0.07639
+        ],
+        [
+          17,
+          0.07451
+        ]
+      ],
+      "doublets": 3,
+      "dbl_rate": 0.03409,
+      "dbl_ratio": 0.989,
+      "dbl_z": -0.02,
+      "in_word_dbl_rate": 0.02817,
+      "cross_word_dbl_rate": 0.05882,
+      "diff_nz_chi2": 49.07,
+      "diff_ioc": 0.04284,
+      "sum_ioc": 0.0546,
+      "pdiff_ioc": 0.03501,
+      "mi_bits": 2.3171,
+      "mi_excess": -4.1094,
+      "mean_prime": 37.4,
+      "word_prime_sum_rate": 0.2222,
+      "rep_words_3p": 1,
+      "kasiski_reps": {
+        "3": 9,
+        "4": 4,
+        "5": 2,
+        "6": 1
+      },
+      "kasiski_top_factors": [
+        [
+          7,
+          30
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          14,
+          28
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          28,
+          23
+        ]
+      ],
+      "exploit_score": 36.572
+    },
+    {
+      "section_id": "LP2_S01_CROSSES",
+      "name": "Crosses (LP2 00-02)",
+      "pages": "P15-P17",
+      "lp2_pages": "00-02",
+      "is_solved": false,
+      "n_runes": 729,
+      "n_words": 160,
+      "mean_wl": 4.556,
+      "wl_l1_en": 0.2263,
+      "wl_l1_lp": 0.2551,
+      "ioc": 0.03408,
+      "entropy": 4.8384,
+      "chi2_unif": 19.55,
+      "best_period": 123,
+      "best_pioc": 0.04255,
+      "best_pioc_z": 1.87,
+      "top5_periods": [
+        [
+          123,
+          0.04255
+        ],
+        [
+          109,
+          0.04168
+        ],
+        [
+          122,
+          0.04044
+        ],
+        [
+          83,
+          0.03935
+        ],
+        [
+          99,
+          0.03908
+        ]
+      ],
+      "doublets": 4,
+      "dbl_rate": 0.00549,
+      "dbl_ratio": 0.159,
+      "dbl_z": -4.29,
+      "in_word_dbl_rate": 0.00351,
+      "cross_word_dbl_rate": 0.01258,
+      "diff_nz_chi2": 27.67,
+      "diff_ioc": 0.03538,
+      "sum_ioc": 0.03442,
+      "pdiff_ioc": 0.03457,
+      "mi_bits": 0.9043,
+      "mi_excess": 0.1275,
+      "mean_prime": 50.45,
+      "word_prime_sum_rate": 0.2687,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 8,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          17,
+          2
+        ]
+      ],
+      "exploit_score": 6.71
+    },
+    {
+      "section_id": "LP2_S02_SPIRALS",
+      "name": "Spirals (LP2 03-07)",
+      "pages": "P18-P22",
+      "lp2_pages": "03-07",
+      "is_solved": false,
+      "n_runes": 1145,
+      "n_words": 259,
+      "mean_wl": 4.421,
+      "wl_l1_en": 0.2819,
+      "wl_l1_lp": 0.2223,
+      "ioc": 0.03463,
+      "entropy": 4.8371,
+      "chi2_unif": 33.01,
+      "best_period": 123,
+      "best_pioc": 0.04056,
+      "best_pioc_z": 2.3,
+      "top5_periods": [
+        [
+          123,
+          0.04056
+        ],
+        [
+          122,
+          0.03985
+        ],
+        [
+          127,
+          0.0392
+        ],
+        [
+          130,
+          0.03883
+        ],
+        [
+          115,
+          0.03826
+        ]
+      ],
+      "doublets": 6,
+      "dbl_rate": 0.00524,
+      "dbl_ratio": 0.152,
+      "dbl_z": -5.42,
+      "in_word_dbl_rate": 0.00451,
+      "cross_word_dbl_rate": 0.00775,
+      "diff_nz_chi2": 37.85,
+      "diff_ioc": 0.0357,
+      "sum_ioc": 0.03503,
+      "pdiff_ioc": 0.03524,
+      "mi_bits": 0.5934,
+      "mi_excess": 0.099,
+      "mean_prime": 52.99,
+      "word_prime_sum_rate": 0.1931,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 33,
+        "4": 1,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "exploit_score": 8.93
+    },
+    {
+      "section_id": "LP2_S03_BRANCHES",
+      "name": "Branches (LP2 08-14)",
+      "pages": "P23-P29",
+      "lp2_pages": "08-14",
+      "is_solved": false,
+      "n_runes": 1729,
+      "n_words": 385,
+      "mean_wl": 4.491,
+      "wl_l1_en": 0.2168,
+      "wl_l1_lp": 0.2043,
+      "ioc": 0.03446,
+      "entropy": 4.8468,
+      "chi2_unif": 26.88,
+      "best_period": 149,
+      "best_pioc": 0.0407,
+      "best_pioc_z": 3.26,
+      "top5_periods": [
+        [
+          149,
+          0.0407
+        ],
+        [
+          136,
+          0.03961
+        ],
+        [
+          61,
+          0.0382
+        ],
+        [
+          122,
+          0.03795
+        ],
+        [
+          103,
+          0.03794
+        ]
+      ],
+      "doublets": 9,
+      "dbl_rate": 0.00521,
+      "dbl_ratio": 0.151,
+      "dbl_z": -6.67,
+      "in_word_dbl_rate": 0.00521,
+      "cross_word_dbl_rate": 0.00521,
+      "diff_nz_chi2": 31.02,
+      "diff_ioc": 0.03545,
+      "sum_ioc": 0.03461,
+      "pdiff_ioc": 0.03491,
+      "mi_bits": 0.3791,
+      "mi_excess": 0.0518,
+      "mean_prime": 51.08,
+      "word_prime_sum_rate": 0.2104,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 61,
+        "4": 1,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          28
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "exploit_score": 10.46
+    },
+    {
+      "section_id": "LP2_S04_MOBIUS_SQ",
+      "name": "Mobius Sq (LP2 15)",
+      "pages": "P30-P30",
+      "lp2_pages": "15-15",
+      "is_solved": false,
+      "n_runes": 159,
+      "n_words": 37,
+      "mean_wl": 4.297,
+      "wl_l1_en": 0.4612,
+      "wl_l1_lp": 0.4545,
+      "ioc": 0.03598,
+      "entropy": 4.693,
+      "chi2_unif": 34.88,
+      "best_period": 39,
+      "best_pioc": 0.06838,
+      "best_pioc_z": 2.91,
+      "top5_periods": [
+        [
+          39,
+          0.06838
+        ],
+        [
+          35,
+          0.04952
+        ],
+        [
+          25,
+          0.04838
+        ],
+        [
+          43,
+          0.04651
+        ],
+        [
+          26,
+          0.04579
+        ]
+      ],
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_ratio": 0.0,
+      "dbl_z": -2.38,
+      "in_word_dbl_rate": 0.0,
+      "cross_word_dbl_rate": 0.0,
+      "diff_nz_chi2": 33.04,
+      "diff_ioc": 0.03709,
+      "sum_ioc": 0.0362,
+      "pdiff_ioc": 0.03564,
+      "mi_bits": 2.3111,
+      "mi_excess": -1.2682,
+      "mean_prime": 49.74,
+      "word_prime_sum_rate": 0.1622,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          3,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "exploit_score": 8.345
+    },
+    {
+      "section_id": "LP2_S05_MOBIUS",
+      "name": "Mobius (LP2 16-22)",
+      "pages": "P31-P37",
+      "lp2_pages": "16-22",
+      "is_solved": false,
+      "n_runes": 1744,
+      "n_words": 404,
+      "mean_wl": 4.317,
+      "wl_l1_en": 0.1942,
+      "wl_l1_lp": 0.1969,
+      "ioc": 0.03451,
+      "entropy": 4.8457,
+      "chi2_unif": 29.36,
+      "best_period": 150,
+      "best_pioc": 0.03968,
+      "best_pioc_z": 2.74,
+      "top5_periods": [
+        [
+          150,
+          0.03968
+        ],
+        [
+          129,
+          0.03872
+        ],
+        [
+          131,
+          0.03856
+        ],
+        [
+          120,
+          0.03816
+        ],
+        [
+          91,
+          0.03815
+        ]
+      ],
+      "doublets": 10,
+      "dbl_rate": 0.00574,
+      "dbl_ratio": 0.166,
+      "dbl_z": -6.58,
+      "in_word_dbl_rate": 0.00746,
+      "cross_word_dbl_rate": 0.0,
+      "diff_nz_chi2": 28.8,
+      "diff_ioc": 0.03537,
+      "sum_ioc": 0.03445,
+      "pdiff_ioc": 0.0345,
+      "mi_bits": 0.403,
+      "mi_excess": 0.0786,
+      "mean_prime": 51.43,
+      "word_prime_sum_rate": 0.2401,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 62,
+        "4": 2,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          38
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "exploit_score": 9.806
+    },
+    {
+      "section_id": "LP2_S06_MAYFLY",
+      "name": "Mayfly (LP2 23-26)",
+      "pages": "P38-P41",
+      "lp2_pages": "23-26",
+      "is_solved": false,
+      "n_runes": 1021,
+      "n_words": 227,
+      "mean_wl": 4.498,
+      "wl_l1_en": 0.2422,
+      "wl_l1_lp": 0.2481,
+      "ioc": 0.03427,
+      "entropy": 4.8418,
+      "chi2_unif": 21.84,
+      "best_period": 132,
+      "best_pioc": 0.04131,
+      "best_pioc_z": 2.19,
+      "top5_periods": [
+        [
+          132,
+          0.04131
+        ],
+        [
+          147,
+          0.04056
+        ],
+        [
+          87,
+          0.0402
+        ],
+        [
+          109,
+          0.03986
+        ],
+        [
+          130,
+          0.03965
+        ]
+      ],
+      "doublets": 11,
+      "dbl_rate": 0.01078,
+      "dbl_ratio": 0.313,
+      "dbl_z": -4.15,
+      "in_word_dbl_rate": 0.01134,
+      "cross_word_dbl_rate": 0.00885,
+      "diff_nz_chi2": 18.51,
+      "diff_ioc": 0.03476,
+      "sum_ioc": 0.03437,
+      "pdiff_ioc": 0.03437,
+      "mi_bits": 0.6018,
+      "mi_excess": 0.0474,
+      "mean_prime": 50.95,
+      "word_prime_sum_rate": 0.1982,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 15,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "exploit_score": 6.799
+    },
+    {
+      "section_id": "LP2_S07_WING_TREE",
+      "name": "Wing Tree (LP2 27-33)",
+      "pages": "P42-P48",
+      "lp2_pages": "27-33",
+      "is_solved": false,
+      "n_runes": 1647,
+      "n_words": 382,
+      "mean_wl": 4.312,
+      "wl_l1_en": 0.1854,
+      "wl_l1_lp": 0.2061,
+      "ioc": 0.03431,
+      "entropy": 4.8494,
+      "chi2_unif": 19.56,
+      "best_period": 148,
+      "best_pioc": 0.03896,
+      "best_pioc_z": 2.24,
+      "top5_periods": [
+        [
+          148,
+          0.03896
+        ],
+        [
+          135,
+          0.0382
+        ],
+        [
+          141,
+          0.03733
+        ],
+        [
+          60,
+          0.03718
+        ],
+        [
+          69,
+          0.0371
+        ]
+      ],
+      "doublets": 15,
+      "dbl_rate": 0.00911,
+      "dbl_ratio": 0.264,
+      "dbl_z": -5.64,
+      "in_word_dbl_rate": 0.00791,
+      "cross_word_dbl_rate": 0.01312,
+      "diff_nz_chi2": 42.67,
+      "diff_ioc": 0.03548,
+      "sum_ioc": 0.03462,
+      "pdiff_ioc": 0.03494,
+      "mi_bits": 0.3981,
+      "mi_excess": 0.0545,
+      "mean_prime": 51.73,
+      "word_prime_sum_rate": 0.2094,
+      "rep_words_3p": 1,
+      "kasiski_reps": {
+        "3": 48,
+        "4": 3,
+        "5": 1,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          25
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "exploit_score": 8.309
+    },
+    {
+      "section_id": "LP2_S08_CUNEIFORM",
+      "name": "Cuneiform (LP2 34-39)",
+      "pages": "P49-P54",
+      "lp2_pages": "34-39",
+      "is_solved": false,
+      "n_runes": 1466,
+      "n_words": 327,
+      "mean_wl": 4.483,
+      "wl_l1_en": 0.2161,
+      "wl_l1_lp": 0.2508,
+      "ioc": 0.03447,
+      "entropy": 4.8439,
+      "chi2_unif": 27.6,
+      "best_period": 135,
+      "best_pioc": 0.03952,
+      "best_pioc_z": 2.35,
+      "top5_periods": [
+        [
+          135,
+          0.03952
+        ],
+        [
+          121,
+          0.03862
+        ],
+        [
+          149,
+          0.03859
+        ],
+        [
+          73,
+          0.03763
+        ],
+        [
+          142,
+          0.0374
+        ]
+      ],
+      "doublets": 10,
+      "dbl_rate": 0.00683,
+      "dbl_ratio": 0.198,
+      "dbl_z": -5.8,
+      "in_word_dbl_rate": 0.00527,
+      "cross_word_dbl_rate": 0.01227,
+      "diff_nz_chi2": 31.66,
+      "diff_ioc": 0.03538,
+      "sum_ioc": 0.0344,
+      "pdiff_ioc": 0.03463,
+      "mi_bits": 0.4756,
+      "mi_excess": 0.0896,
+      "mean_prime": 51.93,
+      "word_prime_sum_rate": 0.2294,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 41,
+        "4": 2,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          3,
+          26
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "exploit_score": 8.393
+    },
+    {
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "name": "Spiral Branches (40-48)",
+      "pages": "P55-P63",
+      "lp2_pages": "40-48",
+      "is_solved": false,
+      "n_runes": 2408,
+      "n_words": 542,
+      "mean_wl": 4.443,
+      "wl_l1_en": 0.2184,
+      "wl_l1_lp": 0.23,
+      "ioc": 0.03463,
+      "entropy": 4.8464,
+      "chi2_unif": 38.5,
+      "best_period": 110,
+      "best_pioc": 0.03793,
+      "best_pioc_z": 2.99,
+      "top5_periods": [
+        [
+          110,
+          0.03793
+        ],
+        [
+          144,
+          0.03721
+        ],
+        [
+          65,
+          0.03666
+        ],
+        [
+          101,
+          0.03651
+        ],
+        [
+          149,
+          0.03648
+        ]
+      ],
+      "doublets": 16,
+      "dbl_rate": 0.00665,
+      "dbl_ratio": 0.193,
+      "dbl_z": -7.48,
+      "in_word_dbl_rate": 0.00643,
+      "cross_word_dbl_rate": 0.00739,
+      "diff_nz_chi2": 29.45,
+      "diff_ioc": 0.03532,
+      "sum_ioc": 0.03457,
+      "pdiff_ioc": 0.03512,
+      "mi_bits": 0.2776,
+      "mi_excess": 0.0426,
+      "mean_prime": 51.5,
+      "word_prime_sum_rate": 0.1974,
+      "rep_words_3p": 1,
+      "kasiski_reps": {
+        "3": 109,
+        "4": 9,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          2,
+          59
+        ],
+        [
+          3,
+          57
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          4,
+          26
+        ],
+        [
+          10,
+          21
+        ]
+      ],
+      "exploit_score": 12.035
+    },
+    {
+      "section_id": "LP2_S10_RSA_RUNES",
+      "name": "Base60+Runes (LP2 49-51)",
+      "pages": "P64-P66",
+      "lp2_pages": "49-51",
+      "is_solved": false,
+      "n_runes": 158,
+      "n_words": 38,
+      "mean_wl": 4.158,
+      "wl_l1_en": 0.5139,
+      "wl_l1_lp": 0.4367,
+      "ioc": 0.03402,
+      "entropy": 4.7333,
+      "chi2_unif": 25.91,
+      "best_period": 43,
+      "best_pioc": 0.05039,
+      "best_pioc_z": 1.27,
+      "top5_periods": [
+        [
+          43,
+          0.05039
+        ],
+        [
+          32,
+          0.05
+        ],
+        [
+          34,
+          0.05
+        ],
+        [
+          35,
+          0.04857
+        ],
+        [
+          31,
+          0.04624
+        ]
+      ],
+      "doublets": 1,
+      "dbl_rate": 0.00637,
+      "dbl_ratio": 0.185,
+      "dbl_z": -1.93,
+      "in_word_dbl_rate": 0.00833,
+      "cross_word_dbl_rate": 0.0,
+      "diff_nz_chi2": 22.41,
+      "diff_ioc": 0.03422,
+      "sum_ioc": 0.03405,
+      "pdiff_ioc": 0.03479,
+      "mi_bits": 2.3377,
+      "mi_excess": -1.2645,
+      "mean_prime": 57.58,
+      "word_prime_sum_rate": 0.1842,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          5,
+          1
+        ]
+      ],
+      "exploit_score": 4.044
+    },
+    {
+      "section_id": "LP2_S11_DEAD_TREE",
+      "name": "Dead Tree (LP2 52-55)",
+      "pages": "P67-P70",
+      "lp2_pages": "52-55",
+      "is_solved": false,
+      "n_runes": 750,
+      "n_words": 167,
+      "mean_wl": 4.491,
+      "wl_l1_en": 0.2464,
+      "wl_l1_lp": 0.2632,
+      "ioc": 0.03413,
+      "entropy": 4.8383,
+      "chi2_unif": 20.24,
+      "best_period": 131,
+      "best_pioc": 0.04529,
+      "best_pioc_z": 2.49,
+      "top5_periods": [
+        [
+          131,
+          0.04529
+        ],
+        [
+          103,
+          0.04415
+        ],
+        [
+          128,
+          0.04323
+        ],
+        [
+          96,
+          0.04315
+        ],
+        [
+          64,
+          0.04157
+        ]
+      ],
+      "doublets": 4,
+      "dbl_rate": 0.00534,
+      "dbl_ratio": 0.155,
+      "dbl_z": -4.37,
+      "in_word_dbl_rate": 0.00343,
+      "cross_word_dbl_rate": 0.01205,
+      "diff_nz_chi2": 37.46,
+      "diff_ioc": 0.03585,
+      "sum_ioc": 0.03456,
+      "pdiff_ioc": 0.03481,
+      "mi_bits": 0.9192,
+      "mi_excess": 0.1642,
+      "mean_prime": 51.14,
+      "word_prime_sum_rate": 0.1677,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 9,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [
+        [
+          7,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "exploit_score": 7.685
+    },
+    {
+      "section_id": "LP2_S12_AN_END",
+      "name": "An End (LP2 56)",
+      "pages": "P71-P71",
+      "lp2_pages": "56-56",
+      "is_solved": true,
+      "n_runes": 85,
+      "n_words": 25,
+      "mean_wl": 3.4,
+      "wl_l1_en": 0.331,
+      "wl_l1_lp": 0.2914,
+      "ioc": 0.03249,
+      "entropy": 4.6624,
+      "chi2_unif": 23.15,
+      "best_period": 20,
+      "best_pioc": 0.055,
+      "best_pioc_z": 1.32,
+      "top5_periods": [
+        [
+          20,
+          0.055
+        ],
+        [
+          22,
+          0.05303
+        ],
+        [
+          10,
+          0.04722
+        ],
+        [
+          11,
+          0.04545
+        ],
+        [
+          26,
+          0.04487
+        ]
+      ],
+      "doublets": 2,
+      "dbl_rate": 0.02381,
+      "dbl_ratio": 0.69,
+      "dbl_z": -0.54,
+      "in_word_dbl_rate": 0.01667,
+      "cross_word_dbl_rate": 0.04167,
+      "diff_nz_chi2": 17.71,
+      "diff_ioc": 0.03041,
+      "sum_ioc": 0.03414,
+      "pdiff_ioc": 0.03787,
+      "mi_bits": 3.1055,
+      "mi_excess": -3.6271,
+      "mean_prime": 49.22,
+      "word_prime_sum_rate": 0.24,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [],
+      "exploit_score": 3.282
+    },
+    {
+      "section_id": "LP2_S13_PARABLE",
+      "name": "Parable (LP2 57)",
+      "pages": "P72-P72",
+      "lp2_pages": "57-57",
+      "is_solved": true,
+      "n_runes": 95,
+      "n_words": 20,
+      "mean_wl": 4.75,
+      "wl_l1_en": 0.4274,
+      "wl_l1_lp": 0.3887,
+      "ioc": 0.06271,
+      "entropy": 4.0747,
+      "chi2_unif": 104.95,
+      "best_period": 30,
+      "best_pioc": 0.11667,
+      "best_pioc_z": 4.57,
+      "top5_periods": [
+        [
+          30,
+          0.11667
+        ],
+        [
+          17,
+          0.09608
+        ],
+        [
+          11,
+          0.09163
+        ],
+        [
+          22,
+          0.08788
+        ],
+        [
+          31,
+          0.08602
+        ]
+      ],
+      "doublets": 1,
+      "dbl_rate": 0.01064,
+      "dbl_ratio": 0.309,
+      "dbl_z": -1.27,
+      "in_word_dbl_rate": 0.01333,
+      "cross_word_dbl_rate": 0.0,
+      "diff_nz_chi2": 34.35,
+      "diff_ioc": 0.03775,
+      "sum_ioc": 0.03752,
+      "pdiff_ioc": 0.03775,
+      "mi_bits": 1.9667,
+      "mi_excess": -4.0497,
+      "mean_prime": 41.77,
+      "word_prime_sum_rate": 0.1,
+      "rep_words_3p": 0,
+      "kasiski_reps": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      },
+      "kasiski_top_factors": [],
+      "exploit_score": 33.099
+    }
+  ],
+  "ranked_unsolved_sections": [
+    "LP2_S09_SPIRAL_BR",
+    "LP2_S03_BRANCHES",
+    "LP2_S05_MOBIUS",
+    "LP2_S02_SPIRALS",
+    "LP2_S08_CUNEIFORM",
+    "LP2_S04_MOBIUS_SQ",
+    "LP2_S07_WING_TREE",
+    "LP2_S11_DEAD_TREE",
+    "LP2_S06_MAYFLY",
+    "LP2_S01_CROSSES",
+    "LP2_S10_RSA_RUNES"
+  ],
+  "pages": [
+    {
+      "page_idx": 0,
+      "lp2_idx": null,
+      "section_id": "LP1_S0_WARNING",
+      "is_solved": true,
+      "n_runes": 184,
+      "n_words": 45,
+      "mean_wl": 4.09,
+      "wl_l1_lp": 0.414,
+      "ioc": 0.06403,
+      "entropy": 4.165,
+      "chi2": 184.8,
+      "best_p": 52,
+      "best_pioc": 0.10256,
+      "best_pz": 5.7,
+      "doublets": 5,
+      "dbl_rate": 0.0273,
+      "dbl_z": -0.53,
+      "diff_ioc": 0.03891
+    },
+    {
+      "page_idx": 1,
+      "lp2_idx": null,
+      "section_id": "LP1_S1_WELCOME",
+      "is_solved": true,
+      "n_runes": 251,
+      "n_words": 62,
+      "mean_wl": 4.05,
+      "wl_l1_lp": 0.364,
+      "ioc": 0.04229,
+      "entropy": 4.583,
+      "chi2": 84.6,
+      "best_p": 33,
+      "best_pioc": 0.05628,
+      "best_pz": 3.44,
+      "doublets": 8,
+      "dbl_rate": 0.032,
+      "dbl_z": -0.22,
+      "diff_ioc": 0.03457
+    },
+    {
+      "page_idx": 2,
+      "lp2_idx": null,
+      "section_id": "LP1_S1_WELCOME",
+      "is_solved": true,
+      "n_runes": 264,
+      "n_words": 62,
+      "mean_wl": 4.26,
+      "wl_l1_lp": 0.287,
+      "ioc": 0.03851,
+      "entropy": 4.679,
+      "chi2": 58.7,
+      "best_p": 50,
+      "best_pioc": 0.05533,
+      "best_pz": 2.72,
+      "doublets": 8,
+      "dbl_rate": 0.0304,
+      "dbl_z": -0.36,
+      "diff_ioc": 0.03349
+    },
+    {
+      "page_idx": 3,
+      "lp2_idx": null,
+      "section_id": "LP1_S2_WISDOM",
+      "is_solved": true,
+      "n_runes": 157,
+      "n_words": 31,
+      "mean_wl": 5.06,
+      "wl_l1_lp": 0.69,
+      "ioc": 0.05251,
+      "entropy": 4.286,
+      "chi2": 109.5,
+      "best_p": 29,
+      "best_pioc": 0.08161,
+      "best_pz": 4.81,
+      "doublets": 7,
+      "dbl_rate": 0.0449,
+      "dbl_z": 0.71,
+      "diff_ioc": 0.0349
+    },
+    {
+      "page_idx": 4,
+      "lp2_idx": null,
+      "section_id": "LP1_S3_KOAN1",
+      "is_solved": true,
+      "n_runes": 209,
+      "n_words": 61,
+      "mean_wl": 3.43,
+      "wl_l1_lp": 0.264,
+      "ioc": 0.0709,
+      "entropy": 3.934,
+      "chi2": 247.6,
+      "best_p": 56,
+      "best_pioc": 0.15774,
+      "best_pz": 11.41,
+      "doublets": 4,
+      "dbl_rate": 0.0192,
+      "dbl_z": -1.21,
+      "diff_ioc": 0.0439
+    },
+    {
+      "page_idx": 5,
+      "lp2_idx": null,
+      "section_id": "LP1_S3_KOAN1",
+      "is_solved": true,
+      "n_runes": 210,
+      "n_words": 58,
+      "mean_wl": 3.62,
+      "wl_l1_lp": 0.358,
+      "ioc": 0.06161,
+      "entropy": 4.131,
+      "chi2": 192.4,
+      "best_p": 42,
+      "best_pioc": 0.09048,
+      "best_pz": 6.29,
+      "doublets": 3,
+      "dbl_rate": 0.0144,
+      "dbl_z": -1.59,
+      "diff_ioc": 0.04642
+    },
+    {
+      "page_idx": 6,
+      "lp2_idx": null,
+      "section_id": "LP1_S3_KOAN1",
+      "is_solved": true,
+      "n_runes": 218,
+      "n_words": 55,
+      "mean_wl": 3.96,
+      "wl_l1_lp": 0.422,
+      "ioc": 0.0657,
+      "entropy": 4.094,
+      "chi2": 224.4,
+      "best_p": 57,
+      "best_pioc": 0.09942,
+      "best_pz": 6.24,
+      "doublets": 5,
+      "dbl_rate": 0.023,
+      "dbl_z": -0.92,
+      "diff_ioc": 0.04045
+    },
+    {
+      "page_idx": 7,
+      "lp2_idx": null,
+      "section_id": "LP1_S3_KOAN1",
+      "is_solved": true,
+      "n_runes": 141,
+      "n_words": 36,
+      "mean_wl": 3.92,
+      "wl_l1_lp": 0.396,
+      "ioc": 0.05613,
+      "entropy": 4.211,
+      "chi2": 115.9,
+      "best_p": 33,
+      "best_pioc": 0.09091,
+      "best_pz": 4.7,
+      "doublets": 2,
+      "dbl_rate": 0.0143,
+      "dbl_z": -1.31,
+      "diff_ioc": 0.03844
+    },
+    {
+      "page_idx": 8,
+      "lp2_idx": null,
+      "section_id": "LP1_S4_LOSS_DIVINITY",
+      "is_solved": true,
+      "n_runes": 187,
+      "n_words": 40,
+      "mean_wl": 4.67,
+      "wl_l1_lp": 0.452,
+      "ioc": 0.06567,
+      "entropy": 4.135,
+      "chi2": 196.2,
+      "best_p": 60,
+      "best_pioc": 0.10556,
+      "best_pz": 5.48,
+      "doublets": 7,
+      "dbl_rate": 0.0376,
+      "dbl_z": 0.24,
+      "diff_ioc": 0.03993
+    },
+    {
+      "page_idx": 9,
+      "lp2_idx": null,
+      "section_id": "LP1_S4_LOSS_DIVINITY",
+      "is_solved": true,
+      "n_runes": 207,
+      "n_words": 55,
+      "mean_wl": 3.76,
+      "wl_l1_lp": 0.246,
+      "ioc": 0.06768,
+      "entropy": 4.138,
+      "chi2": 226.3,
+      "best_p": 57,
+      "best_pioc": 0.10526,
+      "best_pz": 6.4,
+      "doublets": 5,
+      "dbl_rate": 0.0243,
+      "dbl_z": -0.8,
+      "diff_ioc": 0.03751
+    },
+    {
+      "page_idx": 10,
+      "lp2_idx": null,
+      "section_id": "LP1_S4_LOSS_DIVINITY",
+      "is_solved": true,
+      "n_runes": 192,
+      "n_words": 49,
+      "mean_wl": 3.92,
+      "wl_l1_lp": 0.528,
+      "ioc": 0.05874,
+      "entropy": 4.225,
+      "chi2": 162.3,
+      "best_p": 37,
+      "best_pioc": 0.11892,
+      "best_pz": 9.28,
+      "doublets": 3,
+      "dbl_rate": 0.0157,
+      "dbl_z": -1.42,
+      "diff_ioc": 0.0426
+    },
+    {
+      "page_idx": 11,
+      "lp2_idx": null,
+      "section_id": "LP1_S4_LOSS_DIVINITY",
+      "is_solved": true,
+      "n_runes": 169,
+      "n_words": 38,
+      "mean_wl": 4.45,
+      "wl_l1_lp": 0.334,
+      "ioc": 0.05558,
+      "entropy": 4.202,
+      "chi2": 130.8,
+      "best_p": 56,
+      "best_pioc": 0.10119,
+      "best_pz": 4.77,
+      "doublets": 3,
+      "dbl_rate": 0.0179,
+      "dbl_z": -1.18,
+      "diff_ioc": 0.03807
+    },
+    {
+      "page_idx": 12,
+      "lp2_idx": null,
+      "section_id": "LP1_S5_KOAN2",
+      "is_solved": true,
+      "n_runes": 226,
+      "n_words": 63,
+      "mean_wl": 3.59,
+      "wl_l1_lp": 0.489,
+      "ioc": 0.03693,
+      "entropy": 4.715,
+      "chi2": 44.0,
+      "best_p": 26,
+      "best_pioc": 0.05021,
+      "best_pz": 2.54,
+      "doublets": 6,
+      "dbl_rate": 0.0267,
+      "dbl_z": -0.64,
+      "diff_ioc": 0.03349
+    },
+    {
+      "page_idx": 13,
+      "lp2_idx": null,
+      "section_id": "LP1_S5_KOAN2",
+      "is_solved": true,
+      "n_runes": 93,
+      "n_words": 25,
+      "mean_wl": 3.72,
+      "wl_l1_lp": 0.3,
+      "ioc": 0.04418,
+      "entropy": 4.423,
+      "chi2": 53.9,
+      "best_p": 13,
+      "best_pioc": 0.11081,
+      "best_pz": 7.08,
+      "doublets": 3,
+      "dbl_rate": 0.0326,
+      "dbl_z": -0.1,
+      "diff_ioc": 0.04061
+    },
+    {
+      "page_idx": 14,
+      "lp2_idx": null,
+      "section_id": "LP1_S6_INSTRUCTION",
+      "is_solved": true,
+      "n_runes": 89,
+      "n_words": 18,
+      "mean_wl": 4.94,
+      "wl_l1_lp": 0.6,
+      "ioc": 0.05746,
+      "entropy": 4.055,
+      "chi2": 86.6,
+      "best_p": 28,
+      "best_pioc": 0.21429,
+      "best_pz": 9.7,
+      "doublets": 3,
+      "dbl_rate": 0.0341,
+      "dbl_z": -0.02,
+      "diff_ioc": 0.04284
+    },
+    {
+      "page_idx": 15,
+      "lp2_idx": 0,
+      "section_id": "LP2_S01_CROSSES",
+      "is_solved": false,
+      "n_runes": 262,
+      "n_words": 59,
+      "mean_wl": 4.44,
+      "wl_l1_lp": 0.297,
+      "ioc": 0.03431,
+      "entropy": 4.789,
+      "chi2": 26.7,
+      "best_p": 49,
+      "best_pioc": 0.0483,
+      "best_pz": 1.81,
+      "doublets": 2,
+      "dbl_rate": 0.0077,
+      "dbl_z": -2.37,
+      "diff_ioc": 0.03625
+    },
+    {
+      "page_idx": 16,
+      "lp2_idx": 1,
+      "section_id": "LP2_S01_CROSSES",
+      "is_solved": false,
+      "n_runes": 266,
+      "n_words": 63,
+      "mean_wl": 4.22,
+      "wl_l1_lp": 0.248,
+      "ioc": 0.03456,
+      "entropy": 4.777,
+      "chi2": 28.6,
+      "best_p": 60,
+      "best_pioc": 0.04778,
+      "best_pz": 1.56,
+      "doublets": 1,
+      "dbl_rate": 0.0038,
+      "dbl_z": -2.74,
+      "diff_ioc": 0.03451
+    },
+    {
+      "page_idx": 17,
+      "lp2_idx": 2,
+      "section_id": "LP2_S01_CROSSES",
+      "is_solved": false,
+      "n_runes": 201,
+      "n_words": 38,
+      "mean_wl": 5.29,
+      "wl_l1_lp": 0.611,
+      "ioc": 0.03562,
+      "entropy": 4.731,
+      "chi2": 34.6,
+      "best_p": 60,
+      "best_pioc": 0.07222,
+      "best_pz": 3.18,
+      "doublets": 1,
+      "dbl_rate": 0.005,
+      "dbl_z": -2.29,
+      "diff_ioc": 0.03492
+    },
+    {
+      "page_idx": 18,
+      "lp2_idx": 3,
+      "section_id": "LP2_S02_SPIRALS",
+      "is_solved": false,
+      "n_runes": 217,
+      "n_words": 44,
+      "mean_wl": 4.93,
+      "wl_l1_lp": 0.405,
+      "ioc": 0.03307,
+      "entropy": 4.793,
+      "chi2": 19.1,
+      "best_p": 33,
+      "best_pioc": 0.05022,
+      "best_pz": 2.12,
+      "doublets": 3,
+      "dbl_rate": 0.0139,
+      "dbl_z": -1.66,
+      "diff_ioc": 0.03618
+    },
+    {
+      "page_idx": 19,
+      "lp2_idx": 4,
+      "section_id": "LP2_S02_SPIRALS",
+      "is_solved": false,
+      "n_runes": 261,
+      "n_words": 61,
+      "mean_wl": 4.28,
+      "wl_l1_lp": 0.289,
+      "ioc": 0.03495,
+      "entropy": 4.768,
+      "chi2": 31.6,
+      "best_p": 52,
+      "best_pioc": 0.05385,
+      "best_pz": 2.43,
+      "doublets": 2,
+      "dbl_rate": 0.0077,
+      "dbl_z": -2.37,
+      "diff_ioc": 0.03514
+    },
+    {
+      "page_idx": 20,
+      "lp2_idx": 5,
+      "section_id": "LP2_S02_SPIRALS",
+      "is_solved": false,
+      "n_runes": 263,
+      "n_words": 59,
+      "mean_wl": 4.46,
+      "wl_l1_lp": 0.354,
+      "ioc": 0.03553,
+      "entropy": 4.756,
+      "chi2": 35.9,
+      "best_p": 56,
+      "best_pioc": 0.05357,
+      "best_pz": 2.31,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -3.06,
+      "diff_ioc": 0.03638
+    },
+    {
+      "page_idx": 21,
+      "lp2_idx": 6,
+      "section_id": "LP2_S02_SPIRALS",
+      "is_solved": false,
+      "n_runes": 196,
+      "n_words": 45,
+      "mean_wl": 4.36,
+      "wl_l1_lp": 0.327,
+      "ioc": 0.03234,
+      "entropy": 4.796,
+      "chi2": 15.9,
+      "best_p": 55,
+      "best_pioc": 0.05758,
+      "best_pz": 2.01,
+      "doublets": 1,
+      "dbl_rate": 0.0051,
+      "dbl_z": -2.25,
+      "diff_ioc": 0.03426
+    },
+    {
+      "page_idx": 22,
+      "lp2_idx": 7,
+      "section_id": "LP2_S02_SPIRALS",
+      "is_solved": false,
+      "n_runes": 208,
+      "n_words": 50,
+      "mean_wl": 4.16,
+      "wl_l1_lp": 0.391,
+      "ioc": 0.03595,
+      "entropy": 4.721,
+      "chi2": 36.8,
+      "best_p": 43,
+      "best_pioc": 0.06279,
+      "best_pz": 3.1,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -2.72,
+      "diff_ioc": 0.0355
+    },
+    {
+      "page_idx": 23,
+      "lp2_idx": 8,
+      "section_id": "LP2_S03_BRANCHES",
+      "is_solved": false,
+      "n_runes": 255,
+      "n_words": 51,
+      "mean_wl": 5.0,
+      "wl_l1_lp": 0.437,
+      "ioc": 0.03428,
+      "entropy": 4.784,
+      "chi2": 26.5,
+      "best_p": 32,
+      "best_pioc": 0.04613,
+      "best_pz": 1.9,
+      "doublets": 3,
+      "dbl_rate": 0.0118,
+      "dbl_z": -1.98,
+      "diff_ioc": 0.03825
+    },
+    {
+      "page_idx": 24,
+      "lp2_idx": 9,
+      "section_id": "LP2_S03_BRANCHES",
+      "is_solved": false,
+      "n_runes": 268,
+      "n_words": 57,
+      "mean_wl": 4.7,
+      "wl_l1_lp": 0.426,
+      "ioc": 0.03346,
+      "entropy": 4.805,
+      "chi2": 20.1,
+      "best_p": 60,
+      "best_pioc": 0.06,
+      "best_pz": 3.01,
+      "doublets": 3,
+      "dbl_rate": 0.0112,
+      "dbl_z": -2.08,
+      "diff_ioc": 0.03528
+    },
+    {
+      "page_idx": 25,
+      "lp2_idx": 10,
+      "section_id": "LP2_S03_BRANCHES",
+      "is_solved": false,
+      "n_runes": 263,
+      "n_words": 65,
+      "mean_wl": 4.05,
+      "wl_l1_lp": 0.416,
+      "ioc": 0.03352,
+      "entropy": 4.807,
+      "chi2": 20.7,
+      "best_p": 31,
+      "best_pioc": 0.04647,
+      "best_pz": 2.06,
+      "doublets": 1,
+      "dbl_rate": 0.0038,
+      "dbl_z": -2.72,
+      "diff_ioc": 0.03466
+    },
+    {
+      "page_idx": 26,
+      "lp2_idx": 11,
+      "section_id": "LP2_S03_BRANCHES",
+      "is_solved": false,
+      "n_runes": 273,
+      "n_words": 55,
+      "mean_wl": 4.96,
+      "wl_l1_lp": 0.423,
+      "ioc": 0.03504,
+      "entropy": 4.771,
+      "chi2": 32.4,
+      "best_p": 55,
+      "best_pioc": 0.04424,
+      "best_pz": 1.24,
+      "doublets": 1,
+      "dbl_rate": 0.0037,
+      "dbl_z": -2.78,
+      "diff_ioc": 0.03443
+    },
+    {
+      "page_idx": 27,
+      "lp2_idx": 12,
+      "section_id": "LP2_S03_BRANCHES",
+      "is_solved": false,
+      "n_runes": 261,
+      "n_words": 65,
+      "mean_wl": 4.02,
+      "wl_l1_lp": 0.309,
+      "ioc": 0.03395,
+      "entropy": 4.792,
+      "chi2": 24.0,
+      "best_p": 36,
+      "best_pioc": 0.04861,
+      "best_pz": 2.21,
+      "doublets": 1,
+      "dbl_rate": 0.0038,
+      "dbl_z": -2.71,
+      "diff_ioc": 0.03567
+    },
+    {
+      "page_idx": 28,
+      "lp2_idx": 13,
+      "section_id": "LP2_S03_BRANCHES",
+      "is_solved": false,
+      "n_runes": 272,
+      "n_words": 61,
+      "mean_wl": 4.46,
+      "wl_l1_lp": 0.514,
+      "ioc": 0.03343,
+      "entropy": 4.802,
+      "chi2": 19.7,
+      "best_p": 37,
+      "best_pioc": 0.04376,
+      "best_pz": 1.49,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -3.11,
+      "diff_ioc": 0.03846
+    },
+    {
+      "page_idx": 29,
+      "lp2_idx": 14,
+      "section_id": "LP2_S03_BRANCHES",
+      "is_solved": false,
+      "n_runes": 137,
+      "n_words": 31,
+      "mean_wl": 4.42,
+      "wl_l1_lp": 0.448,
+      "ioc": 0.03381,
+      "entropy": 4.72,
+      "chi2": 25.4,
+      "best_p": 32,
+      "best_pioc": 0.05625,
+      "best_pz": 1.79,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -2.2,
+      "diff_ioc": 0.03638
+    },
+    {
+      "page_idx": 30,
+      "lp2_idx": 15,
+      "section_id": "LP2_S04_MOBIUS_SQ",
+      "is_solved": false,
+      "n_runes": 159,
+      "n_words": 37,
+      "mean_wl": 4.3,
+      "wl_l1_lp": 0.455,
+      "ioc": 0.03598,
+      "entropy": 4.693,
+      "chi2": 34.9,
+      "best_p": 39,
+      "best_pioc": 0.06838,
+      "best_pz": 2.91,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -2.38,
+      "diff_ioc": 0.03709
+    },
+    {
+      "page_idx": 31,
+      "lp2_idx": 16,
+      "section_id": "LP2_S05_MOBIUS",
+      "is_solved": false,
+      "n_runes": 267,
+      "n_words": 60,
+      "mean_wl": 4.45,
+      "wl_l1_lp": 0.378,
+      "ioc": 0.03354,
+      "entropy": 4.799,
+      "chi2": 20.7,
+      "best_p": 57,
+      "best_pioc": 0.05731,
+      "best_pz": 2.77,
+      "doublets": 1,
+      "dbl_rate": 0.0038,
+      "dbl_z": -2.75,
+      "diff_ioc": 0.03413
+    },
+    {
+      "page_idx": 32,
+      "lp2_idx": 17,
+      "section_id": "LP2_S05_MOBIUS",
+      "is_solved": false,
+      "n_runes": 273,
+      "n_words": 69,
+      "mean_wl": 3.96,
+      "wl_l1_lp": 0.236,
+      "ioc": 0.03383,
+      "entropy": 4.796,
+      "chi2": 22.8,
+      "best_p": 60,
+      "best_pioc": 0.05,
+      "best_pz": 1.87,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -3.12,
+      "diff_ioc": 0.03478
+    },
+    {
+      "page_idx": 33,
+      "lp2_idx": 18,
+      "section_id": "LP2_S05_MOBIUS",
+      "is_solved": false,
+      "n_runes": 260,
+      "n_words": 61,
+      "mean_wl": 4.26,
+      "wl_l1_lp": 0.28,
+      "ioc": 0.03401,
+      "entropy": 4.794,
+      "chi2": 24.4,
+      "best_p": 53,
+      "best_pioc": 0.06415,
+      "best_pz": 3.66,
+      "doublets": 1,
+      "dbl_rate": 0.0039,
+      "dbl_z": -2.7,
+      "diff_ioc": 0.03505
+    },
+    {
+      "page_idx": 34,
+      "lp2_idx": 19,
+      "section_id": "LP2_S05_MOBIUS",
+      "is_solved": false,
+      "n_runes": 271,
+      "n_words": 66,
+      "mean_wl": 4.11,
+      "wl_l1_lp": 0.251,
+      "ioc": 0.03439,
+      "entropy": 4.787,
+      "chi2": 27.2,
+      "best_p": 47,
+      "best_pioc": 0.04894,
+      "best_pz": 2.01,
+      "doublets": 5,
+      "dbl_rate": 0.0185,
+      "dbl_z": -1.44,
+      "diff_ioc": 0.03527
+    },
+    {
+      "page_idx": 35,
+      "lp2_idx": 20,
+      "section_id": "LP2_S05_MOBIUS",
+      "is_solved": false,
+      "n_runes": 269,
+      "n_words": 65,
+      "mean_wl": 4.14,
+      "wl_l1_lp": 0.273,
+      "ioc": 0.0341,
+      "entropy": 4.778,
+      "chi2": 25.0,
+      "best_p": 51,
+      "best_pioc": 0.04837,
+      "best_pz": 1.82,
+      "doublets": 1,
+      "dbl_rate": 0.0037,
+      "dbl_z": -2.76,
+      "diff_ioc": 0.03455
+    },
+    {
+      "page_idx": 36,
+      "lp2_idx": 21,
+      "section_id": "LP2_S05_MOBIUS",
+      "is_solved": false,
+      "n_runes": 273,
+      "n_words": 55,
+      "mean_wl": 4.96,
+      "wl_l1_lp": 0.488,
+      "ioc": 0.03434,
+      "entropy": 4.788,
+      "chi2": 26.9,
+      "best_p": 55,
+      "best_pioc": 0.04727,
+      "best_pz": 1.63,
+      "doublets": 1,
+      "dbl_rate": 0.0037,
+      "dbl_z": -2.78,
+      "diff_ioc": 0.03801
+    },
+    {
+      "page_idx": 37,
+      "lp2_idx": 22,
+      "section_id": "LP2_S05_MOBIUS",
+      "is_solved": false,
+      "n_runes": 131,
+      "n_words": 28,
+      "mean_wl": 4.68,
+      "wl_l1_lp": 0.314,
+      "ioc": 0.03582,
+      "entropy": 4.669,
+      "chi2": 33.0,
+      "best_p": 42,
+      "best_pioc": 0.07937,
+      "best_pz": 2.9,
+      "doublets": 1,
+      "dbl_rate": 0.0077,
+      "dbl_z": -1.67,
+      "diff_ioc": 0.03828
+    },
+    {
+      "page_idx": 38,
+      "lp2_idx": 23,
+      "section_id": "LP2_S06_MAYFLY",
+      "is_solved": false,
+      "n_runes": 213,
+      "n_words": 46,
+      "mean_wl": 4.63,
+      "wl_l1_lp": 0.399,
+      "ioc": 0.03189,
+      "entropy": 4.816,
+      "chi2": 12.1,
+      "best_p": 35,
+      "best_pioc": 0.04327,
+      "best_pz": 1.12,
+      "doublets": 1,
+      "dbl_rate": 0.0047,
+      "dbl_z": -2.38,
+      "diff_ioc": 0.03483
+    },
+    {
+      "page_idx": 39,
+      "lp2_idx": 24,
+      "section_id": "LP2_S06_MAYFLY",
+      "is_solved": false,
+      "n_runes": 270,
+      "n_words": 64,
+      "mean_wl": 4.22,
+      "wl_l1_lp": 0.298,
+      "ioc": 0.03324,
+      "entropy": 4.804,
+      "chi2": 18.3,
+      "best_p": 51,
+      "best_pioc": 0.05163,
+      "best_pz": 2.26,
+      "doublets": 5,
+      "dbl_rate": 0.0186,
+      "dbl_z": -1.43,
+      "diff_ioc": 0.03407
+    },
+    {
+      "page_idx": 40,
+      "lp2_idx": 25,
+      "section_id": "LP2_S06_MAYFLY",
+      "is_solved": false,
+      "n_runes": 273,
+      "n_words": 58,
+      "mean_wl": 4.71,
+      "wl_l1_lp": 0.474,
+      "ioc": 0.03326,
+      "entropy": 4.81,
+      "chi2": 18.4,
+      "best_p": 35,
+      "best_pioc": 0.05,
+      "best_pz": 2.59,
+      "doublets": 3,
+      "dbl_rate": 0.011,
+      "dbl_z": -2.12,
+      "diff_ioc": 0.03462
+    },
+    {
+      "page_idx": 41,
+      "lp2_idx": 26,
+      "section_id": "LP2_S06_MAYFLY",
+      "is_solved": false,
+      "n_runes": 265,
+      "n_words": 59,
+      "mean_wl": 4.49,
+      "wl_l1_lp": 0.298,
+      "ioc": 0.03362,
+      "entropy": 4.793,
+      "chi2": 21.4,
+      "best_p": 34,
+      "best_pioc": 0.05602,
+      "best_pz": 3.54,
+      "doublets": 2,
+      "dbl_rate": 0.0076,
+      "dbl_z": -2.4,
+      "diff_ioc": 0.03578
+    },
+    {
+      "page_idx": 42,
+      "lp2_idx": 27,
+      "section_id": "LP2_S07_WING_TREE",
+      "is_solved": false,
+      "n_runes": 234,
+      "n_words": 52,
+      "mean_wl": 4.5,
+      "wl_l1_lp": 0.438,
+      "ioc": 0.03393,
+      "entropy": 4.78,
+      "chi2": 24.3,
+      "best_p": 43,
+      "best_pioc": 0.05814,
+      "best_pz": 2.96,
+      "doublets": 5,
+      "dbl_rate": 0.0215,
+      "dbl_z": -1.09,
+      "diff_ioc": 0.03426
+    },
+    {
+      "page_idx": 43,
+      "lp2_idx": 28,
+      "section_id": "LP2_S07_WING_TREE",
+      "is_solved": false,
+      "n_runes": 269,
+      "n_words": 59,
+      "mean_wl": 4.56,
+      "wl_l1_lp": 0.55,
+      "ioc": 0.0339,
+      "entropy": 4.796,
+      "chi2": 23.5,
+      "best_p": 47,
+      "best_pioc": 0.04894,
+      "best_pz": 2.0,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -3.09,
+      "diff_ioc": 0.03592
+    },
+    {
+      "page_idx": 44,
+      "lp2_idx": 29,
+      "section_id": "LP2_S07_WING_TREE",
+      "is_solved": false,
+      "n_runes": 277,
+      "n_words": 71,
+      "mean_wl": 3.9,
+      "wl_l1_lp": 0.22,
+      "ioc": 0.03369,
+      "entropy": 4.799,
+      "chi2": 21.7,
+      "best_p": 24,
+      "best_pioc": 0.04773,
+      "best_pz": 2.77,
+      "doublets": 4,
+      "dbl_rate": 0.0145,
+      "dbl_z": -1.82,
+      "diff_ioc": 0.03423
+    },
+    {
+      "page_idx": 45,
+      "lp2_idx": 30,
+      "section_id": "LP2_S07_WING_TREE",
+      "is_solved": false,
+      "n_runes": 263,
+      "n_words": 61,
+      "mean_wl": 4.31,
+      "wl_l1_lp": 0.486,
+      "ioc": 0.0341,
+      "entropy": 4.782,
+      "chi2": 25.1,
+      "best_p": 34,
+      "best_pioc": 0.04867,
+      "best_pz": 2.31,
+      "doublets": 2,
+      "dbl_rate": 0.0076,
+      "dbl_z": -2.38,
+      "diff_ioc": 0.03457
+    },
+    {
+      "page_idx": 46,
+      "lp2_idx": 31,
+      "section_id": "LP2_S07_WING_TREE",
+      "is_solved": false,
+      "n_runes": 269,
+      "n_words": 64,
+      "mean_wl": 4.2,
+      "wl_l1_lp": 0.244,
+      "ioc": 0.03296,
+      "entropy": 4.814,
+      "chi2": 16.1,
+      "best_p": 58,
+      "best_pioc": 0.04943,
+      "best_pz": 1.81,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -3.09,
+      "diff_ioc": 0.03608
+    },
+    {
+      "page_idx": 47,
+      "lp2_idx": 32,
+      "section_id": "LP2_S07_WING_TREE",
+      "is_solved": false,
+      "n_runes": 121,
+      "n_words": 22,
+      "mean_wl": 5.5,
+      "wl_l1_lp": 0.835,
+      "ioc": 0.03416,
+      "entropy": 4.703,
+      "chi2": 26.9,
+      "best_p": 28,
+      "best_pioc": 0.06429,
+      "best_pz": 2.32,
+      "doublets": 2,
+      "dbl_rate": 0.0167,
+      "dbl_z": -1.07,
+      "diff_ioc": 0.03431
+    },
+    {
+      "page_idx": 48,
+      "lp2_idx": 33,
+      "section_id": "LP2_S07_WING_TREE",
+      "is_solved": false,
+      "n_runes": 214,
+      "n_words": 53,
+      "mean_wl": 4.04,
+      "wl_l1_lp": 0.238,
+      "ioc": 0.03308,
+      "entropy": 4.797,
+      "chi2": 19.4,
+      "best_p": 50,
+      "best_pioc": 0.052,
+      "best_pz": 1.8,
+      "doublets": 2,
+      "dbl_rate": 0.0094,
+      "dbl_z": -2.01,
+      "diff_ioc": 0.03561
+    },
+    {
+      "page_idx": 49,
+      "lp2_idx": 34,
+      "section_id": "LP2_S08_CUNEIFORM",
+      "is_solved": false,
+      "n_runes": 261,
+      "n_words": 61,
+      "mean_wl": 4.28,
+      "wl_l1_lp": 0.272,
+      "ioc": 0.03336,
+      "entropy": 4.799,
+      "chi2": 19.6,
+      "best_p": 44,
+      "best_pioc": 0.04697,
+      "best_pz": 1.74,
+      "doublets": 3,
+      "dbl_rate": 0.0115,
+      "dbl_z": -2.03,
+      "diff_ioc": 0.03502
+    },
+    {
+      "page_idx": 50,
+      "lp2_idx": 35,
+      "section_id": "LP2_S08_CUNEIFORM",
+      "is_solved": false,
+      "n_runes": 271,
+      "n_words": 61,
+      "mean_wl": 4.44,
+      "wl_l1_lp": 0.339,
+      "ioc": 0.03499,
+      "entropy": 4.771,
+      "chi2": 31.9,
+      "best_p": 52,
+      "best_pioc": 0.05513,
+      "best_pz": 2.7,
+      "doublets": 3,
+      "dbl_rate": 0.0111,
+      "dbl_z": -2.1,
+      "diff_ioc": 0.03544
+    },
+    {
+      "page_idx": 51,
+      "lp2_idx": 36,
+      "section_id": "LP2_S08_CUNEIFORM",
+      "is_solved": false,
+      "n_runes": 238,
+      "n_words": 50,
+      "mean_wl": 4.76,
+      "wl_l1_lp": 0.473,
+      "ioc": 0.03599,
+      "entropy": 4.742,
+      "chi2": 38.4,
+      "best_p": 54,
+      "best_pioc": 0.05247,
+      "best_pz": 1.98,
+      "doublets": 3,
+      "dbl_rate": 0.0127,
+      "dbl_z": -1.84,
+      "diff_ioc": 0.03483
+    },
+    {
+      "page_idx": 52,
+      "lp2_idx": 37,
+      "section_id": "LP2_S08_CUNEIFORM",
+      "is_solved": false,
+      "n_runes": 228,
+      "n_words": 53,
+      "mean_wl": 4.3,
+      "wl_l1_lp": 0.247,
+      "ioc": 0.03343,
+      "entropy": 4.793,
+      "chi2": 21.0,
+      "best_p": 45,
+      "best_pioc": 0.05333,
+      "best_pz": 2.22,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -2.85,
+      "diff_ioc": 0.03676
+    },
+    {
+      "page_idx": 53,
+      "lp2_idx": 38,
+      "section_id": "LP2_S08_CUNEIFORM",
+      "is_solved": false,
+      "n_runes": 228,
+      "n_words": 47,
+      "mean_wl": 4.85,
+      "wl_l1_lp": 0.398,
+      "ioc": 0.03517,
+      "entropy": 4.757,
+      "chi2": 32.5,
+      "best_p": 35,
+      "best_pioc": 0.05306,
+      "best_pz": 2.55,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -2.85,
+      "diff_ioc": 0.03462
+    },
+    {
+      "page_idx": 54,
+      "lp2_idx": 39,
+      "section_id": "LP2_S08_CUNEIFORM",
+      "is_solved": false,
+      "n_runes": 240,
+      "n_words": 55,
+      "mean_wl": 4.36,
+      "wl_l1_lp": 0.432,
+      "ioc": 0.03577,
+      "entropy": 4.742,
+      "chi2": 36.9,
+      "best_p": 31,
+      "best_pioc": 0.04724,
+      "best_pz": 1.99,
+      "doublets": 1,
+      "dbl_rate": 0.0042,
+      "dbl_z": -2.57,
+      "diff_ioc": 0.03527
+    },
+    {
+      "page_idx": 55,
+      "lp2_idx": 40,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 231,
+      "n_words": 55,
+      "mean_wl": 4.2,
+      "wl_l1_lp": 0.41,
+      "ioc": 0.03335,
+      "entropy": 4.791,
+      "chi2": 20.5,
+      "best_p": 42,
+      "best_pioc": 0.05635,
+      "best_pz": 2.73,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -2.87,
+      "diff_ioc": 0.03448
+    },
+    {
+      "page_idx": 56,
+      "lp2_idx": 41,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 273,
+      "n_words": 62,
+      "mean_wl": 4.4,
+      "wl_l1_lp": 0.415,
+      "ioc": 0.03313,
+      "entropy": 4.811,
+      "chi2": 17.3,
+      "best_p": 57,
+      "best_pioc": 0.04737,
+      "best_pz": 1.61,
+      "doublets": 2,
+      "dbl_rate": 0.0074,
+      "dbl_z": -2.45,
+      "diff_ioc": 0.03462
+    },
+    {
+      "page_idx": 57,
+      "lp2_idx": 42,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 272,
+      "n_words": 58,
+      "mean_wl": 4.69,
+      "wl_l1_lp": 0.328,
+      "ioc": 0.03397,
+      "entropy": 4.79,
+      "chi2": 24.0,
+      "best_p": 39,
+      "best_pioc": 0.04396,
+      "best_pz": 1.48,
+      "doublets": 1,
+      "dbl_rate": 0.0037,
+      "dbl_z": -2.78,
+      "diff_ioc": 0.03507
+    },
+    {
+      "page_idx": 58,
+      "lp2_idx": 43,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 274,
+      "n_words": 59,
+      "mean_wl": 4.64,
+      "wl_l1_lp": 0.261,
+      "ioc": 0.03599,
+      "entropy": 4.753,
+      "chi2": 39.9,
+      "best_p": 53,
+      "best_pioc": 0.04528,
+      "best_pz": 1.41,
+      "doublets": 3,
+      "dbl_rate": 0.011,
+      "dbl_z": -2.13,
+      "diff_ioc": 0.03558
+    },
+    {
+      "page_idx": 59,
+      "lp2_idx": 44,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 273,
+      "n_words": 57,
+      "mean_wl": 4.79,
+      "wl_l1_lp": 0.407,
+      "ioc": 0.03453,
+      "entropy": 4.781,
+      "chi2": 28.4,
+      "best_p": 43,
+      "best_pioc": 0.04629,
+      "best_pz": 1.75,
+      "doublets": 4,
+      "dbl_rate": 0.0147,
+      "dbl_z": -1.79,
+      "diff_ioc": 0.0353
+    },
+    {
+      "page_idx": 60,
+      "lp2_idx": 45,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 270,
+      "n_words": 64,
+      "mean_wl": 4.22,
+      "wl_l1_lp": 0.214,
+      "ioc": 0.03318,
+      "entropy": 4.81,
+      "chi2": 17.9,
+      "best_p": 40,
+      "best_pioc": 0.04619,
+      "best_pz": 1.79,
+      "doublets": 2,
+      "dbl_rate": 0.0074,
+      "dbl_z": -2.43,
+      "diff_ioc": 0.03562
+    },
+    {
+      "page_idx": 61,
+      "lp2_idx": 46,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 270,
+      "n_words": 61,
+      "mean_wl": 4.43,
+      "wl_l1_lp": 0.453,
+      "ioc": 0.03362,
+      "entropy": 4.801,
+      "chi2": 21.3,
+      "best_p": 58,
+      "best_pioc": 0.04483,
+      "best_pz": 1.26,
+      "doublets": 1,
+      "dbl_rate": 0.0037,
+      "dbl_z": -2.77,
+      "diff_ioc": 0.03565
+    },
+    {
+      "page_idx": 62,
+      "lp2_idx": 47,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 274,
+      "n_words": 59,
+      "mean_wl": 4.64,
+      "wl_l1_lp": 0.336,
+      "ioc": 0.03374,
+      "entropy": 4.799,
+      "chi2": 22.1,
+      "best_p": 55,
+      "best_pioc": 0.04545,
+      "best_pz": 1.4,
+      "doublets": 2,
+      "dbl_rate": 0.0073,
+      "dbl_z": -2.46,
+      "diff_ioc": 0.0348
+    },
+    {
+      "page_idx": 63,
+      "lp2_idx": 48,
+      "section_id": "LP2_S09_SPIRAL_BR",
+      "is_solved": false,
+      "n_runes": 271,
+      "n_words": 67,
+      "mean_wl": 4.04,
+      "wl_l1_lp": 0.323,
+      "ioc": 0.0343,
+      "entropy": 4.782,
+      "chi2": 26.6,
+      "best_p": 58,
+      "best_pioc": 0.0546,
+      "best_pz": 2.46,
+      "doublets": 1,
+      "dbl_rate": 0.0037,
+      "dbl_z": -2.77,
+      "diff_ioc": 0.03505
+    },
+    {
+      "page_idx": 64,
+      "lp2_idx": 49,
+      "section_id": "LP2_S10_RSA_RUNES",
+      "is_solved": false,
+      "n_runes": 66,
+      "n_words": 18,
+      "mean_wl": 3.67,
+      "wl_l1_lp": 0.392,
+      "ioc": 0.02844,
+      "entropy": 4.66,
+      "chi2": 16.6,
+      "best_p": 21,
+      "best_pioc": 0.0873,
+      "best_pz": 2.43,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -1.52,
+      "diff_ioc": 0.03798
+    },
+    {
+      "page_idx": 66,
+      "lp2_idx": 51,
+      "section_id": "LP2_S10_RSA_RUNES",
+      "is_solved": false,
+      "n_runes": 92,
+      "n_words": 20,
+      "mean_wl": 4.6,
+      "wl_l1_lp": 0.73,
+      "ioc": 0.03273,
+      "entropy": 4.668,
+      "chi2": 23.4,
+      "best_p": 23,
+      "best_pioc": 0.05797,
+      "best_pz": 1.51,
+      "doublets": 1,
+      "dbl_rate": 0.011,
+      "dbl_z": -1.23,
+      "diff_ioc": 0.03223
+    },
+    {
+      "page_idx": 67,
+      "lp2_idx": 52,
+      "section_id": "LP2_S11_DEAD_TREE",
+      "is_solved": false,
+      "n_runes": 263,
+      "n_words": 60,
+      "mean_wl": 4.38,
+      "wl_l1_lp": 0.371,
+      "ioc": 0.03332,
+      "entropy": 4.804,
+      "chi2": 19.2,
+      "best_p": 56,
+      "best_pioc": 0.06488,
+      "best_pz": 3.67,
+      "doublets": 1,
+      "dbl_rate": 0.0038,
+      "dbl_z": -2.72,
+      "diff_ioc": 0.03577
+    },
+    {
+      "page_idx": 68,
+      "lp2_idx": 53,
+      "section_id": "LP2_S11_DEAD_TREE",
+      "is_solved": false,
+      "n_runes": 179,
+      "n_words": 40,
+      "mean_wl": 4.47,
+      "wl_l1_lp": 0.318,
+      "ioc": 0.03352,
+      "entropy": 4.768,
+      "chi2": 23.0,
+      "best_p": 30,
+      "best_pioc": 0.05333,
+      "best_pz": 2.18,
+      "doublets": 0,
+      "dbl_rate": 0.0,
+      "dbl_z": -2.52,
+      "diff_ioc": 0.0351
+    },
+    {
+      "page_idx": 69,
+      "lp2_idx": 54,
+      "section_id": "LP2_S11_DEAD_TREE",
+      "is_solved": false,
+      "n_runes": 232,
+      "n_words": 50,
+      "mean_wl": 4.64,
+      "wl_l1_lp": 0.486,
+      "ioc": 0.03314,
+      "entropy": 4.795,
+      "chi2": 19.0,
+      "best_p": 55,
+      "best_pioc": 0.0497,
+      "best_pz": 1.61,
+      "doublets": 2,
+      "dbl_rate": 0.0087,
+      "dbl_z": -2.15,
+      "diff_ioc": 0.03697
+    },
+    {
+      "page_idx": 70,
+      "lp2_idx": 55,
+      "section_id": "LP2_S11_DEAD_TREE",
+      "is_solved": false,
+      "n_runes": 76,
+      "n_words": 17,
+      "mean_wl": 4.47,
+      "wl_l1_lp": 0.66,
+      "ioc": 0.03789,
+      "entropy": 4.446,
+      "chi2": 35.4,
+      "best_p": 13,
+      "best_pioc": 0.06923,
+      "best_pz": 2.58,
+      "doublets": 1,
+      "dbl_rate": 0.0133,
+      "dbl_z": -1.0,
+      "diff_ioc": 0.03856
+    },
+    {
+      "page_idx": 71,
+      "lp2_idx": 56,
+      "section_id": "LP2_S12_AN_END",
+      "is_solved": true,
+      "n_runes": 85,
+      "n_words": 25,
+      "mean_wl": 3.4,
+      "wl_l1_lp": 0.291,
+      "ioc": 0.03249,
+      "entropy": 4.662,
+      "chi2": 23.2,
+      "best_p": 20,
+      "best_pioc": 0.055,
+      "best_pz": 1.32,
+      "doublets": 2,
+      "dbl_rate": 0.0238,
+      "dbl_z": -0.54,
+      "diff_ioc": 0.03041
+    },
+    {
+      "page_idx": 72,
+      "lp2_idx": 57,
+      "section_id": "LP2_S13_PARABLE",
+      "is_solved": true,
+      "n_runes": 95,
+      "n_words": 20,
+      "mean_wl": 4.75,
+      "wl_l1_lp": 0.389,
+      "ioc": 0.06271,
+      "entropy": 4.075,
+      "chi2": 104.9,
+      "best_p": 30,
+      "best_pioc": 0.11667,
+      "best_pz": 4.57,
+      "doublets": 1,
+      "dbl_rate": 0.0106,
+      "dbl_z": -1.27,
+      "diff_ioc": 0.03775
+    }
+  ],
+  "shared_4p_word_pairs_top15": []
+}
