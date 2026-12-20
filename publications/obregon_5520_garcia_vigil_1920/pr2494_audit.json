@@ -1,0 +1,14 @@
+{
+  "audited_at_utc": "2026-12-20T13:27:45Z",
+  "pr_number": 2494,
+  "title": "huerta1920 (new, partial): two four-row tables of May 1920 in the Obreg\u00f3n papers (T-G-U-Z and E-C-P), with transcriptions and a first reading",
+  "state": "closed",
+  "merged": true,
+  "closed_at": "2026-12-18T01:14:58Z",
+  "url": "https://github.com/dbourdeau/cyphersolver/pull/2494",
+  "solves_5520": false,
+  "publishes_FGUP": false,
+  "verbatim_pr_body_quote": "5520 (Garc\u00eda Vigil) is a different, unresolved system.",
+  "verbatim_notes_quote": "UNM 5520 (Garc\u00eda Vigil) and the April 1920 wires 5521/5522 (UNM 5845): other systems, T-G-U-Z gives noise - blocker: no-key-material",
+  "lineage_overlap": "PR #2494 (Brice Dudout with Claude, following zertuche1920/villarreal1920/pesqueira1916) documented Obregon 4-row table T-G-U-Z; our newly recovered #5520 table F-G-U-P shares Rows 2 (G=27) and 3 (U=53) while changing Row 1 (T->F=01) and Row 4 (Z->P=79)."
+}

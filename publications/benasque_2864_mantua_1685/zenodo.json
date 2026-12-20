@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "title": "Decipherment of Benasque Alcort ES/FHB - CD/ALCORT/D/0086 (Catalogue #2864): A c. 1685–1689 Secret Italian Intelligence Dispatch on Mantua, Guastalla, Milan, and the Elector of Saxony's Singer",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-20",
+    "creators": [
+      {
+        "name": "Skarada, Lance"
+      }
+    ],
+    "description": "Complete cryptanalytic decipherment, paleographic transcription, key reconstruction, and 5-Gate statistical certification of an uncatalogued two-page numeric diplomatic cipher in the Alcort Papers at the Fundación Hospital de Benasque (ES/FHB - CD/ALCORT/D/0086, DARA Aragón item i=764907, Cyphersolver Catalogue #2864). Exploiting an exact period-5 frequency deficit (p < 1e-17) across numerals 30–109, we recover a 104-entry structured Italian vowel-homophone, 19-letter alphabet, and 16x5 CV syllabary system plus grammatical particles 110=che and 116=con (837/861 = 97.21% of numeric tokens proven; 24 alphabetical nomenclator/open tokens). Certified under 1.00x blind solver parity across n=500 matched shuffled nulls (Z=+30.790, 500/500, p_param=1.784e-208), bidirectional zero-refit split-half LOO (Z=+15.77 / +9.19, 200/200 each), 6-language blind control (Italian Z=+42.31 vs distractors +4.01..+9.18), bitwise deterministic replay, and independent visual scan verification. The decrypted Italian dispatch (c. 1685–1689) reports Duke Ferdinando Carlo Gonzaga's French-backed fortification of Guastalla against Spanish Milan, his >1,000,000 + 50,000-scudi maternal inheritance (Archduchess Isabella Clara of Austria, d. 24 Feb 1685), and the diplomatic scandal with Venice and the Elector of Saxony over an opera singer (Margherita Salicola).",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "historical cryptanalysis",
+      "syllabary cipher",
+      "nomenclator",
+      "Benasque",
+      "Alcort papers",
+      "DARA Aragon",
+      "Ferdinando Carlo Gonzaga",
+      "Guastalla",
+      "Margherita Salicola",
+      "17th-century diplomacy"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://dara.aragon.es/opac/app/item?i=764907",
+        "relation": "isDerivedFrom",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://cyphersolver.com/solve/2864.html",
+        "relation": "references",
+        "scheme": "url"
+      }
+    ]
+  }
+}

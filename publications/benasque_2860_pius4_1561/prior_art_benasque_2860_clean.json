@@ -1,0 +1,83 @@
+{
+  "checked_at_utc": "2026-12-20T05:43:40Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "2860",
+  "keywords": [
+    "ALCORT/D/0055",
+    "Vandoma",
+    "Floribellus"
+  ],
+  "verdict": "BLOCKED_PRIOR_ART",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "da943c2f133abcd784f9a644411d1181de65102a",
+  "targets_tree_count": 1571,
+  "targets_matches": [],
+  "pr_matches": [
+    {
+      "number": 801,
+      "state": "closed",
+      "title": "Benasque ALCORT D/0042: lead for D/0004 with the two failed tests, key-sheet notes in catalogue 2860, 2861, 2864 (issue #779)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/801",
+      "matched_term": "2860"
+    },
+    {
+      "number": 1542,
+      "state": "closed",
+      "title": "philip1556: Philip II to Juana, Brussels, 30 July 1556 (lead #4733), cipher G panel aligned with Lobo Cabrera, read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1542",
+      "matched_term": "Vandoma"
+    }
+  ],
+  "issue_matches": [
+    {
+      "number": 779,
+      "state": "closed",
+      "title": "Benasque ALCORT D/0042 key sheet is a c. 1547-1553 imperial cipher; it does not fit catalogue 2860, 2861, 2862 or 2864",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/779",
+      "matched_term": "ALCORT/D/0055"
+    },
+    {
+      "number": 1749,
+      "state": "closed",
+      "title": "Working on: Morris #650, Seville dispatch No. 14",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1749",
+      "matched_term": "2860"
+    },
+    {
+      "number": 2223,
+      "state": "closed",
+      "title": "Verification: nevers1588 (Paris informant to Nevers, 29 April 1588, BnF fr. 3976 f. 62, lines 1-8 / R01-R07)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2223",
+      "matched_term": "2860"
+    },
+    {
+      "number": 2351,
+      "state": "closed",
+      "title": "Verification: hesse1672 (Hamburg despatch to the Hessian chancellor, 4/14 May 1672, HStAM 4 f Dänemark Nr. 125 ff. 2–4)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2351",
+      "matched_term": "2860"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/2860.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 2860: Letter in cipher, 6 leaves, Alcort papers (Benasque), 17th century — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "catalogue_audit": {
+    "id": 2860,
+    "title": "Letter in cipher, 6 leaves, Alcort papers (Benasque), 17th century",
+    "clearance": "BLOCKED_LIVE_PRIOR_ART",
+    "safe_for_blind_claim": false,
+    "flags": [
+      "LIVE_PR_MATCH: 2 PR(s)",
+      "LIVE_ISSUE_MATCH: 4 issue(s)"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,2800 @@
+{
+  "target_id": "2861",
+  "transcript_path": "data/wave5/w2_virgin_viral_queue/t2_philip2861/transcript_v3_final.txt",
+  "transcript_sha256": "f54c01141bd8dd5692c915bbc14f5732421de9d57c804ea2014dfb66a2835778",
+  "key_table_path": "data/wave5/w2_virgin_viral_queue/t2_philip2861/key_table_2861.json",
+  "key_table_sha256": "3e4cd6e178b05bfdcf227aa8d33259ab158708e82c5653acc2beac8640da5bf2",
+  "total_cipher_tokens": 379,
+  "decoded_tokens": 375,
+  "nomenclator_unresolved_tokens": 4,
+  "unmapped_tokens": [],
+  "coverage_pct": 98.94,
+  "unique_cipher_types": 97,
+  "lines": [
+    {
+      "line": "L01",
+      "raw_tokens": [
+        "O+",
+        "13",
+        "[",
+        "t'",
+        "g'",
+        "+",
+        "e'",
+        "b+",
+        "f'",
+        "g6",
+        "2+",
+        "e+",
+        "8+",
+        "]",
+        "v",
+        "[",
+        "a'",
+        "ch6",
+        "8.",
+        "66",
+        "10",
+        "up",
+        "b+",
+        "v+",
+        "g-.",
+        "f.",
+        "c+",
+        "o",
+        "tt'",
+        "e+",
+        "46",
+        "b+",
+        "d+",
+        "3+",
+        "13",
+        "]"
+      ],
+      "decoded_flat": "ENO[TRACARTAQUEVACONETEDE]S[PACHODIGOA[V.M.]QUEESCRIVIREAPARTELOQUESEMEO]",
+      "aligned": [
+        {
+          "tok": "O+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "13",
+          "val": "O",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "[",
+          "val": "[",
+          "status": "STRUCK_START"
+        },
+        {
+          "tok": "t'",
+          "val": "TRA",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g'",
+          "val": "CA",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f'",
+          "val": "VA",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2+",
+          "val": "NE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "]",
+          "val": "]",
+          "status": "STRUCK_END"
+        },
+        {
+          "tok": "v",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "[",
+          "val": "[",
+          "status": "STRUCK_START"
+        },
+        {
+          "tok": "a'",
+          "val": "PA",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "ch6",
+          "val": "CHO",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8.",
+          "val": "DI",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "66",
+          "val": "GO",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "up",
+          "val": "[V.M.]",
+          "struck": true,
+          "status": "NOMENCLATOR_CONFIRMED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g-.",
+          "val": "CRI",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f.",
+          "val": "VI",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o",
+          "val": "A",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt'",
+          "val": "PAR",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "46",
+          "val": "LO",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3+",
+          "val": "ME",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "13",
+          "val": "O",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "]",
+          "val": "]",
+          "status": "STRUCK_END"
+        }
+      ]
+    },
+    {
+      "line": "L02",
+      "raw_tokens": [
+        "7+",
+        "g+",
+        "g+",
+        "+",
+        "g'",
+        "8+",
+        "4'",
+        "v",
+        "f.",
+        "ep",
+        "o",
+        "16",
+        "o",
+        "v",
+        "h",
+        "3p",
+        "2.",
+        "g.",
+        "13",
+        "2+",
+        "b+",
+        "o+",
+        "v+",
+        "e'",
+        "97",
+        "h",
+        "m",
+        "u",
+        "d+",
+        "a-6",
+        "f+",
+        "o+"
+      ],
+      "decoded_flat": "FRECECERCADELASVITUALLASYMUNICIONEQUEENESTA[NOM:97]Y[NOM:m][NOM:u]SEPROVEEN",
+      "aligned": [
+        {
+          "tok": "7+",
+          "val": "FRE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g+",
+          "val": "CE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g+",
+          "val": "CE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g'",
+          "val": "CA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "4'",
+          "val": "LA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f.",
+          "val": "VI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "ep",
+          "val": "TU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "16",
+          "val": "LL",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3p",
+          "val": "MU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2.",
+          "val": "NI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g.",
+          "val": "CI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "13",
+          "val": "O",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2+",
+          "val": "NE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "97",
+          "val": "[NOM:97]",
+          "struck": false,
+          "status": "NOMENCLATOR_UNRESOLVED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "m",
+          "val": "[NOM:m]",
+          "struck": false,
+          "status": "NOMENCLATOR_UNRESOLVED"
+        },
+        {
+          "tok": "u",
+          "val": "[NOM:u]",
+          "struck": false,
+          "status": "NOMENCLATOR_UNRESOLVED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a-6",
+          "val": "PRO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L03",
+      "raw_tokens": [
+        "a'",
+        "c'",
+        "4'",
+        "45",
+        "o+",
+        "v+",
+        "e'",
+        "8.",
+        "c+",
+        "b+",
+        "v+",
+        "6-'",
+        "2",
+        "8+",
+        "8+",
+        "d+",
+        "2",
+        "e'",
+        "3.",
+        "o+",
+        "e6",
+        "b+",
+        "e+",
+        "266",
+        "8+",
+        "f+",
+        "+",
+        "4'",
+        "s'",
+        "G",
+        "12",
+        "o+"
+      ],
+      "decoded_flat": "PARALA[NOM:45]ENESTADIREQUEESGRANDEDESENTAMIENTOQUETENGODEVERLAHAZIEN",
+      "aligned": [
+        {
+          "tok": "a'",
+          "val": "PA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c'",
+          "val": "RA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "4'",
+          "val": "LA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "45",
+          "val": "[NOM:45]",
+          "struck": false,
+          "status": "NOMENCLATOR_UNRESOLVED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8.",
+          "val": "DI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "6-'",
+          "val": "GRA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3.",
+          "val": "MI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e6",
+          "val": "TO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "266",
+          "val": "NGO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "4'",
+          "val": "LA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "s'",
+          "val": "HA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "G",
+          "val": "Z",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "12",
+          "val": "I",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L04",
+      "raw_tokens": [
+        "8'",
+        "8+",
+        "up",
+        "e'",
+        "2",
+        "10",
+        "g'",
+        "n'",
+        "8'",
+        "o+",
+        "e6",
+        "8'",
+        "d",
+        "tt'",
+        "e+",
+        "d",
+        "h",
+        "b+",
+        "d+",
+        "e+",
+        "2",
+        "6'",
+        "e'",
+        "2",
+        "a6",
+        "g'",
+        "bp",
+        "o+",
+        "e'",
+        "g6",
+        "2+",
+        "16'",
+        "ap",
+        "v+"
+      ],
+      "decoded_flat": "DADE[V.M.]TANACABADAENTODASPARTESYQUESETENGATANPOCAQUENTACONELLAPUES",
+      "aligned": [
+        {
+          "tok": "8'",
+          "val": "DA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "up",
+          "val": "[V.M.]",
+          "struck": false,
+          "status": "NOMENCLATOR_CONFIRMED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g'",
+          "val": "CA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "n'",
+          "val": "BA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8'",
+          "val": "DA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e6",
+          "val": "TO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8'",
+          "val": "DA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt'",
+          "val": "PAR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "6'",
+          "val": "GA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a6",
+          "val": "PO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g'",
+          "val": "CA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "bp",
+          "val": "QU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2+",
+          "val": "NE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "16'",
+          "val": "LLA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "ap",
+          "val": "PU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L05",
+      "raw_tokens": [
+        "v+",
+        "g6",
+        "d'",
+        "d.",
+        "2",
+        "2.",
+        "2",
+        "[",
+        "6p",
+        "2'",
+        "8p",
+        "8'",
+        "]",
+        "b+",
+        "4'",
+        "d",
+        "f.",
+        "ep",
+        "10",
+        "16'",
+        "d",
+        "b+",
+        "8'",
+        "a-+",
+        "d+",
+        "2",
+        "e+",
+        "d+",
+        "a-6",
+        "f+",
+        "o+",
+        "10",
+        "b.",
+        "tt6",
+        "3'"
+      ],
+      "decoded_flat": "ESCOSASINNIN[GUNADUDA]QUELASVITUALLASQUEDAPRESENTESEPROVEENAQUIPORMA",
+      "aligned": [
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d'",
+          "val": "SA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d.",
+          "val": "SI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2.",
+          "val": "NI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "[",
+          "val": "[",
+          "status": "STRUCK_START"
+        },
+        {
+          "tok": "6p",
+          "val": "GU",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2'",
+          "val": "NA",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8p",
+          "val": "DU",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8'",
+          "val": "DA",
+          "struck": true,
+          "status": "DECODED"
+        },
+        {
+          "tok": "]",
+          "val": "]",
+          "status": "STRUCK_END"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "4'",
+          "val": "LA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f.",
+          "val": "VI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "ep",
+          "val": "TU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "16'",
+          "val": "LLA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8'",
+          "val": "DA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a-+",
+          "val": "PRE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a-6",
+          "val": "PRO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b.",
+          "val": "QUI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt6",
+          "val": "POR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3'",
+          "val": "MA",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L06",
+      "raw_tokens": [
+        "26",
+        "8+",
+        "4",
+        "e+",
+        "d6",
+        "c+",
+        "c6",
+        "o",
+        "46",
+        "2",
+        "d6",
+        "d'",
+        "2",
+        "ch+",
+        "G",
+        "g6",
+        "2",
+        "26",
+        "d+",
+        "+",
+        "e'",
+        "2",
+        "np",
+        "T",
+        "2'",
+        "v",
+        "g6",
+        "36",
+        "d+",
+        "a6",
+        "8-.",
+        "o-'",
+        "s'"
+      ],
+      "decoded_flat": "NODELTESOREROALONSOSANCHEZCONNOSERTANBUENASCOMOSEPODRIANHA",
+      "aligned": [
+        {
+          "tok": "26",
+          "val": "NO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "4",
+          "val": "L",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d6",
+          "val": "SO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c6",
+          "val": "RO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "46",
+          "val": "LO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d6",
+          "val": "SO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d'",
+          "val": "SA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "ch+",
+          "val": "CHE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "G",
+          "val": "Z",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "26",
+          "val": "NO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "np",
+          "val": "BU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "T",
+          "val": "E",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2'",
+          "val": "NA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "36",
+          "val": "MO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a6",
+          "val": "PO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8-.",
+          "val": "DRI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o-'",
+          "val": "AN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "s'",
+          "val": "HA",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L07",
+      "raw_tokens": [
+        "f+",
+        "+",
+        "tt6",
+        "13",
+        "t'",
+        "f.",
+        "10",
+        "bp",
+        "v+",
+        "e'",
+        "2",
+        "10",
+        "up",
+        "4'",
+        "bp",
+        "+'",
+        "e'",
+        "tt'",
+        "e+",
+        "3'",
+        "d",
+        "8+",
+        "10",
+        "b+",
+        "166",
+        "o+",
+        "b+",
+        "d+",
+        "a6",
+        "8-.",
+        "o-'"
+      ],
+      "decoded_flat": "VERPOROTRAVIAQUESTANA[V.M.]LAQUARTAPARTEMASDEAQUELLOENQUESEPODRIAN",
+      "aligned": [
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt6",
+          "val": "POR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "13",
+          "val": "O",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "t'",
+          "val": "TRA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f.",
+          "val": "VI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "bp",
+          "val": "QU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "up",
+          "val": "[V.M.]",
+          "struck": false,
+          "status": "NOMENCLATOR_CONFIRMED"
+        },
+        {
+          "tok": "4'",
+          "val": "LA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "bp",
+          "val": "QU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+'",
+          "val": "AR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt'",
+          "val": "PAR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e+",
+          "val": "TE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3'",
+          "val": "MA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "166",
+          "val": "LLO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a6",
+          "val": "PO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8-.",
+          "val": "DRI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o-'",
+          "val": "AN",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L08",
+      "raw_tokens": [
+        "s'",
+        "f+",
+        "+",
+        "g6",
+        "3",
+        "a-",
+        "86",
+        "g6",
+        "2",
+        "op",
+        "a6",
+        "g6",
+        "8+",
+        "gp",
+        "h",
+        "8'",
+        "86",
+        "h",
+        "a-+",
+        "f+",
+        "2",
+        "g.",
+        "o6",
+        "h",
+        "d.",
+        "d+",
+        "3+",
+        "8.",
+        "g+",
+        "c+",
+        "b+",
+        "tt6"
+      ],
+      "decoded_flat": "HAVERCOMPRADOCONUNPOCODECUYDADOYPREVENCIONYSISEMEDICEREQUEPOR",
+      "aligned": [
+        {
+          "tok": "s'",
+          "val": "HA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3",
+          "val": "M",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a-",
+          "val": "PRA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "86",
+          "val": "DO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "op",
+          "val": "UN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a6",
+          "val": "PO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "gp",
+          "val": "CU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8'",
+          "val": "DA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "86",
+          "val": "DO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a-+",
+          "val": "PRE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g.",
+          "val": "CI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o6",
+          "val": "ON",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d.",
+          "val": "SI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3+",
+          "val": "ME",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8.",
+          "val": "DI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g+",
+          "val": "CE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt6",
+          "val": "POR",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L09",
+      "raw_tokens": [
+        "b+",
+        "26",
+        "46",
+        "c+",
+        "3+",
+        "8.",
+        "13",
+        "ap",
+        "v+",
+        "v+",
+        "e6",
+        "12",
+        "10",
+        "b.",
+        "o+",
+        "46",
+        "6'",
+        "+",
+        "8+",
+        "4",
+        "d+",
+        "26",
+        "+",
+        "86",
+        "2",
+        "Ep",
+        "o'",
+        "c+",
+        "d",
+        "a6",
+        "2"
+      ],
+      "decoded_flat": "QUENOLOREMEDIOPUESESTOIAQUIENLOGARDELSENORDONJUANRESPON",
+      "aligned": [
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "26",
+          "val": "NO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "46",
+          "val": "LO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3+",
+          "val": "ME",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8.",
+          "val": "DI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "13",
+          "val": "O",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "ap",
+          "val": "PU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e6",
+          "val": "TO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "12",
+          "val": "I",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b.",
+          "val": "QUI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "46",
+          "val": "LO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "6'",
+          "val": "GA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "4",
+          "val": "L",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "26",
+          "val": "NO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "86",
+          "val": "DO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "Ep",
+          "val": "JU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o'",
+          "val": "AN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a6",
+          "val": "PO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L10",
+      "raw_tokens": [
+        "8+",
+        "c+",
+        "b+",
+        "tt6",
+        "b+",
+        "26",
+        "ap",
+        "T",
+        "86",
+        "2.",
+        "v+",
+        "o+",
+        "3.",
+        "3'",
+        "26",
+        "dp",
+        "a_.",
+        "g6",
+        "10",
+        "up",
+        "3'",
+        "2",
+        "8+",
+        "g6",
+        "2",
+        "d.",
+        "8+",
+        "c'",
+        "+",
+        "o+",
+        "2+"
+      ],
+      "decoded_flat": "DEREQUEPORQUENOPUEDONIESENMIMANOSUPLICOA[V.M.]MANDECONSIDERARENNE",
+      "aligned": [
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt6",
+          "val": "POR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "26",
+          "val": "NO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "ap",
+          "val": "PU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "T",
+          "val": "E",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "86",
+          "val": "DO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2.",
+          "val": "NI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3.",
+          "val": "MI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3'",
+          "val": "MA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "26",
+          "val": "NO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "dp",
+          "val": "SU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "a_.",
+          "val": "PLI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "up",
+          "val": "[V.M.]",
+          "struck": false,
+          "status": "NOMENCLATOR_CONFIRMED"
+        },
+        {
+          "tok": "3'",
+          "val": "MA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g6",
+          "val": "CO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d.",
+          "val": "SI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c'",
+          "val": "RA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2+",
+          "val": "NE",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L11",
+      "raw_tokens": [
+        "66",
+        "g.",
+        "13",
+        "b+",
+        "e'",
+        "2",
+        "e6",
+        "o-.",
+        "tt6",
+        "e'",
+        "b+",
+        "o+",
+        "tt",
+        "e'",
+        "2",
+        "e6",
+        "d+",
+        "h",
+        "c'",
+        "2",
+        "s'",
+        "1.",
+        "o+",
+        "86",
+        "c+",
+        "4'",
+        "g.",
+        "13",
+        "2+",
+        "v",
+        "f+",
+        "+",
+        "8'",
+        "8+"
+      ],
+      "decoded_flat": "GOCIOQUETANTOIMPORTAQUEENTRETANTOSEYRANHAZIENDORELACIONESVERDADE",
+      "aligned": [
+        {
+          "tok": "66",
+          "val": "GO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g.",
+          "val": "CI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "13",
+          "val": "O",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e6",
+          "val": "TO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o-.",
+          "val": "IM",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt6",
+          "val": "POR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt",
+          "val": "TRE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e'",
+          "val": "TA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "e6",
+          "val": "TO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c'",
+          "val": "RA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "s'",
+          "val": "HA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "1.",
+          "val": "ZI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "o+",
+          "val": "EN",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "86",
+          "val": "DO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c+",
+          "val": "RE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "4'",
+          "val": "LA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g.",
+          "val": "CI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "13",
+          "val": "O",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2+",
+          "val": "NE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8'",
+          "val": "DA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    },
+    {
+      "line": "L12",
+      "raw_tokens": [
+        "c'",
+        "d",
+        "tt6",
+        "86",
+        "2",
+        "8+",
+        "d+",
+        "f+",
+        "10",
+        "3p",
+        "h",
+        "g_'",
+        "c6",
+        "d+",
+        "+",
+        "10",
+        "d.",
+        "46",
+        "b+",
+        "10",
+        "b.",
+        "v+",
+        "g-.",
+        "f6"
+      ],
+      "decoded_flat": "RASPORDONDESEVEAMUYCLAROSERASILOQUEAQUIESCRIVO",
+      "aligned": [
+        {
+          "tok": "c'",
+          "val": "RA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d",
+          "val": "S",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "tt6",
+          "val": "POR",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "86",
+          "val": "DO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "2",
+          "val": "N",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "8+",
+          "val": "DE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f+",
+          "val": "VE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "3p",
+          "val": "MU",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "h",
+          "val": "Y",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g_'",
+          "val": "CLA",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "c6",
+          "val": "RO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d+",
+          "val": "SE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "+",
+          "val": "R",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "d.",
+          "val": "SI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "46",
+          "val": "LO",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b+",
+          "val": "QUE",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "10",
+          "val": "A",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "b.",
+          "val": "QUI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "v+",
+          "val": "ES",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "g-.",
+          "val": "CRI",
+          "struck": false,
+          "status": "DECODED"
+        },
+        {
+          "tok": "f6",
+          "val": "VO",
+          "struck": false,
+          "status": "DECODED"
+        }
+      ]
+    }
+  ]
+}

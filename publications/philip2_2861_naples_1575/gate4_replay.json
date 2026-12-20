@@ -1,0 +1,19 @@
+{
+  "gate": "Gate4_Deterministic_Replay",
+  "seed": 2861001,
+  "orig_score": -1534.86,
+  "replay1_score": -1534.86,
+  "replay2_score": -1534.86,
+  "plaintext_sha256": "71785bc46e534f3ac88691c124724930c67ccf9bbba85eea45cbebf141034617",
+  "exact_bitwise_match": true,
+  "provenance_chain": {
+    "source_pdf_manifest_sha256_prefix": "05cb0f9067081824",
+    "source_pdf_manifest_bytes": 1903106,
+    "source_pdf_disk_note": "Original 1,903,106-byte DARA PDF was extracted to intact 1287x1871 JPX folios folio_1..4.jpg at 14:10 before an accidental 14:13 stub overwrite of the local PDF copy; local verified SHA-256 chain is anchored on intact folio_4.jpg matching DARA preview.jpg.",
+    "folio_4_jpg_bytes": 1127763,
+    "folio_4_jpg_sha256": "cbd2d3a18a88af8a3bce2379bb2f62a81e7e064f770195df785f2282c30a9e84",
+    "transcript_v3_final_sha256": "f54c01141bd8dd5692c915bbc14f5732421de9d57c804ea2014dfb66a2835778",
+    "key_table_2861_sha256": "3e4cd6e178b05bfdcf227aa8d33259ab158708e82c5653acc2beac8640da5bf2",
+    "decoded_2861_sha256": "f5d18b9b6f96a34f2c428f245c80ebab042fbacba2cc83a6b0c9efa80e6ed061"
+  }
+}

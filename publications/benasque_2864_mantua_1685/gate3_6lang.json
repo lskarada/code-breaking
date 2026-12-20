@@ -1,0 +1,10 @@
+{
+  "languages": [
+    {"lang": "it_uv_26", "real_spc": -2.176451, "null_mean": -2.783028, "null_sd": 0.014337, "delta": 0.606577, "z": 42.307775},
+    {"lang": "es_26", "real_spc": -2.657882, "null_mean": -2.823037, "null_sd": 0.024876, "delta": 0.165155, "z": 6.639083},
+    {"lang": "fr_26", "real_spc": -2.677708, "null_mean": -2.850477, "null_sd": 0.023784, "delta": 0.172769, "z": 7.263993},
+    {"lang": "la_uv_26", "real_spc": -2.562808, "null_mean": -2.756659, "null_sd": 0.021118, "delta": 0.193851, "z": 9.179421},
+    {"lang": "de_26", "real_spc": -2.961683, "null_mean": -3.069360, "null_sd": 0.026840, "delta": 0.107677, "z": 4.011867},
+    {"lang": "en_26", "real_spc": -2.727676, "null_mean": -2.906966, "null_sd": 0.019895, "delta": 0.179290, "z": 9.012049}
+  ]
+}

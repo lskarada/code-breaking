@@ -1,0 +1,43 @@
+[PASS] External Primary PDF verified: FHB_CD_ALCORT_D_0086.pdf (880090 bytes, SHA-256=261eba367d3348cf1784f47d13cf4521f79a2423b6f91d7887b37aaf091b03e0)
+[PASS] Deterministic decode: 861 numeric tokens (816 syllabary/alpha + 21 particles = 97.21% proven; 24 nomenclator/open)
+[PASS] Gate 1 (1.00x blind solver, n_nulls=500): real=-2.176451 null=-2.775645+-0.019461 max_null=-2.704747 Z=+30.790 beats=500/500 emp_p=0.001996 p_param=1.784e-208
+[PASS] Gate 2 (Zero-Refit Split-Half LOO, 200 perms): A->B oos=-2.276789 Z=+15.77 | B->A oos=-2.730802 Z=+9.19
+[PASS] Gate 3 (6-Language Blind Control, 20 nulls each): it_uv_26=+42.31(d=+0.6066), es_26=+6.64(d=+0.1652), fr_26=+7.26(d=+0.1728), la_uv_26=+9.18(d=+0.1939), de_26=+4.01(d=+0.1077), en_26=+9.01(d=+0.1793)
+[PASS] Gate 4 (Bitwise Deterministic Replay): exact_match=True spc=-2.176451
+[PASS] Gate 0 receipt verified: checked=2026-12-20T09:28:40Z targets_tree=1571 targets_matches=0 solve_page=OPEN_CHALLENGE
+
+--- COMPLETE DIPLOMATIC DECODE (32 LINES) ---
+P1_L01: parechelecosed[187: Italia?]prendinomigliorepiegaetilvederelos
+P1_L02: tatodi[196: Milano?]cosipoderosamentearmatomifasperarechenonhabbia
+P1_L03: moad[169: open verb?]reungoiatitalla[170: Francia/open?] ; il[155: Duca di Mantova?]nestamoltoingelositoe
+P1_L04: perimpulsoprecisodefrancesihaprincipiatoafortificare
+P1_L05: [178: Guastalla?]epensadiridurlainterminechenonpossaesseresorp
+P1_L06: resamahabbiaposituradisostenereancheunassedioemidis
+P1_L07: seche[222: se?]havessevedutoqvalchemotivocontrarioa[213: questo?]suo
+P1_L08: attentatohaurebbechiamatilifrancesi ; a[28: quale/cui?]lerisposicioche
+P1_L09: mistavabeneetessendovirviil[145: Conte/Cavaliere?]affarosimandatoda
+P1_L10: [199: Modena?]perinteressideconfinisenticonqualisentimentipar
+P1_L11: laisopralamateriaa [C.] peblicamenteessendovivenutope
+P1_L12: rvisitarelemedemeopereelesoldataschedel[211: presidio/principe?]accresi
+P1_L13: uto ; e'peroingrandeaprensionedivederel'[187: Italia?]armata[?]
+P1_L14: venezianidisgustatisecoepiul'[165: Elettore?]disassoniaacausadi
+P1_L15: unacantatrice ; insommasivivedadisperatiesiparla[?]
+P1_L16: talinonostantechecollamortedella[221: sua?]madrehabbiahe
+P1_L17: reditatosopraunmillionetragioieoriecontantiol
+P1_L18: treunannualitadi [50,000] scudi ; peradessosperodi
+P1_L19: viverequietoestareavederegiachealtrononposso
+P1_L20: ma[212: quando?] / cheiddiononvoglia / havessimotorbidivedra
+P1_L21: [228: V.E./V.S.?]comemigvidero ; fuiin[197: Mantova/Modena?]efeciunalungasessio
+P1_L22: neconilgessatiperglinteressidi[228: V.E./V.S.?]convenendo
+P1_L23: perultimoadaggiustarelalitecapellariacomegiane
+P1_L24: sonointrattato[111: poiche/perche/che?]inaltraformanonsihauramai
+P1_L25: nullaeperilparticolaredellabattistonasc
+P2_L01: riveroalcanonicorivolta[222: se?]possaesserequement
+P2_L02: remie'necessariofarlocondestrezaprecasapere
+P2_L03: ssesiil[155: Duca di Mantova?]ingelositoalmaggiorsegnodoppol'a
+P2_L04: rmamentodi[196: Milano?]suplicando[228: V.E./V.S.?]perl'amored'iddio
+P2_L05: acompatirmisenonoperodivantaggiopoichesonone
+P2_L06: llemanidi [C.] conmogliefigliequantohonevie'quial
+P2_L07: tropermecheiddio
+
+ALL CHECKS PASSED (EXIT 0).

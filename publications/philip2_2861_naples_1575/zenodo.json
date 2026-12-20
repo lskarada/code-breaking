@@ -1,0 +1,39 @@
+{
+  "title": "Decipherment and Five-Gate Statistical Verification of a 1575 Viceregal Naples Cipher Letter to King Philip II (ES/FHB - CD/ALCORT/D/0056, Catalogue #2861)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-20",
+  "creators": [
+    {
+      "name": "Skarada, Lance",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "We present a deterministic decipherment, reconstructed two-axis syllabary key table, diplomatic Spanish edition, English translation, and five-gate blind statistical verification of a 12-line encrypted draft dispatch dated Naples, 14 April 1575, addressed to King Philip II of Spain (Fundación Hospital de Benasque, Fondo Colección Documental / Fundación Alcort, ES/FHB - CD/ALCORT/D/0056; DARA record i=764906; Unsolved Catalogue #2861). Building on Brice Dudout's earlier negative result ruling out the c. 1547-1553 imperial key sheet ALCORT/D/0042 (cyphersolver #779/#801), we identify the cipher as a 1567-1575 Philip II Cifra General two-axis consonant-vowel and liquid-cluster syllabary with reverse VN/PR bases and nomenclator codes. Deterministic replay decodes 375 of 379 cipher tokens (98.94%) with 0 unmapped tokens and 4 explicitly flagged unresolved external nomenclator codes (97, m, u, 45). The dispatch denounces inflated prices ('la quarta parte mas') and inferior quality in Mediterranean fleet provisions ('vituallas') procured in Naples by Royal Treasurer Alonso Sánchez, written by an unnamed lieutenant acting 'en logar del Señor Don Juan' (contextually attributable to Gonzalo Fernández de Córdoba, 3rd Duke of Sessa). Under a strictly blind 500-null Monte Carlo test in 16th-century Spanish (es_26), the 2-axis decomposition scores Z = +8.5430 (500/500 nulls beaten, empirical p = 0.001996, Bonferroni-corrected parametric p = 3.172e-15), passes bidirectional zero-refit split-half validation (200/200 permutations in both directions), and isolates Spanish cleanly against Latin, Italian, French, and English controls. Full SHA-256 provenance links the recovered intact 1,903,106-byte DARA Aragón PDF byte-for-byte to the analyzed folio and deterministic reproduction script.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "historical cryptanalysis",
+    "Philip II of Spain",
+    "Cifra General",
+    "1575 Naples",
+    "Benasque Alcort archive",
+    "syllabary cipher",
+    "Alonso Sánchez",
+    "Don Juan of Austria",
+    "DARA Aragón"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://dara.aragon.es/opac/app/item?i=764906",
+      "relation": "isDerivedFrom",
+      "resource_type": "image-photo"
+    },
+    {
+      "identifier": "https://cyphersolver.com/solve/2861.html",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "No external print editions or archival transcriptions of ES/FHB - CD/ALCORT/D/0056 were located in live web and catalogue checks (2026-12-20T04:14:41Z); unindexed offline Spanish print holdings remain an acknowledged caveat. Prior negative analysis of ALCORT/D/0042 by Brice Dudout (cyphersolver issue #779, PR #801) is credited."
+}

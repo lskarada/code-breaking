@@ -1,0 +1,11 @@
+Obregon #5520 Deterministic Replay (Table F-G-U-P, shifts=[5, 6, 20, 15])
+  N_tokens=173 | n_words=36 | row4_count=6 ([(94, 'e'), (95, 'f'), (94, 'e'), (92, 'c'), (98, 'i'), (98, 'i')])
+  Decoded (raw ink verbatim):
+    le recuerd lo que me tiene ofrecido respecto al gral izondo tengo en mi poder documentos comprobatorios de su intercencion nficial en fas elecciones de disutados al c de la union en favor de nuestros enemigos
+  SHA-256 OK: cert_5520.json (4ace66f2d9041357)
+  SHA-256 OK: External UNM PDF fapecft_2768.pdf (563685a5c0642303)
+  Gate 1 verified: real_q4=-2.280350 | null=-5.221524+-0.213111 | max_null=-4.645540 | beats=500/500 | emp_p=0.001996 | gap_above_max=+11.10 SD | Z=+13.8011
+  Gate 2 LOO verified: A->B Z=+7.7012 (q4=-2.353320) | B->A Z=+9.6065 (q4=-2.235020)
+  Gate 3 Multi-Lang verified: es q4=-2.280350 (Z=+14.4657) beats closest distractor by +0.6785 nats
+  Gate 0 + PR #2494 audit verified: #5520 OPEN_CHALLENGE, PR #2494 explicitly marks #5520 unresolved.
+ALL CHECKS PASSED (EXIT 0).

@@ -1,0 +1,25 @@
+==============================================================================
+BENASQUE #2860 (ES/FHB - CD/ALCORT/D/0055) — DETERMINISTIC VERIFICATION
+==============================================================================
+[PROVENANCE] PASS
+  Pre-Crack Corpus (4289 bytes): de51c6fb77ee77aa47d43bd1be454a1c3624498771687d12bb9587ffd38d1206
+  External Primary PDF VERIFIED (6167114 bytes): 064f739ba56ef48e53f33eb345d89d7ce10a0578800ce7ae7e503aff932a29c2
+[DIPLOMATIC REPLAY] PASS — 87 lines, 1496 cipher tokens (syllables=856, bases=599, nulls=35, literals=6, unmapped=0)
+[GATE 1 — 1.00x MATCHED NULL PARITY] PASS (N_tok=806, N_words=288, n_nulls=500)
+  Penalized obj  : real=-2.268886 vs null=-3.076187+/-0.025394 | Z_obj=+31.7915 | beats=500/500 (emp_p=1/501=0.001996)
+  Unpenalized spc: real=-2.247286 vs null=-2.907339+/-0.049351 | Z_spc=+13.3747 | beats=500/500
+[GATE 2 — ZERO-REFIT SPLIT-HALF LOO] PASS (n_perms=200 each)
+  HalfA_to_HalfB  : heldout_spc=-2.2842 | Z=+7.6661 | beats=200/200
+  HalfB_to_HalfA  : heldout_spc=-2.3417 | Z=+6.0996 | beats=200/200
+  Cross-Folio P01 : N_words=130, N_tok=427 | real_spc=-2.2114 | Z=+7.9977 | beats=200/200
+[GATE 3 — 5-LANGUAGE BLIND CONTROL] PASS (n_nulls=25 each)
+  la_27 : real_obj=-2.2689 (spc=-2.2473) | Z=+28.34 | beats=25/25
+  it_27 : real_obj=-2.7937 (spc=-2.7721) | Z=+17.81 | beats=25/25
+  fr_27 : real_obj=-2.7612 (spc=-2.7036) | Z=+13.61 | beats=25/25
+  es_27 : real_obj=-3.1267 (spc=-2.9917) | Z=+13.50 | beats=25/25
+  en_27 : real_obj=-2.7962 (spc=-2.7422) | Z=+17.25 | beats=25/25
+[GATE 4 — BITWISE DETERMINISTIC REPLAY] PASS (orig==rep1==rep2==-2.2688855710)
+[HISTORICAL CALENDAR] PASS — 14 Dec 1560 (Julian, JDN 2291196) = Saturday
+[GATE 0 RECEIPT] checked=2026-12-20T05:43:40Z | targets_tree=1571 | targets_matches=0 | solve_page=OPEN_CHALLENGE
+
+ALL CHECKS PASSED (EXIT 0).

@@ -1,0 +1,161 @@
+{
+  "checked_at_utc": "2026-12-20T04:14:41Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "2861",
+  "keywords": [
+    "ALCORT/D/0056",
+    "Alonso Sanchez",
+    "vituallas"
+  ],
+  "verdict": "BLOCKED_PRIOR_ART",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "da943c2f133abcd784f9a644411d1181de65102a",
+  "targets_tree_count": 1571,
+  "targets_matches": [],
+  "pr_matches": [
+    {
+      "number": 75,
+      "state": "closed",
+      "title": "BnF Espagnol 318 f. 122 (no. 95), 8 Jan 1497: Lasry's CTTS solution of the recto",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/75",
+      "matched_term": "vituallas"
+    },
+    {
+      "number": 801,
+      "state": "closed",
+      "title": "Benasque ALCORT D/0042: lead for D/0004 with the two failed tests, key-sheet notes in catalogue 2860, 2861, 2864 (issue #779)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/801",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2047,
+      "state": "closed",
+      "title": "Sánchez 1522 · Venetian jewels and a court-copy comparison across five dispatches",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2047",
+      "matched_term": "vituallas"
+    },
+    {
+      "number": 2761,
+      "state": "closed",
+      "title": "Review round 17: write-ups, ledgers and corrections (18 Dec 2026)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2761",
+      "matched_term": "2861"
+    }
+  ],
+  "issue_matches": [
+    {
+      "number": 63,
+      "state": "closed",
+      "title": "Solution: esp318no95 — BnF Espagnol 318 f. 122r–v (8 Jan 1497): ll. 14–33 and verso read, Lasry's ll. 1–13 corrected",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/63",
+      "matched_term": "vituallas"
+    },
+    {
+      "number": 779,
+      "state": "closed",
+      "title": "Benasque ALCORT D/0042 key sheet is a c. 1547-1553 imperial cipher; it does not fit catalogue 2860, 2861, 2862 or 2864",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/779",
+      "matched_term": "ALCORT/D/0056"
+    },
+    {
+      "number": 2185,
+      "state": "closed",
+      "title": "Fuller reading: ctcplain1913 (20/20 complete), wenmi1916g0 (7/7 complete), wenmi1916y0, ylchang1916 & rosamonde1915 (+82 JACAR primary-scan upgrades & 13 wire promotions)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2185",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2190,
+      "state": "closed",
+      "title": "Solution: targets/qingwu1909 (Catalogue 7142 to 100%, 7151/7146/7147 promoted >= 95.15% & 7152 to 93.54% via AB<->BA mirror-page Wu codebook law — corpus 95.89%)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2190",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2717,
+      "state": "closed",
+      "title": "Working on: catalogue 4889",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2717",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2718,
+      "state": "closed",
+      "title": "Working on: catalogue 2861",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2718",
+      "matched_term": "ALCORT/D/0056"
+    },
+    {
+      "number": 2719,
+      "state": "closed",
+      "title": "Working on: catalogue 7139",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2719",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2720,
+      "state": "closed",
+      "title": "Working on: catalogue 5505, 7266",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2720",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2721,
+      "state": "closed",
+      "title": "Working on: catalogue 3117, 3118, 3119, 3120, 3121",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2721",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2722,
+      "state": "closed",
+      "title": "Working on: catalogue 3105, 3106, 3107, 3108",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2722",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2723,
+      "state": "closed",
+      "title": "Working on: catalogue 1320",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2723",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2724,
+      "state": "closed",
+      "title": "Working on: catalogue 1563",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2724",
+      "matched_term": "2861"
+    },
+    {
+      "number": 2727,
+      "state": "closed",
+      "title": "Solution verification: catalogue 5730 (Anbie, Le Figaro 1882-04-02) — 5-Gate blind polyphonic reading (23/24 words, Z=17.00)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2727",
+      "matched_term": "2861"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/2861.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 2861: Cipher letter to Philip II, Naples, 14 Apr 1575, completed with lines in Latin letters (Alcort papers, Benasque) — help solve it",
+    "page_targets": [],
+    "page_state": "CLAIMED_ON_PAGE",
+    "is_solved_collision": true,
+    "reason": "Active soft claim on page: Being worked on"
+  },
+  "catalogue_audit": {
+    "id": 2861,
+    "title": "Cipher letter to Philip II, Naples, 14 Apr 1575, completed with lines in Latin letters (Alcort papers, Benasque)",
+    "clearance": "BLOCKED_LIVE_PRIOR_ART",
+    "safe_for_blind_claim": false,
+    "flags": [
+      "LIVE_PR_MATCH: 4 PR(s)",
+      "LIVE_ISSUE_MATCH: 13 issue(s)",
+      "LIVE_SOLVE_PAGE_COLLISION:CLAIMED_ON_PAGE"
+    ]
+  },
+  "errors": []
+}

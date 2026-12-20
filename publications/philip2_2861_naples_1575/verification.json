@@ -1,0 +1,77 @@
+{
+  "comparison": "Each full-page JPEG 2000 stream was exported separately using macOS sips JPEG quality 92 in a temporary directory. Every resulting JPEG was compared in full with all four local files and the protected pre-download copies.",
+  "download_url": "https://opacaraimagenes.aragon.es/a4/63/FHB_CD_ALCORT_D_0056.pdf",
+  "filename": "FHB_CD_ALCORT_D_0056.pdf",
+  "historical_reference": "data/wave5/inputs/MANIFEST.json",
+  "pages": [
+    {
+      "dara_page": 1,
+      "exact_byte_match": true,
+      "height": 1871,
+      "jpeg_bytes": 1127763,
+      "native_stream_sha256": "8cf9e823e45df54810810e227a01178ca9048c8153acf69efe3a544ad90d6361",
+      "pdf_image_object": 35,
+      "protected_copy_matches": true,
+      "regenerated_sha256": "cbd2d3a18a88af8a3bce2379bb2f62a81e7e064f770195df785f2282c30a9e84",
+      "resource": "/Im0",
+      "surviving_folio": "folio_4.jpg",
+      "surviving_sha256": "cbd2d3a18a88af8a3bce2379bb2f62a81e7e064f770195df785f2282c30a9e84",
+      "width": 1304
+    },
+    {
+      "dara_page": 2,
+      "exact_byte_match": true,
+      "height": 1864,
+      "jpeg_bytes": 1148943,
+      "native_stream_sha256": "6b0e60cbf43e8b9ee134dd1581d630c7dfe8bfd839a10f199e79eb5db063d622",
+      "pdf_image_object": 3,
+      "protected_copy_matches": true,
+      "regenerated_sha256": "5cf4cc2677eb90aba61014f4e5ca226d99b323aecd531bbcbf5b1110fcda0671",
+      "resource": "/Im0",
+      "surviving_folio": "folio_1.jpg",
+      "surviving_sha256": "5cf4cc2677eb90aba61014f4e5ca226d99b323aecd531bbcbf5b1110fcda0671",
+      "width": 1287
+    },
+    {
+      "dara_page": 3,
+      "exact_byte_match": true,
+      "height": 1871,
+      "jpeg_bytes": 1006346,
+      "native_stream_sha256": "1f757e494e4ea05093d6d47800b5a62bfcc4bf47a6d7f8cb600a8fca0593e9e2",
+      "pdf_image_object": 6,
+      "protected_copy_matches": true,
+      "regenerated_sha256": "b538f92055ea941aacce50f30d7803456bd0b721d8f13df9a54d8acd7dea190c",
+      "resource": "/Im0",
+      "surviving_folio": "folio_2.jpg",
+      "surviving_sha256": "b538f92055ea941aacce50f30d7803456bd0b721d8f13df9a54d8acd7dea190c",
+      "width": 1280
+    },
+    {
+      "dara_page": 4,
+      "exact_byte_match": true,
+      "height": 1871,
+      "jpeg_bytes": 993212,
+      "native_stream_sha256": "3161149b8c173f2536ae8b168798372a71ad4ddda0d0a7fb63d62bfd8111a9cb",
+      "pdf_image_object": 9,
+      "protected_copy_matches": true,
+      "regenerated_sha256": "62e55974cc8719bae425eb43011b853c64549ad7d29a5883d8611a5ae7a8d0ee",
+      "resource": "/Im0",
+      "surviving_folio": "folio_3.jpg",
+      "surviving_sha256": "62e55974cc8719bae425eb43011b853c64549ad7d29a5883d8611a5ae7a8d0ee",
+      "width": 1296
+    }
+  ],
+  "pypdf": "6.21.4",
+  "received_utc": "2026-12-19T07:37:01.580274+00:00",
+  "record": "https://dara.aragon.es/opac/app/item?i=764906",
+  "sips": "sips-316",
+  "source_comparison": {
+    "expected_bytes": 1903106,
+    "expected_sha256": "05cb0f9067081824",
+    "observed_bytes": 1903106,
+    "observed_sha256": "05cb0f906708182483efb94682574142efaace91ecf30dba88f7b750878afe5f",
+    "status": "PREFIX_MATCH_ONLY"
+  },
+  "source_note": "The earlier manifest records a length and 16 hexadecimal digits of SHA-256. The complete digest was computed on the recovered file.",
+  "verified_utc": "2026-12-19T07:38:32.212266+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "target": "ES/FHB - CD/ALCORT/D/0055 (#2860)",
+  "historical_identification": "Encrypted copy of the Secret Papal Brief of Pope Pius IV to King Philip II of Spain regarding the Kingdom of Navarre and Antoine de Bourbon (Duke of Vendome), dated Rome, San Marco, 17 July 1561, countersigned Antonius Floribellus Lavellinus",
+  "cipher_type": "16th-century Spanish-Papal numeric-base CV syllabary with 5 right-attached graphic vowel modifiers, 6 liquid-cluster bases, and over-crossed (+) null/cancellation marking",
+  "vowel_modifiers": {
+    "p": {"vowel": "A", "glyph_description": "Right-attached looped descender 'p'"},
+    "+": {"vowel": "E", "glyph_description": "Right-attached cross '+'"},
+    "-": {"vowel": "I", "glyph_description": "Right-attached short vertical i-minim / horizontal tick ('|' / '-|' / '┤', occasionally dotted)"},
+    "6": {"vowel": "O", "glyph_description": "Right-attached loop '6'"},
+    "'": {"vowel": "U", "glyph_description": "Upper-right acute tick (apostrophe)"}
+  },
+  "single_bases": {
+    "2": "A",
+    "L": "A",
+    "1": "B",
+    "0": "C",
+    "4": "D",
+    "S": "E",
+    "7": "F",
+    "8": "G",
+    "9": "H",
+    "10": "I",
+    "12": "L",
+    "13": "M",
+    "14": "N",
+    "15": "O",
+    "17": "P",
+    "18": "Q (QU before A/E/I/O; 18' = QU)",
+    "19": "R",
+    "20": "S",
+    "21": "T",
+    "22": "U/V",
+    "x": "X",
+    "y": "Y"
+  },
+  "liquid_cluster_bases": {
+    "p": "PR",
+    "P/": "PL",
+    "b": "BR",
+    "C": "CL",
+    "t": "TR",
+    "f": "FL"
+  },
+  "special_conventions": {
+    "null_marker": "Any base glyph or span with a '+' (cross) or crossed horizontal deletion bar written directly ABOVE it (annotated as [X^null]) is a cipher null (nula) or scribal cancellation and emits empty string.",
+    "plain_numerals": "Uncrossed overlined plain Arabic numerals (e.g., {17} in 'DIE 17 IULII', {14} in 'DIE 14 DECEMBRIS') represent literal day numbers.",
+    "capital_A_allograph": "'L' is an uppercase/initial-position allograph for 'A' (e.g., AD, ANTONIUS, ANNO, ANNULO, ALBRETIS, ALEXANDRO, AULA).",
+    "u_v_orthography": "'22' represents consonantal V with vowel modifiers (22+ = VE, 22p = VA, 22- = VI, 226 = VO) and vocalic U/V bare (e.g., 22 21 = UT, 22 12p = ULA, 22 x6 19 = UXOR).",
+    "abbreviated_titles": "Dotted base '.4.' = '.D.' (Dominus/Domini/Die). On Folio 6v (P12_ADDR02), '14 7 19' carries over-crossed bars ('++' over 14 7, '+' over 19); under the null/cancellation rule it emits empty string ('COPIA DEL BREVE DE PIO QUARTO'), though an alternate reading as an abbreviated Spanish title contraction (e.g. 'Nro Sr' or Papal honorific) is noted as uncertain."
+  }
+}
