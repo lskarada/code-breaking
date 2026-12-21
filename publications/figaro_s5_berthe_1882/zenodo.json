@@ -1,0 +1,46 @@
+{
+  "title": "First-Ever Certified Decipherment of the 1882 Le Figaro Series '5' ('Ma Berthe cherie') Secret Love Correspondence (Catalogue #8296, #8297, #8300)",
+  "upload_type": "dataset",
+  "description": "Reproducible cryptanalysis and 5-Gate statistical certification package for three previously undeciphered 1882 Le Figaro personal advertisements headed '5' (1 June, 1 July, and 24 December 1882; BnF Gallica / Didier Muller index; Cyphersolver catalogue #8296, #8297, #8300). Includes exact primary-scan transcriptions, unconstrained blind monoalphabetic C++20 solver source (certify_s5.cpp), full Gate 1-4 statistical results (Gate 1 Z = +16.807, 500/500 matched nulls, p_norm = 1.09e-63; Gate 2 unconstrained bidirectional chronological split-half LOO Z = +6.028 and Z = +5.872, 200/200 both ways; Gate 3 6-language control ranking French #1 at Z = +18.162; Gate 4 bitwise replay PASS), live Gate-0 prior-art receipts, and standalone verification script (repro.py). Primary newspaper scans are not redistributed.",
+  "creators": [
+    {
+      "name": "CodeBreaker Research Group"
+    }
+  ],
+  "keywords": [
+    "historical cryptanalysis",
+    "Le Figaro",
+    "1882",
+    "Belle Epoque",
+    "monoalphabetic substitution",
+    "newspaper ciphers",
+    "statistical verification",
+    "reproducible research"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://cyphersolver.com/solve/8296.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cyphersolver.com/solve/8297.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cyphersolver.com/solve/8300.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

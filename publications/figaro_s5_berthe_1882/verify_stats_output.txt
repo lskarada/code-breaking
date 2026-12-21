@@ -1,0 +1,40 @@
+=== 1. GATE-0 PRIOR-ART RECEIPTS ===
+  #8296: verdict=CLEAR | solve_page=OPEN_CHALLENGE | targets=0 | issues=0 | prs=0
+  #8297: verdict=CLEAR | solve_page=OPEN_CHALLENGE | targets=0 | issues=0 | prs=0
+  #8300: verdict=BLOCKED_PRIOR_ART | solve_page=OPEN_CHALLENGE | targets=0 | issues=0 | prs=1
+
+=== 2. DETERMINISTIC PLAINTEXT REPLAY ===
+  #8296 (1882-06-01, N=37):
+    CT   : viscysiq vld hncqch jlbqhd oclgf vhqgh luqh
+    BLIND: pourquoi pas ecrire faties grand peine amie
+    LEX  : pourquoi pas ecrire faties grand peine amie
+  #8297 (1882-07-01, N=39):
+    CT   : lquh uiq sg vhs eh blquh hb fhdqch blgb bh klqdhc
+    BLIND: aime moi un peu je taime et desire tant te vaiser
+    LEX  : aime moi un peu je taime et desire tant te baiser
+  #8300 (1882-12-24, N=77):
+    CT   : bcqdbh flfqhs dq jciqf blquh yslgf uhuh bh fhdqch jixxhuhg bh klqdh vlcbisb ul khcbph nphcqh
+    BLIND: triste dadieu si froid taime quand meme te desire follemen te vaise partout ma verthe cherie
+    LEX  : triste dadieu si froid taime quand meme te desire follemen te baise partout ma berthe cherie
+  Blind vs Lexical agreement: 150/153 chars (98.04%), 19/20 symbols identical
+
+=== 3. PRE-BURN SYNTHETIC GATE & GATES 1-4 VERIFICATION ===
+  Synthetic Gate: 136/141 (96.5%, 4 slips) -> PASS
+  Gate 1 (n=500 1.00x nulls): real=-0.81461, null=-1.30865+/-0.02940, max=-1.21699, Z=+16.807, beat=500/500, p_norm=1.086e-63 -> PASS
+  Gate 2 Chron A(#8296+#8297)->B(#8300) unconstrained: Z=+6.028 (200/200, 4g=78) -> PASS
+  Gate 2 Chron B(#8300)->A(#8296+#8297) unconstrained: Z=+5.872 (200/200, 4g=82) -> PASS
+  Gate 3 (6-language blind control, n=50 nulls each):
+    fr: real=-0.81461, null=-1.30561+/-0.02704, Z=+18.162
+    en: real=-1.04391, null=-1.30070+/-0.01888, Z=+13.601
+    de: real=-1.05859, null=-1.31961+/-0.02309, Z=+11.304
+    es: real=-1.09897, null=-1.37407+/-0.03351, Z=+8.209
+    it: real=-1.08963, null=-1.34452+/-0.03251, Z=+7.841
+    la: real=-1.10777, null=-1.31857+/-0.02768, Z=+7.615
+  Gate 4 (deterministic bitwise replay): PASS
+
+=== 4. PRIMARY SCAN CHECKSUMS (optional --scans-dir not supplied; skipped gracefully) ===
+  #8296 8296_18820601-5.jpg: expected sha256=a9f59402f026274b... (30644 bytes)
+  #8297 8297_18820701-5.jpg: expected sha256=0f28a6339f57dde4... (33177 bytes)
+  #8300 8300_18821224-5.jpg: expected sha256=0d92aaf71a964ef7... (45208 bytes)
+
+ALL_CHECKS_PASSED

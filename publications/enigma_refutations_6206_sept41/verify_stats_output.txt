@@ -1,0 +1,42 @@
+=== Wave-7 Standalone Enigma Refutation Verification (v2) ===
+Bundle directory: LAUNCH_enigma_refutations_6206_sept41
+  [ASSET OK] mc_100k_results.json             (  15125 B) sha256=7de2786d80e4d5ac
+  [ASSET OK] mc_enigma_refutations.cpp        (  51870 B) sha256=25051fda2a3345fa
+  [ASSET OK] plate1_himmler_6206.png          ( 137499 B) sha256=212e82104ddba9b6
+  [ASSET OK] plate2_sept41_refractory.png     ( 143808 B) sha256=d733fcb93633c17e
+  [ASSET OK] plate3_batchc_star3.png          ( 137706 B) sha256=61cb6305f3ad2c95
+  [ASSET OK] prior_art_himmler_6206.json      (   1981 B) sha256=d4a82ba4070885f6
+  [ASSET OK] prior_art_6229.json              (   1028 B) sha256=4681b25ac7d2927e
+  [ASSET OK] prior_art_6230.json              (   1426 B) sha256=de4c395f13960782
+  [ASSET OK] prior_art_6231.json              (   1030 B) sha256=e75f62edb9ce3145
+
+[1] Himmler #6206 (10.01.1945 KR-Blitz) — Strictly Enciphered Fields (400,000 Enigma trials):
+  Null body_92 max_sim across models: Enigma_I=13, Enigma_M3=13, Enigma_M4=14, Enigma_G312=14
+  Null enc_95  max_sim across models: Enigma_I=13, Enigma_M3=13, Enigma_M4=14, Enigma_G312=14
+  canonical_scan              : body92=13/91 (p=3.107e-05, mc=   10/400k; +J0: p=8.001e-07, mc=   0/400k) | enc95=15/93 (mc=    0/400k, +J0=   0/400k)
+  variant_2019_schmeh_blog    : body92=10/91 (p=2.000e-03, mc=  752/400k; +J0: p=5.229e-05, mc=  16/400k) | enc95=12/93 (mc=   57/400k, +J0=   2/400k)
+  variant_2023_thesis_alt     : body92=13/91 (p=3.107e-05, mc=   10/400k; +J0: p=8.001e-07, mc=   0/400k) | enc95=15/93 (mc=    0/400k, +J0=   0/400k)
+  variant_hiqrst_g_and_hitln  : body92=11/91 (p=5.472e-04, mc=  224/400k; +J0: p=1.423e-05, mc=   6/400k) | enc95=12/93 (mc=   57/400k, +J0=   2/400k)
+  variant_adversarial_antigap : body92= 6/91 (p=1.213e-01, mc=48889/400k; +J0: p=3.230e-03, mc=1090/400k) | enc95= 7/93 (mc=22938/400k, +J0= 466/400k)
+  variant_with_hypothetical_J : body92=13/91 (p=3.107e-05, mc=   10/400k; +J0: p=3.107e-05, mc=  10/400k) | enc95=15/93 (mc=    0/400k, +J0=   0/400k)
+
+[2] Sept 29-30, 1941 'Ultimate Enigma Challenge' (#6229 BYQMZ, #6230 FKQLZ, #6231 XFEDT + QTXMA):
+  Trio (#6229-#6231): 6/726 within-5 repeats (exact conv p=2.436e-07, binom p=4.388e-07)
+  Quad (+QTXMA):      8/1036 within-5 repeats (exact conv p=2.405e-10, binom p=5.840e-10, MC=0/400k)
+  Model-free lag 1..4 split: same-5-group=8/1039 (0.770%) vs cross-5-group=37/1017 (3.638%)
+  Phase offset 0 mod 5:  8/1036 (0.77%)
+  Phase offset 1 mod 5: 21/1026 (2.05%)
+  Phase offset 2 mod 5: 22/1026 (2.14%)
+  Phase offset 3 mod 5: 24/996 (2.41%)
+  Phase offset 4 mod 5: 20/996 (2.01%)
+
+[3] Sept 29-30, 1941 Batch C '*3' 7-Message Pool:
+  N=577, pairs=568 (BCSSF 2 blanks preserved), J=0 (p=1.485e-10, MC=0/400k) | adj1=93/568 (p=6.545e-13, MC=0/400k)
+
+[4] Gate-0 Prior-Art Receipts:
+  [GATE-0 OK] #6206: page_state=OPEN_CHALLENGE | targets_matches=[] | raw_verdict=BLOCKED_PRIOR_ART | checked=2026-12-20T04:16:36Z
+  [GATE-0 OK] #6229: page_state=OPEN_CHALLENGE | targets_matches=[] | raw_verdict=CLEAR | checked=2026-12-20T21:52:20Z
+  [GATE-0 OK] #6230: page_state=OPEN_CHALLENGE | targets_matches=[] | raw_verdict=BLOCKED_PRIOR_ART | checked=2026-12-20T21:52:39Z
+  [GATE-0 OK] #6231: page_state=OPEN_CHALLENGE | targets_matches=[] | raw_verdict=CLEAR | checked=2026-12-20T21:52:57Z
+
+ALL ENIGMA REFUTATION KIT CHECKS PASSED (EXIT 0).

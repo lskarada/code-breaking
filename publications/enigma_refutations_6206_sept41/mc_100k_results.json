@@ -1,0 +1,154 @@
+{
+  "schema_version": "wave7_loop2_v2_gate5_remediated",
+  "self_tests_passed": true,
+  "trials_per_model": 100000,
+  "total_enigma_trials": 400000,
+  "models": ["Enigma_I", "Enigma_M3", "Enigma_M4", "Enigma_G312"],
+  "himmler_6206": {
+    "model_null_summaries": {
+      "Enigma_I": {"body92_diff_p1_mean": 3.37441, "body92_diff_p1_sd": 1.79900171, "body92_diff_p1_max_sim": 13, "enc95_diff_p1_mean": 3.44911, "enc95_diff_p1_sd": 1.819348842, "enc95_diff_p1_max_sim": 13},
+      "Enigma_M3": {"body92_diff_p1_mean": 3.37086, "body92_diff_p1_sd": 1.804157105, "body92_diff_p1_max_sim": 13, "enc95_diff_p1_mean": 3.44668, "enc95_diff_p1_sd": 1.823704191, "enc95_diff_p1_max_sim": 13},
+      "Enigma_M4": {"body92_diff_p1_mean": 3.37352, "body92_diff_p1_sd": 1.798483475, "body92_diff_p1_max_sim": 14, "enc95_diff_p1_mean": 3.44921, "enc95_diff_p1_sd": 1.819648421, "enc95_diff_p1_max_sim": 14},
+      "Enigma_G312": {"body92_diff_p1_mean": 3.36287, "body92_diff_p1_sd": 1.797452465, "body92_diff_p1_max_sim": 14, "enc95_diff_p1_mean": 3.43575, "enc95_diff_p1_sd": 1.817991182, "enc95_diff_p1_max_sim": 14}
+    },
+    "variants": [
+      {
+        "name": "canonical_scan",
+        "desc": "Primary Feldafing scan (Enigma-Himmler.jpg): MUWLQ, HSWYE, OWUPQ, RTUVS",
+        "grundstellung_unenc": "HIQ",
+        "enc_indicator": "RST",
+        "kenngruppe_unenc": "HITLU",
+        "body": "TSUNQRTLIABFTQRMUWLQVNITRSETNQIPKLMAHEEFDCABCUWORUHSWYEBGZFDTXCBXDVDUCEZGFBKYILXOWUPQRTUVSWM",
+        "qualitative_unenc_cilly_diff_p1": 2,
+        "obs_body_92": {"n_letters": 92, "n_steps": 91, "diff_p1": 13, "adj1": 17, "max_run": 3, "j_zero": 1, "binom_p_diff_p1": 3.106651394e-05, "binom_p_adj1": 0.0003396901043, "p_j0": 0.0270977221, "combined_p_diff_p1_and_j0": 8.418317613e-07, "exact_cond_p_diff_p1_and_j0": 8.001448591e-07},
+        "obs_enc_95": {"n_letters": 95, "n_within_field_steps": 93, "diff_p1": 15, "adj1": 19, "j_zero": 1, "binom_p_diff_p1": 1.677251373e-06, "p_j0": 0.02408977627, "combined_p_diff_p1_and_j0": 4.040461032e-08, "exact_cond_p_diff_p1_and_j0": 3.803345732e-08},
+        "mc_exceedances": {
+          "Enigma_I": {"body92_diff_p1": 3, "body92_adj1": 35, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 5, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M3": {"body92_diff_p1": 2, "body92_adj1": 36, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 4, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M4": {"body92_diff_p1": 4, "body92_adj1": 23, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 4, "enc95_diff_p1_and_j0": 0},
+          "Enigma_G312": {"body92_diff_p1": 1, "body92_adj1": 39, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 5, "enc95_diff_p1_and_j0": 0}
+        }
+      },
+      {
+        "name": "variant_2019_schmeh_blog",
+        "desc": "2019 Cipherbrain / Schmeh forum reading (BSWYE, MUWLI, RFTQR, OWUPG)",
+        "grundstellung_unenc": "HIQ",
+        "enc_indicator": "RST",
+        "kenngruppe_unenc": "HITLU",
+        "body": "TSUNQRTLIARFTQRMUWLIVNITRSETNQIPKLMAHEEFDCABCUWORUBSWYEBGZFDTXCBXDVDUCEZGFBKYILXOWUPGRTUVSWM",
+        "qualitative_unenc_cilly_diff_p1": 2,
+        "obs_body_92": {"n_letters": 92, "n_steps": 91, "diff_p1": 10, "adj1": 14, "max_run": 3, "j_zero": 1, "binom_p_diff_p1": 0.002000352265, "binom_p_adj1": 0.00694629757, "p_j0": 0.0270977221, "combined_p_diff_p1_and_j0": 5.420498976e-05, "exact_cond_p_diff_p1_and_j0": 5.229243995e-05},
+        "obs_enc_95": {"n_letters": 95, "n_within_field_steps": 93, "diff_p1": 12, "adj1": 16, "j_zero": 1, "binom_p_diff_p1": 0.0001680896731, "p_j0": 0.02408977627, "combined_p_diff_p1_and_j0": 4.049242618e-06, "exact_cond_p_diff_p1_and_j0": 3.869253641e-06},
+        "mc_exceedances": {
+          "Enigma_I": {"body92_diff_p1": 204, "body92_adj1": 753, "body92_diff_p1_and_j0": 7, "enc95_diff_p1": 17, "enc95_adj1": 140, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M3": {"body92_diff_p1": 195, "body92_adj1": 710, "body92_diff_p1_and_j0": 4, "enc95_diff_p1": 12, "enc95_adj1": 123, "enc95_diff_p1_and_j0": 1},
+          "Enigma_M4": {"body92_diff_p1": 164, "body92_adj1": 682, "body92_diff_p1_and_j0": 1, "enc95_diff_p1": 15, "enc95_adj1": 132, "enc95_diff_p1_and_j0": 0},
+          "Enigma_G312": {"body92_diff_p1": 189, "body92_adj1": 674, "body92_diff_p1_and_j0": 4, "enc95_diff_p1": 13, "enc95_adj1": 133, "enc95_diff_p1_and_j0": 1}
+        }
+      },
+      {
+        "name": "variant_2023_thesis_alt",
+        "desc": "Thesis alt reading (MUWLG, UWORU->NWORU, BSWYE, EZGFR)",
+        "grundstellung_unenc": "HIQ",
+        "enc_indicator": "RST",
+        "kenngruppe_unenc": "HITLU",
+        "body": "TSUNQRTLIABFTQRMUWLGVNITRSETNQIPKLMAHEEFDCABCNWORUBSWYEBGZFDTXCBXDVDUCEZGFRKYILXOWUPQRTUVSWM",
+        "qualitative_unenc_cilly_diff_p1": 2,
+        "obs_body_92": {"n_letters": 92, "n_steps": 91, "diff_p1": 13, "adj1": 17, "max_run": 3, "j_zero": 1, "binom_p_diff_p1": 3.106651394e-05, "binom_p_adj1": 0.0003396901043, "p_j0": 0.0270977221, "combined_p_diff_p1_and_j0": 8.418317613e-07, "exact_cond_p_diff_p1_and_j0": 8.001448591e-07},
+        "obs_enc_95": {"n_letters": 95, "n_within_field_steps": 93, "diff_p1": 15, "adj1": 19, "j_zero": 1, "binom_p_diff_p1": 1.677251373e-06, "p_j0": 0.02408977627, "combined_p_diff_p1_and_j0": 4.040461032e-08, "exact_cond_p_diff_p1_and_j0": 3.803345732e-08},
+        "mc_exceedances": {
+          "Enigma_I": {"body92_diff_p1": 3, "body92_adj1": 35, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 5, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M3": {"body92_diff_p1": 2, "body92_adj1": 36, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 4, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M4": {"body92_diff_p1": 4, "body92_adj1": 23, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 4, "enc95_diff_p1_and_j0": 0},
+          "Enigma_G312": {"body92_diff_p1": 1, "body92_adj1": 39, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 0, "enc95_adj1": 5, "enc95_diff_p1_and_j0": 0}
+        }
+      },
+      {
+        "name": "variant_hiqrst_g_and_hitln",
+        "desc": "Disputed header/kenngruppe (HIQRSG / HITLN / MUWLG / BSWYE / OWUPG)",
+        "grundstellung_unenc": "HIQ",
+        "enc_indicator": "RSG",
+        "kenngruppe_unenc": "HITLN",
+        "body": "TSUNQRTLIABFTQRMUWLGVNITRSETNQIPKLMAHEEFDCABCUWORUBSWYEBGZFDTXCBXDVDUCEZGFBKYILXOWUPGRTUVSWM",
+        "qualitative_unenc_cilly_diff_p1": 2,
+        "obs_body_92": {"n_letters": 92, "n_steps": 91, "diff_p1": 11, "adj1": 15, "max_run": 3, "j_zero": 1, "binom_p_diff_p1": 0.0005471962688, "binom_p_adj1": 0.002726348826, "p_j0": 0.0270977221, "combined_p_diff_p1_and_j0": 1.482777243e-05, "exact_cond_p_diff_p1_and_j0": 1.423436945e-05},
+        "obs_enc_95": {"n_letters": 95, "n_within_field_steps": 93, "diff_p1": 12, "adj1": 16, "j_zero": 1, "binom_p_diff_p1": 0.0001680896731, "p_j0": 0.02408977627, "combined_p_diff_p1_and_j0": 4.049242618e-06, "exact_cond_p_diff_p1_and_j0": 3.869253641e-06},
+        "mc_exceedances": {
+          "Enigma_I": {"body92_diff_p1": 66, "body92_adj1": 297, "body92_diff_p1_and_j0": 1, "enc95_diff_p1": 17, "enc95_adj1": 140, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M3": {"body92_diff_p1": 56, "body92_adj1": 271, "body92_diff_p1_and_j0": 4, "enc95_diff_p1": 12, "enc95_adj1": 123, "enc95_diff_p1_and_j0": 1},
+          "Enigma_M4": {"body92_diff_p1": 47, "body92_adj1": 278, "body92_diff_p1_and_j0": 0, "enc95_diff_p1": 15, "enc95_adj1": 132, "enc95_diff_p1_and_j0": 0},
+          "Enigma_G312": {"body92_diff_p1": 55, "body92_adj1": 261, "body92_diff_p1_and_j0": 1, "enc95_diff_p1": 13, "enc95_adj1": 133, "enc95_diff_p1_and_j0": 1}
+        }
+      },
+      {
+        "name": "variant_adversarial_antigap",
+        "desc": "Adversarial lower-bound override (l->i in LI/KL, e->c in EF, q->g in NQ/PQ, u->n in OWUPQ->OWNPG & UV, plus MUWLG/BSWYE/NWORU; zero invented transitions)",
+        "grundstellung_unenc": "HIQ",
+        "enc_indicator": "RSG",
+        "kenngruppe_unenc": "HITLN",
+        "body": "TSUNQRTIIABFTQRMUWLGVNITRSETNGIPKIMAHECFDCABCNWORUBSWYEBGZFDTXCBXDVDUCEZGFBKYILXOWNPGRTNVSWM",
+        "qualitative_unenc_cilly_diff_p1": 2,
+        "obs_body_92": {"n_letters": 92, "n_steps": 91, "diff_p1": 6, "adj1": 10, "max_run": 3, "j_zero": 1, "binom_p_diff_p1": 0.1212567806, "binom_p_adj1": 0.135041741, "p_j0": 0.0270977221, "combined_p_diff_p1_and_j0": 0.003285782542, "exact_cond_p_diff_p1_and_j0": 0.003230497695},
+        "obs_enc_95": {"n_letters": 95, "n_within_field_steps": 93, "diff_p1": 7, "adj1": 11, "j_zero": 1, "binom_p_diff_p1": 0.05716239602, "p_j0": 0.02408977627, "combined_p_diff_p1_and_j0": 0.001377029331, "exact_cond_p_diff_p1_and_j0": 0.001348074177},
+        "mc_exceedances": {
+          "Enigma_I": {"body92_diff_p1": 12198, "body92_adj1": 13564, "body92_diff_p1_and_j0": 264, "enc95_diff_p1": 5693, "enc95_adj1": 8255, "enc95_diff_p1_and_j0": 104},
+          "Enigma_M3": {"body92_diff_p1": 12287, "body92_adj1": 13498, "body92_diff_p1_and_j0": 280, "enc95_diff_p1": 5795, "enc95_adj1": 8161, "enc95_diff_p1_and_j0": 125},
+          "Enigma_M4": {"body92_diff_p1": 12266, "body92_adj1": 13724, "body92_diff_p1_and_j0": 282, "enc95_diff_p1": 5749, "enc95_adj1": 8354, "enc95_diff_p1_and_j0": 121},
+          "Enigma_G312": {"body92_diff_p1": 12138, "body92_adj1": 13459, "body92_diff_p1_and_j0": 264, "enc95_diff_p1": 5701, "enc95_adj1": 8131, "enc95_diff_p1_and_j0": 116}
+        }
+      },
+      {
+        "name": "variant_with_hypothetical_J",
+        "desc": "Adversarial J-injection check: replaces ambiguous I in IPKLM with J to test sensitivity without J==0",
+        "grundstellung_unenc": "HIQ",
+        "enc_indicator": "RST",
+        "kenngruppe_unenc": "HITLU",
+        "body": "TSUNQRTLIABFTQRMUWLQVNITRSETNQJPKLMAHEEFDCABCUWORUHSWYEBGZFDTXCBXDVDUCEZGFBKYILXOWUPQRTUVSWM",
+        "qualitative_unenc_cilly_diff_p1": 2,
+        "obs_body_92": {"n_letters": 92, "n_steps": 91, "diff_p1": 13, "adj1": 17, "max_run": 3, "j_zero": 0, "binom_p_diff_p1": 3.106651394e-05, "binom_p_adj1": 0.0003396901043, "p_j0": 1, "combined_p_diff_p1_and_j0": 3.106651394e-05, "exact_cond_p_diff_p1_and_j0": 3.106651394e-05},
+        "obs_enc_95": {"n_letters": 95, "n_within_field_steps": 93, "diff_p1": 15, "adj1": 19, "j_zero": 0, "binom_p_diff_p1": 1.677251373e-06, "p_j0": 1, "combined_p_diff_p1_and_j0": 1.677251373e-06, "exact_cond_p_diff_p1_and_j0": 1.677251373e-06},
+        "mc_exceedances": {
+          "Enigma_I": {"body92_diff_p1": 3, "body92_adj1": 35, "body92_diff_p1_and_j0": 3, "enc95_diff_p1": 0, "enc95_adj1": 5, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M3": {"body92_diff_p1": 2, "body92_adj1": 36, "body92_diff_p1_and_j0": 2, "enc95_diff_p1": 0, "enc95_adj1": 4, "enc95_diff_p1_and_j0": 0},
+          "Enigma_M4": {"body92_diff_p1": 4, "body92_adj1": 23, "body92_diff_p1_and_j0": 4, "enc95_diff_p1": 0, "enc95_adj1": 4, "enc95_diff_p1_and_j0": 0},
+          "Enigma_G312": {"body92_diff_p1": 1, "body92_adj1": 39, "body92_diff_p1_and_j0": 1, "enc95_diff_p1": 0, "enc95_adj1": 5, "enc95_diff_p1_and_j0": 0}
+        }
+      }
+    ]
+  },
+  "sept29_30_ultimate_challenge": {
+    "observed": {
+      "BYQMZ_6229": {"N_letters": 166, "within5_rep": 4, "within5_pairs": 326, "lag14_rep": 22, "lag14_pairs": 650},
+      "FKQLZ_6230": {"N_letters": 107, "within5_rep": 2, "within5_pairs": 210, "lag14_rep": 6, "lag14_pairs": 418},
+      "XFEDT_6231": {"N_letters": 97, "within5_rep": 0, "within5_pairs": 190, "lag14_rep": 2, "lag14_pairs": 378, "binom_p_lag14": 4.739776027e-05},
+      "QTXMA_2909": {"N_letters": 155, "within5_rep": 2, "within5_pairs": 310, "lag14_rep": 15, "lag14_pairs": 610},
+      "trio_within5": {"rep": 6, "pairs": 726, "binom_p": 4.387502291e-07, "exact_block_conv_p": 2.436157657e-07},
+      "quad_within5": {"rep": 8, "pairs": 1036, "binom_p": 5.840314398e-10, "exact_block_conv_p": 2.404954208e-10},
+      "quad_lag14_same_vs_cross": {"same_5group_rep": 8, "same_5group_pairs": 1039, "same_5group_rate": 0.007699711261, "cross_5group_rep": 37, "cross_5group_pairs": 1017, "cross_5group_rate": 0.03638151426},
+      "phase_shift_quad_mod5": {"offset_0": {"rep": 8, "pairs": 1036, "rate": 0.007722007722}, "offset_1": {"rep": 21, "pairs": 1026, "rate": 0.02046783626}, "offset_2": {"rep": 22, "pairs": 1026, "rate": 0.02144249513}, "offset_3": {"rep": 24, "pairs": 996, "rate": 0.02409638554}, "offset_4": {"rep": 20, "pairs": 996, "rate": 0.02008032129}}
+    },
+    "mc_exceedances": {
+      "Enigma_I": {"trio_w5_le": 0, "quad_w5_le": 0, "xfedt_w5_le": 34, "xfedt_lag14_le": 2, "quad_w5_mean": 39.84807, "quad_w5_sd": 6.195508637, "quad_w5_min_sim": 15},
+      "Enigma_M3": {"trio_w5_le": 0, "quad_w5_le": 0, "xfedt_w5_le": 46, "xfedt_lag14_le": 3, "quad_w5_mean": 39.84323, "quad_w5_sd": 6.181442644, "quad_w5_min_sim": 17},
+      "Enigma_M4": {"trio_w5_le": 0, "quad_w5_le": 0, "xfedt_w5_le": 40, "xfedt_lag14_le": 1, "quad_w5_mean": 39.8875, "quad_w5_sd": 6.187641211, "quad_w5_min_sim": 18},
+      "Enigma_G312": {"trio_w5_le": 0, "quad_w5_le": 0, "xfedt_w5_le": 39, "xfedt_lag14_le": 1, "quad_w5_mean": 39.82554, "quad_w5_sd": 6.183923003, "quad_w5_min_sim": 17}
+    }
+  },
+  "batch_c_star3": {
+    "observed": {
+      "n_messages": 7, "N_total": 577, "n_contiguous_pairs": 568, "J_count": 0, "p_J_zero": 1.485125738e-10, "adj1_26": 93, "adj1_25_no_j": 97, "diff_p1": 62, "binom_p_adj1_26": 6.545340432e-13
+    },
+    "mc_exceedances": {
+      "Enigma_I": {"j_zero": 0, "adj1_ge": 0, "both_j0_and_adj1": 0, "adj1_mean": 41.98401, "adj1_sd": 6.236647683, "adj1_max_sim": 71},
+      "Enigma_M3": {"j_zero": 0, "adj1_ge": 0, "both_j0_and_adj1": 0, "adj1_mean": 42.04259, "adj1_sd": 6.242066652, "adj1_max_sim": 74},
+      "Enigma_M4": {"j_zero": 0, "adj1_ge": 0, "both_j0_and_adj1": 0, "adj1_mean": 41.99589, "adj1_sd": 6.259697525, "adj1_max_sim": 70},
+      "Enigma_G312": {"j_zero": 0, "adj1_ge": 0, "both_j0_and_adj1": 0, "adj1_mean": 41.94771, "adj1_sd": 6.246214514, "adj1_max_sim": 72}
+    }
+  },
+  "histograms_enigma_i": {
+    "h_body92_diff_p1": [3181,11260,19426,22330,18974,12631,7030,3200,1293,471,138,50,13,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+    "h_enc95_diff_p1": [2929,10696,18768,22199,19152,13124,7439,3475,1417,551,171,62,13,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+    "quad_within5_rep": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,3,3,1,14,33,67,86,173,265,423,647,988,1332,1892,2438,3106,3721,4421,5052,5567,6115,6250,6440,6431,6146,5762,5508,4861,4311,3811,3107,2549,2072,1678,1245,980,714,530,384,290,174,141,85,56,40,37,21,11,6,4,3,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+    "star3_adj1": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,4,6,13,46,51,120,211,294,455,680,978,1341,1817,2403,2953,3632,4194,4752,5439,5702,6153,6418,6324,6255,5972,5718,4913,4475,3948,3252,2647,2146,1769,1368,993,752,598,426,254,164,123,77,50,36,28,21,8,8,1,4,4,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-12-21T03:26:06Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "6112",
+  "keywords": [
+    "18930923-MI"
+  ],
+  "verdict": "CLEAR",
+  "safe_for_first_ever_claim": true,
+  "targets_tree_sha": "1b83029de2db6267d4346e6d0dbf41f234857cc0",
+  "targets_tree_count": 1604,
+  "targets_matches": [],
+  "pr_matches": [],
+  "issue_matches": [],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/6112.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 6112: Le Figaro personal advertisement headed MI, 1893-09-23 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "catalogue_audit": {
+    "id": 6112,
+    "title": "Le Figaro personal advertisement headed MI, 1893-09-23",
+    "clearance": "OPEN_BLIND",
+    "safe_for_blind_claim": true,
+    "flags": []
+  },
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Forensic Refutation of Authentic Enigma Encryption in Heinrich Himmler's 10 Jan 1945 'KR-Blitz' (#6206), the Sept 29-30, 1941 'Ultimate Enigma Challenge' (#6229-#6231 + QTXMA), and Batch C *3 Intercepts",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-20",
+  "description": "Standalone reproducible C++20 and Python verification package (v2, Gate-5 remediated) presenting exact combinatorial probabilities and 400,000 authentic Enigma Monte Carlo encryptions (100,000 each across Wehrmacht Enigma I, Kriegsmarine M3, M4, and Abwehr Enigma G-312 with QWERTZ ETW; self-tested against Barbarossa 1941 and U-264 1942 vectors) refuting authentic Enigma machine encryption for: (1) Heinrich Himmler's 10 Jan 1945 'KR-Blitz' (#6206) strictly on its 92-letter enciphered body excluding unenciphered HIQ/HITLU (13/91 ascending +1 steps & J=0, exact conditional p = 8.00e-7, 0/400,000 MC; 15/93 strictly within-field enc_95, 0/400,000 even on +1 alone) across 6 reading variants; (2) the Sept 29-30, 1941 'Ultimate Enigma Challenge' (#6229 BYQMZ, #6230 FKQLZ, #6231 XFEDT + same-net QTXMA), showing a 0-mod-5 phase-locked within-5-group repeat deficit (8/1,036 pairs, exact block-convolution p = 2.40e-10, 0/400,000 MC; model-free lag 1..4 split 0.770% same-group vs 3.638% cross-group); and (3) the Sept 29-30, 1941 Batch C '*3' 7-message pool (N=577, 568 contiguous pairs preserving 2 blank boxes in BCSSF, J=0 p=1.49e-10, adj1=93/568 p=6.55e-13, 0/400,000 MC). No copyrighted external archival scans are bundled; all claims are strictly forensic refutations of Enigma encryption, not plaintext decipherments.",
+  "creators": [
+    {
+      "name": "CodeBreaker Research Team"
+    }
+  ],
+  "keywords": [
+    "Enigma",
+    "historical cryptanalysis",
+    "WWII cryptography",
+    "Himmler KR-Blitz",
+    "Ultimate Enigma Challenge",
+    "Monte Carlo hypothesis testing",
+    "forensic cryptanalysis",
+    "Abwehr Enigma G-312"
+  ],
+  "license": "cc-by-4.0",
+  "version": "2.0.0",
+  "notes": "Publication target path: publications/enigma_refutations_6206_sept41/. Run `python3 repro.py` inside the unpacked archive for deterministic offline verification (EXIT 0)."
+}

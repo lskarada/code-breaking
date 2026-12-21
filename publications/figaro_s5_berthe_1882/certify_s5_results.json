@@ -1,0 +1,33 @@
+{
+  "target": "Le Figaro Series 5 ('Ma Berthe cherie', 1882-06-01 to 1882-12-24)",
+  "model": "27-char space-preserving interpolated 4-gram LM (Gutenberg corpora)",
+  "catalogue_ids": [8296, 8297, 8300],
+  "corpus_N": 153,
+  "corpus_V": 20,
+  "vocab": "viscyqldhnjbogfuekxp",
+  "synthetic_gate": {"correct": 136, "total": 141, "slips_applied": 4, "pct": 96.453901},
+  "restarts": 48,
+  "steps_per_restart": 25000,
+  "blind_solve": {
+    "score": -0.814611,
+    "k_as_b_score": -0.822129,
+    "plaintext_spaced": " pourquoi pas ecrire faties grand peine amie  |  aime moi un peu je taime et desire tant te vaiser  |  triste dadieu si froid taime quand meme te desire follemen te vaise partout ma verthe cherie ",
+    "key": {"v": "p", "i": "o", "s": "u", "c": "r", "y": "q", "q": "i", "l": "a", "d": "s", "h": "e", "n": "c", "j": "f", "b": "t", "o": "g", "g": "n", "f": "d", "u": "m", "e": "j", "k": "v", "x": "l", "p": "h"}
+  },
+  "gate1_matched_nulls": {
+    "n_nulls": 500, "real_score": -0.814611, "null_mean": -1.308647, "null_sd": 0.029395, "null_max": -1.216988, "z_score": 16.806894, "beaten": 500, "p_emp": 1.996008e-03, "p_norm": 1.086298e-63
+  },
+  "gate2_split_half_loo": {
+    "chron_A_to_B_unconstrained": {"test_score": -0.863903, "perm_mean": -1.978683, "perm_sd": 0.184921, "z_score": 6.028409, "beaten": 200, "n_perms": 200, "used_4grams": 78, "train_V": 18, "decode": " triste dadieu si lroid taime quand meme te desire lo??emen te faise partout ma fert?e c?erie "},
+    "chron_B_to_A_unconstrained": {"test_score": -0.764444, "perm_mean": -1.919943, "perm_sd": 0.196778, "z_score": 5.872084, "beaten": 200, "n_perms": 200, "used_4grams": 82, "train_V": 18, "decode": " pourquoi pas ecrire faties ?rand peine amie  |  aime moi un peu ?e taime et desire tant te vaiser "}
+  },
+  "gate3_language_control": [
+    {"lang": "fr", "real_score": -0.814611, "null_mean": -1.305610, "null_sd": 0.027035, "z_score": 18.161730, "decode": " pourquoi pas ecrire faties grand peine amie  |  aime moi un peu je taime et desire tant te vaiser  |  triste dadieu si froid taime quand meme te desire follemen te vaise partout ma verthe cherie "},
+    {"lang": "en", "real_score": -1.043913, "null_mean": -1.300700, "null_sd": 0.018880, "z_score": 13.600693, "decode": " wourquoi was eprire faties grand weine amie  |  aime moi un weu be taime et desire tant te caiser  |  triste dadieu si froid taime quand meme te desire follemen te caise wartout ma certhe pherie "},
+    {"lang": "de", "real_score": -1.058593, "null_mean": -1.319610, "null_sd": 0.023090, "z_score": 11.304376, "decode": " wohrchon wai eurnre kasnei fralt wenle agne  |  ange gon hl weh ze sange es teinre sals se danier  |  srnise tatneh in kront sange chalt gege se teinre kommegel se danie warsohs ga dersbe uberne "},
+    {"lang": "es", "real_score": -1.098970, "null_mean": -1.374066, "null_sd": 0.033513, "z_score": 8.208641, "decode": " hmorcomi hen agrira pelian frest haisa edia  |  eida dmi os hao ya leida al tanira lesl la veinar  |  lrinla tetiao ni prmit leida coest dada la tanira pmbbadas la veina herlmol de varlua guaria "},
+    {"lang": "it", "real_score": -1.089635, "null_mean": -1.344521, "null_sd": 0.032508, "z_score": 7.840801, "decode": " cuirgiue com avrera boleam hrons caena otea  |  oeta tue in cai da loeta al samera lonl la poemar  |  lremla soseai me brues loeta gions tata la samera buffatan la poema corluil to parlza vzarea "},
+    {"lang": "la", "real_score": -1.107771, "null_mean": -1.318566, "null_sd": 0.027681, "z_score": 7.615292, "decode": " clirgila cum eorare fusaem brunt ceane udae  |  uade dla in cei ve suade es temare suns se quamer  |  sramse tutaei ma frlat suade giunt dede se temare flxxeden se quame curslis du qerspe operae "}
+  ],
+  "gate4_bitwise_replay": true
+}

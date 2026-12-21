@@ -1,0 +1,113 @@
+{
+  "description": "Closed-form algebraic substitution key and unconstrained blind SA recovered key for 1893 Le Figaro MI (#6088, #6112, #8424, #6090)",
+  "algebraic_law": {
+    "letters_a_to_o_and_q": "PT_pos(1..15, 17) + CT_pos(18..4, 2) = 19 (reversed alphabet a<->r through o<->d, plus q->B [uppercase B written to avoid handwritten b/6 confusion])",
+    "letter_p_exception": "p(16) -> a (replaces expected c; attested consistently in both #6088 ajno8=pieds and #6112 n8a=esp., likely avoiding handwritten c/e/o confusion after r shifted to digit 9)",
+    "letters_r_to_z": "PT_pos(18..26) + CT_digit(9..1) = 27 (r=9, s=8, t=7, u=6, v=5, w=4, x=3, y=2, z=1)",
+    "typesetter_glyph_0": "Single occurrence of digit 0 in #6090 fr90. (expected fr9o. = mard. [mardi]); compositor read handwritten o as 0"
+  },
+  "cipher_to_plain_attested": {
+    "r": "a",
+    "q": "b",
+    "p": "c",
+    "o": "d",
+    "n": "e",
+    "l": "g",
+    "j": "i",
+    "i": "j",
+    "g": "l",
+    "f": "m",
+    "e": "n",
+    "d": "o",
+    "a": "p",
+    "B": "q",
+    "9": "r",
+    "8": "s",
+    "7": "t",
+    "6": "u",
+    "5": "v",
+    "3": "x"
+  },
+  "cipher_to_plain_extrapolated_unattested": {
+    "m": "f",
+    "k": "h",
+    "h": "k",
+    "4": "w",
+    "2": "y",
+    "1": "z"
+  },
+  "blind_sa_recovered_key": {
+    "i": "j",
+    "n": "e",
+    "7": "t",
+    "f": "m",
+    "q": "b",
+    "9": "r",
+    "o": "d",
+    "g": "l",
+    "r": "a",
+    "6": "u",
+    "3": "x",
+    "a": "p",
+    "j": "i",
+    "8": "s",
+    "5": "v",
+    "d": "o",
+    "e": "n",
+    "l": "g",
+    "B": "q",
+    "p": "c",
+    "0": "y"
+  },
+  "anomalies_verbatim_preserved": [
+    {
+      "catalogue_id": 6088,
+      "raw_token": "763",
+      "literal_decode": "tux",
+      "likely_intended": "r63 -> aux",
+      "cause": "1-char compositor/handwriting slip (r read as 7) in de la tete aux pieds"
+    },
+    {
+      "catalogue_id": 6088,
+      "raw_token": "fo",
+      "literal_decode": "md",
+      "likely_intended": "fn -> me",
+      "cause": "1-char compositor/handwriting slip (n read as o) in qui me manq. beauc."
+    },
+    {
+      "catalogue_id": 8424,
+      "raw_token": "96",
+      "literal_decode": "ru",
+      "likely_intended": "76 -> tu (or ru[e])",
+      "cause": "Possible 1-char slip (7 read as 9) or abbreviation ru[e] before vied. vit."
+    },
+    {
+      "catalogue_id": 8424,
+      "raw_token": "5jno",
+      "literal_decode": "vied",
+      "likely_intended": "viend[rai] (or viens)",
+      "cause": "Elided nasal n (or abbreviation vied.)"
+    },
+    {
+      "catalogue_id": 6090,
+      "raw_token": "n7re78ng",
+      "literal_decode": "etantsel",
+      "likely_intended": "etant seul",
+      "cause": "Elided u in seul (or abbreviated sel.) + fused word boundary"
+    },
+    {
+      "catalogue_id": 6090,
+      "raw_token": "8jB6jo",
+      "literal_decode": "siquid",
+      "likely_intended": "si quid. / si qu[e] id[em].",
+      "cause": "Uncertain abbreviation; reported verbatim as siquid. without overclaiming"
+    },
+    {
+      "catalogue_id": 6090,
+      "raw_token": "fr90",
+      "literal_decode": "mar[0]",
+      "likely_intended": "fr9o -> mard[i]",
+      "cause": "Compositor set numeral 0 for handwritten letter o after digit 9"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "series": "Le Figaro personal advertisements headed MI (Paris, July-October 1893)",
+  "source_repository": "Bibliotheque nationale de France (Gallica) via Didier Muller Le Figaro facsimile index",
+  "coded_notices": [
+    {
+      "catalogue_id": 6088,
+      "date": "1893-09-14",
+      "filename": "6088_18930914-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930914-MI.jpg",
+      "primary_scan_sha256": "5c231c586fccc075863502b099327f584e6d7c2d475461d0e328b40c591b601a",
+      "primary_scan_bytes": 48154,
+      "verbatim_full_notice": "MI — and in 7nfq9 on gr 7n7n 763 ajno8 r5 gdel r99n7 r on63 87r7jde8 B6j fo freB qnr6p.",
+      "cipher_tokens_spaced": "in 7nfq9 on gr 7n7n 763 ajno8 r5 gdel r99n7 r on63 87r7jde8 B6j fo freB qnr6p",
+      "cipher_char_count": 61
+    },
+    {
+      "catalogue_id": 6112,
+      "date": "1893-09-23",
+      "filename": "6112_18930923-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930923-MI.jpg",
+      "primary_scan_sha256": "aa22014d4db0c346d89e96ac1a0db3c05a8f5308e41f71fd5d311889248343d8",
+      "primary_scan_bytes": 35172,
+      "verbatim_full_notice": "MI — Bar — Dra de sam — n8a. ed65 — gn7 — Bran.",
+      "cipher_tokens_spaced": "n8a ed65 gn7",
+      "cipher_char_count": 10
+    },
+    {
+      "catalogue_id": 8424,
+      "date": "1893-09-29",
+      "filename": "8424_18930929-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930929-MI.jpg",
+      "primary_scan_sha256": "9a4ba20c9dfe7a91ea0365a76cdd97127d32662dabd98482072b385102266876",
+      "primary_scan_bytes": 35681,
+      "verbatim_full_notice": "Mi. Dra sam — Coal 2 — B. qde. 7n 9n7 — 96 5jno. 5j7.",
+      "cipher_tokens_spaced": "B qde 7n 9n7 96 5jno 5j7",
+      "cipher_char_count": 18
+    },
+    {
+      "catalogue_id": 6090,
+      "date": "1893-10-04",
+      "filename": "6090_18931004-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18931004-MI.jpg",
+      "primary_scan_sha256": "8f569bff69fc937c034e4abee65b15018d14ec44e69489d4c2e20352d3c8efb5",
+      "primary_scan_bytes": 47573,
+      "verbatim_full_notice": "MI. Lu chois — navré n7re78ng i68B. 8rfnoj — 8jB6jo. fr90. 3 ede 2 — où v. t. d. sil — and.",
+      "cipher_tokens_spaced": "n7re78ng i68B 8rfnoj 8jB6jo fr90 ede",
+      "cipher_char_count": 31
+    }
+  ],
+  "july_context_notices_codeword_layer": [
+    {
+      "catalogue_id": 8420,
+      "date": "1893-07-11",
+      "filename": "8420_18930711-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930711-MI.jpg",
+      "primary_scan_sha256": "833633fd045be58ba6cd9649f80ed2f45557a11a34ef65019a52eba3299cee17",
+      "primary_scan_bytes": 35019,
+      "verbatim_full_notice": "MI — and — Bar — Bean — Cari — Coals 12 soir —",
+      "layer_note": "Separate dictionary/personal codeword layer (and, Bar, Bean, Bardi, Butt, Cari, Coal/Coals, Cod, Dra, Bran); NOT part of the Sept-Oct 1893 monoalphabetic cipher and explicitly NOT claimed as deciphered."
+    },
+    {
+      "catalogue_id": 8421,
+      "date": "1893-07-17",
+      "filename": "8421_18930717-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930717-MI.jpg",
+      "primary_scan_sha256": "9fe0c265f5c3c9402627a72d0b47dcc23428ebe6e20defce1a4d28883d2c658e",
+      "primary_scan_bytes": 32176,
+      "verbatim_full_notice": "MI — and — Bar — Bean — Butt rhume — Cod 16 soir —",
+      "layer_note": "Separate dictionary/personal codeword layer (and, Bar, Bean, Bardi, Butt, Cari, Coal/Coals, Cod, Dra, Bran); NOT part of the Sept-Oct 1893 monoalphabetic cipher and explicitly NOT claimed as deciphered."
+    },
+    {
+      "catalogue_id": 8422,
+      "date": "1893-07-26",
+      "filename": "8422_18930726-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930726-MI.jpg",
+      "primary_scan_sha256": "76c338a0904f5b9a84b267e2fc9f25c4f6ff4e0aa02e17d3386c3bc0121cc554",
+      "primary_scan_bytes": 33575,
+      "verbatim_full_notice": "MI — Cari — Bar — Bardi — As-tu f. rev. choiseul —",
+      "layer_note": "Separate dictionary/personal codeword layer (and, Bar, Bean, Bardi, Butt, Cari, Coal/Coals, Cod, Dra, Bran); NOT part of the Sept-Oct 1893 monoalphabetic cipher and explicitly NOT claimed as deciphered."
+    },
+    {
+      "catalogue_id": 8423,
+      "date": "1893-07-30",
+      "filename": "8423_18930730-MI.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930730-MI.jpg",
+      "primary_scan_sha256": "73e97ef2ffebb12ea98691d66af0672fe87d45a24ca7ce56d4649f317000c0bd",
+      "primary_scan_bytes": 49085,
+      "verbatim_full_notice": "MI — Compr. canari — tr. l. chois — passe-partout me vexe; si com. p. d. B. en p. de m — and — Bardi.",
+      "layer_note": "Separate dictionary/personal codeword layer (and, Bar, Bean, Bardi, Butt, Cari, Coal/Coals, Cod, Dra, Bran); NOT part of the Sept-Oct 1893 monoalphabetic cipher and explicitly NOT claimed as deciphered."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+=== 1. GATE-0 PRIOR-ART RECEIPTS ===
+  #6088: VERDICT=CLEAR | solve_page=OPEN_CHALLENGE | targets_tree=1604 (1b83029de2)
+  #6112: VERDICT=CLEAR | solve_page=OPEN_CHALLENGE | targets_tree=1604 (1b83029de2)
+  #8424: VERDICT=CLEAR | solve_page=OPEN_CHALLENGE | targets_tree=1604 (1b83029de2)
+  #6090: VERDICT=CLEAR | solve_page=OPEN_CHALLENGE | targets_tree=1604 (1b83029de2)
+
+=== 2. DETERMINISTIC PLAINTEXT REPLAY & ALGEBRAIC KEY LAW ===
+  #6088 (1893-09-14, N=61):
+    CT   : in 7nfq9 on gr 7n7n 763 ajno8 r5 gdel r99n7 r on63 87r7jde8 B6j fo freB qnr6p
+    BLIND: je tembr de la tete tux pieds av long arret a deux stations qui md manq beauc
+    LAW  : je tembr de la tete tux pieds av long arret a deux stations qui md manq beauc
+  #6112 (1893-09-23, N=10):
+    CT   : n8a ed65 gn7
+    BLIND: esp nouv let
+    LAW  : esp nouv let
+  #8424 (1893-09-29, N=18):
+    CT   : B qde 7n 9n7 96 5jno 5j7
+    BLIND: q bon te ret ru vied vit
+    LAW  : q bon te ret ru vied vit
+  #6090 (1893-10-04, N=31):
+    CT   : n7re78ng i68B 8rfnoj 8jB6jo fr90 ede
+    BLIND: etantsel jusq samedi siquid mary non
+    LAW  : etantsel jusq samedi siquid mar? non
+  Blind vs Algebraic Law: 119/120 chars (99.17%), 19/20 symbols exact (only p->a exception)
+  Exact combinatorial upper bound (any of 2,704 linear letter+digit rules, >=19/20): p <= 6.807e-19
+
+=== 3. PRE-BURN SYNTHETIC GATE & GATES 1-4 VERIFICATION ===
+  Synthetic Gate: 105/112 (93.8%), ASAN_OK=True -> PASS
+  Gate 1 (n=500 1.00x nulls): real=-1.00083, null=-1.29729+/-0.02894, max=-1.18333, Z=+10.244, beat=500/500, p_norm=6.290e-25 -> PASS
+  Gate 2 Chron A->B (unconstrained): Z=+5.507 (200/200, 19/20 syms)
+  Gate 2 Chron B->A (unconstrained): Z=+3.186 (200/200, short abbreviated half)
+  Gate 2 Chron A->B (linear 2704)  : Z=+5.821 (200/200)
+  Gate 2 Chron B->A (linear 2704)  : Z=+7.115 (200/200)
+  Gate 2 Even<->Odd (unconstrained): Even->Odd Z=+3.769 (200/200), Odd->Even Z=+4.972 (200/200)
+  Gate 3 (6-language blind control, n=50 nulls each):
+    fr: real=-1.00083, null=-1.30304+/-0.03260, Z=+9.271
+    es: real=-1.20433, null=-1.37672+/-0.02879, Z=+5.987
+    la: real=-1.17599, null=-1.31956+/-0.02572, Z=+5.582
+    de: real=-1.17809, null=-1.29650+/-0.02260, Z=+5.240
+    en: real=-1.11120, null=-1.26301+/-0.03111, Z=+4.880
+    it: real=-1.23759, null=-1.33496+/-0.03748, Z=+2.598
+  Gate 4 (deterministic bitwise replay): PASS
+
+=== 4. PRIMARY SCAN CHECKSUMS (optional --scans-dir not supplied; skipped gracefully) ===
+  #6088 6088_18930914-MI.jpg: expected sha256=5c231c586fccc075... (48154 bytes)
+  #6112 6112_18930923-MI.jpg: expected sha256=aa22014d4db0c346... (35172 bytes)
+  #8424 8424_18930929-MI.jpg: expected sha256=9a4ba20c9dfe7a91... (35681 bytes)
+  #6090 6090_18931004-MI.jpg: expected sha256=8f569bff69fc937c... (47573 bytes)
+
+ALL_CHECKS_PASSED

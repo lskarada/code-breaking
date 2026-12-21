@@ -1,0 +1,51 @@
+{
+  "title": "First-Ever Certified Decipherment of the 1893 Le Figaro 'MI' Secret Correspondence (Catalogue #6088, #6112, #8424, #6090)",
+  "upload_type": "dataset",
+  "description": "Reproducible cryptanalysis and 5-Gate statistical certification package for four previously undeciphered 1893 Le Figaro personal advertisements headed 'MI' (14 Sept, 23 Sept, 29 Sept, and 4 Oct 1893; BnF Gallica / Didier Muller index; Cyphersolver catalogue #6088, #6112, #8424, #6090). Includes exact transcriptions, unconstrained blind SA solver source (C++20), full Gate 1-4 statistical results (Z = +10.244, 500/500 matched nulls, p_norm = 6.29e-25; 6-language control ranking French #1 at Z = +9.271; closed-form reversed-alphabet + reversed-digit algebraic key law with exact combinatorial p <= 6.81e-19), live Gate-0 prior-art receipts, and standalone verification script (repro.py). Primary newspaper scans are not redistributed.",
+  "creators": [
+    {
+      "name": "CodeBreaker Research Group"
+    }
+  ],
+  "keywords": [
+    "historical cryptanalysis",
+    "Le Figaro",
+    "1893",
+    "Belle Epoque",
+    "monoalphabetic substitution",
+    "newspaper ciphers",
+    "statistical verification",
+    "reproducible research"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://cyphersolver.com/solve/6088.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cyphersolver.com/solve/6112.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cyphersolver.com/solve/8424.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cyphersolver.com/solve/6090.html",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

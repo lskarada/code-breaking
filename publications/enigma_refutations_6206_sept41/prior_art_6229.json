@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-12-20T21:52:20Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "6229",
+  "keywords": [
+    "BYQMZ",
+    "6229"
+  ],
+  "verdict": "CLEAR",
+  "safe_for_first_ever_claim": true,
+  "targets_tree_sha": "da943c2f133abcd784f9a644411d1181de65102a",
+  "targets_tree_count": 1571,
+  "targets_matches": [],
+  "pr_matches": [],
+  "issue_matches": [],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/6229.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 6229: September Grey radio message no. 8 (BYQMZ), 30 September 1941 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "catalogue_audit": {
+    "id": 6229,
+    "title": "September Grey radio message no. 8 (BYQMZ), 30 September 1941",
+    "clearance": "OPEN_BLIND",
+    "safe_for_blind_claim": true,
+    "flags": []
+  },
+  "errors": []
+}

@@ -1,0 +1,71 @@
+{
+  "description": "Unconstrained blind SA recovered key and lexical-verified key for 1882 Le Figaro Series 5 (#8296, #8297, #8300)",
+  "blind_sa_recovered_key": {
+    "v": "p",
+    "i": "o",
+    "s": "u",
+    "c": "r",
+    "y": "q",
+    "q": "i",
+    "l": "a",
+    "d": "s",
+    "h": "e",
+    "n": "c",
+    "j": "f",
+    "b": "t",
+    "o": "g",
+    "g": "n",
+    "f": "d",
+    "u": "m",
+    "e": "j",
+    "k": "v",
+    "x": "l",
+    "p": "h"
+  },
+  "lexical_verified_key": {
+    "v": "p",
+    "i": "o",
+    "s": "u",
+    "c": "r",
+    "y": "q",
+    "q": "i",
+    "l": "a",
+    "d": "s",
+    "h": "e",
+    "n": "c",
+    "j": "f",
+    "b": "t",
+    "o": "g",
+    "g": "n",
+    "f": "d",
+    "u": "m",
+    "e": "j",
+    "k": "b",
+    "x": "l",
+    "p": "h"
+  },
+  "k_disambiguation_note": "Cipher symbol k occurs 3 times (klqdhc, klqdh, khcbph). The 4-gram character LM slightly prefers k->v (-0.81461 vs -0.82213, delta=-0.00752) because _va/_ve bigrams are more common than _ba/_be in Gutenberg prose, yielding non-words vaiser/vaise/verthe. Lexically in French, k->b uniquely yields real French words baiser, baise, and the female given name Berthe (ma Berthe cherie).",
+  "anomalies_verbatim_preserved": [
+    {
+      "catalogue_id": 8296,
+      "raw_token": "jlbqhd",
+      "literal_decode": "faties",
+      "likely_intended": "jlqbhd -> faites",
+      "cause": "1 adjacent transposition (b/q) in faites grand peine"
+    },
+    {
+      "catalogue_id": 8300,
+      "raw_token": "jixxhuhg",
+      "literal_decode": "follemen",
+      "likely_intended": "jixxhuhgb -> follement",
+      "cause": "Omitted final t (b) in Line 2 opening word immediately preceding bh (jixxhuhg[b] bh -> follemen[t] te, double-b/t haplography)"
+    },
+    {
+      "catalogue_id": 8296,
+      "raw_token": "luqh",
+      "literal_decode": "amie",
+      "likely_intended": "amie (correct)",
+      "cause": "Note: catalogue tentative locator misread luqh as lquh; primary scan 18820601-5.jpg clearly reads luqh (amie), distinct from 18820701-5.jpg lquh (aime)."
+    }
+  ]
+}

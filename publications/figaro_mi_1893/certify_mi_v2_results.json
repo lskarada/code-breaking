@@ -1,0 +1,38 @@
+{
+  "target": "Le Figaro MI (1893-09-14 to 1893-10-04)",
+  "model": "27-char space-preserving interpolated 4-gram LM (Gutenberg corpora)",
+  "catalogue_ids": [6088, 6112, 8424, 6090],
+  "corpus_N": 120,
+  "corpus_V": 21,
+  "vocab": "in7fq9ogr63aj85delBp0",
+  "synthetic_gate": {"correct": 105, "total": 112, "pct": 93.750000, "asan_ok": true},
+  "restarts": 48,
+  "steps_per_restart": 25000,
+  "blind_solve": {
+    "score": -1.000830,
+    "plaintext_spaced": " je tembr de la tete tux pieds av long arret a deux stations qui md manq beauc  |  esp nouv let  |  q bon te ret ru vied vit  |  etantsel jusq samedi siquid mary non ",
+    "agree_symbols_with_algebraic_law": 20,
+    "agree_chars_with_algebraic_law": 119,
+    "key": {"i": "j", "n": "e", "7": "t", "f": "m", "q": "b", "9": "r", "o": "d", "g": "l", "r": "a", "6": "u", "3": "x", "a": "p", "j": "i", "8": "s", "5": "v", "d": "o", "e": "n", "l": "g", "B": "q", "p": "c", "0": "y"}
+  },
+  "gate1_matched_nulls": {
+    "n_nulls": 500, "real_score": -1.000830, "null_mean": -1.297290, "null_sd": 0.028940, "null_max": -1.183326, "z_score": 10.244097, "beaten": 500, "p_emp": 1.996008e-03, "p_norm": 6.289726e-25
+  },
+  "gate2_split_half_loo": {
+    "even_to_odd_unconstrained": {"test_score": -1.373848, "perm_mean": -2.003738, "perm_sd": 0.167140, "z_score": 3.768633, "beaten": 200, "n_perms": 200, "used_4grams": 66, "train_V": 19, "train_syms_match": 12, "decode": " telbq fa tu? ar aqqet deu? mui lanm esp fet bon qet ried etantsef saledi laq? "},
+    "odd_to_even_unconstrained": {"test_score": -1.193652, "perm_mean": -1.945126, "perm_sd": 0.151136, "z_score": 4.972186, "beaten": 200, "n_perms": 200, "used_4grams": 59, "train_V": 18, "train_syms_match": 13, "decode": " ?e de sese ciedt lon? a tsasiont md beau? noup q se ru pis ?utq tiquid non "},
+    "chron_A_to_B_unconstrained": {"test_score": -1.235881, "perm_mean": -2.037387, "perm_sd": 0.145549, "z_score": 5.506761, "beaten": 200, "n_perms": 200, "used_4grams": 65, "train_V": 20, "train_syms_match": 19, "decode": " esp nouy let  |  q bon te ret ru yied yit  |  etantsel jusq samedi siquid mar? non "},
+    "chron_B_to_A_unconstrained": {"test_score": -1.428314, "perm_mean": -1.919550, "perm_sd": 0.154163, "z_score": 3.186482, "beaten": 200, "n_perms": 200, "used_4grams": 62, "train_V": 18, "train_syms_match": 4, "decode": " qi silmd ei fa sisi su? triec ap fon? addis a eiu? csasronc hur le lanh miau? "},
+    "chron_A_to_B_linear_family": {"test_score": -1.148674, "perm_mean": -1.957388, "perm_sd": 0.138931, "z_score": 5.820982, "beaten": 200, "n_perms": 200, "used_4grams": 69, "train_V": 21, "train_syms_match": 19, "decode": " esr nouv let  |  q bon te ret ru vied vit  |  etantsel jusq samedi siquid mara non "},
+    "chron_B_to_A_linear_family": {"test_score": -0.910371, "perm_mean": -1.952997, "perm_sd": 0.146541, "z_score": 7.114887, "beaten": 200, "n_perms": 200, "used_4grams": 76, "train_V": 21, "train_syms_match": 19, "decode": " je tembr de la tete tux rieds av long arret a deux stations qui md manq beauc "}
+  },
+  "gate3_language_control": [
+    {"lang": "fr", "real_score": -1.000830, "null_mean": -1.303040, "null_sd": 0.032598, "z_score": 9.270838, "decode": " je tembr de la tete tux pieds av long arret a deux stations qui md manq beauc  |  esp nouv let  |  q bon te ret ru vied vit  |  etantsel jusq samedi siquid mary non "},
+    {"lang": "en", "real_score": -1.111201, "null_mean": -1.263011, "null_sd": 0.031109, "z_score": 4.880006, "decode": " be templ de ya tete tur hieds aw yong allet a deur stations cui md manc peaux  |  esh nouw yet  |  c pon te let lu wied wit  |  etantsey busc samedi sicuid malf non "},
+    {"lang": "de", "real_score": -1.178091, "null_mean": -1.296501, "null_sd": 0.022598, "z_score": 5.239817, "decode": " pe reghl se da rere ruf wiest am donq aller a seuf trariont zui gs ganz heaub  |  etw noum der  |  z hon re ler lu mies mir  |  eranrted putz tagesi tizuis galk non "},
+    {"lang": "es", "real_score": -1.204327, "null_mean": -1.376722, "null_sd": 0.028794, "z_score": 5.987261, "decode": " fe sempl re da sese suy ciert av donz alles a reuy tsasiont qui mr manq peaub  |  etc nouv des  |  q pon se les lu vier vis  |  esansted futq tameri tiquir malg non "},
+    {"lang": "it", "real_score": -1.237589, "null_mean": -1.334963, "null_sd": 0.037485, "z_score": 2.597632, "decode": " qe refbs le ha rere rum cielt av hond asser a leum trariont gui fl fang beauz  |  etc nouv her  |  g bon re ser su viel vir  |  eranrteh qutg tafeli tiguil fasp non "},
+    {"lang": "la", "real_score": -1.175994, "null_mean": -1.319557, "null_sd": 0.025719, "z_score": 5.582075, "decode": " fe relvp se ca rere rum hiest ad cong apper a seum trariont qui ls lanq veaux  |  eth noud cer  |  q von re per pu dies dir  |  eranrtec futq talesi tiquis lapb non "}
+  ],
+  "gate4_bitwise_replay": true
+}

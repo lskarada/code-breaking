@@ -2,16 +2,19 @@
 
 Each subdirectory below is a **self-contained, deterministically reproducible publication bundle** containing the full diplomatic edition (`REPORT.md`), recovered key table, raw transcription, Gate 1–4 statistical proof JSONs (including all `n = 500` matched-parity shuffled null arrays), live Gate-0 prior-art receipts, Zenodo metadata (`zenodo.json`), and a zero-dependency Python 3.9+ verification script (`repro.py`).
 
-Primary archival PDFs/images remain hosted by their respective archives (DARA Aragón / Fundación Hospital de Benasque and UNM Digital Repositories / FAPECFT) and are linked by official URL and verified SHA-256 hash rather than redistributed.
+Primary archival PDFs/images remain hosted by their respective archives (DARA Aragón / Fundación Hospital de Benasque, UNM Digital Repositories / FAPECFT, BnF Gallica / Didier Müller's *Le Figaro* index, and Bundesarchiv / BGAC) and are linked by official URL and verified SHA-256 hash rather than redistributed.
 
-| Tag | Historical Target | Archive Witness | Cipher Family | Gate-1 Parity (`n = 500`) | Standalone Replay |
+| Tag | Historical Target | Archive Witness | Cipher Family / Study Type | Gate-1 / MC Proof | Standalone Replay |
 |---|---|---|---|---|---|
 | `v2026.12.20-philip2-2861` | **1575 Viceregal Naples Letter to King Philip II** (`#2861`) | `ES/FHB - CD/ALCORT/D/0056` ([DARA `i=764906`](https://dara.aragon.es/opac/app/item?i=764906)) | Spanish Habsburg syllabary/nomenclator (`375/379 = 98.94%`) | `500/500`, `Z = +8.5430`, `emp_p = 1/501` | `python3 publications/philip2_2861_naples_1575/repro.py` |
 | `v2026.12.20-benasque-2860` | **Pope Pius IV 17 July 1561 Secret Papal Brief to King Philip II on Navarre** (`#2860`) | `ES/FHB - CD/ALCORT/D/0055` ([DARA `i=764905`](https://dara.aragon.es/opac/app/item?i=764905)) | 6-leaf Latin syllabary (`1,496` tokens, `0` unmapped) | `500/500`, `Z_obj = +31.7915`, `Z_spc = +13.3747` | `python3 publications/benasque_2860_pius4_1561/repro.py` |
 | `v2026.12.20-benasque-2864` | **c. 1685–1689 Secret Italian Intelligence Dispatch on Mantua, Guastalla, Milan & Saxony** (`#2864`) | `ES/FHB - CD/ALCORT/D/0086` ([DARA `i=764907`](https://dara.aragon.es/opac/app/item?i=764907)) | 104-entry Italian vowel-homophone + `16×5` CV syllabary (`837/861 = 97.21%`) | `500/500`, `Z = +30.790`, `emp_p = 1/501` | `python3 publications/benasque_2864_mantua_1685/repro.py` |
 | `v2026.12.20-obregon-5520` | **Gen. Manuel García Vigil → Gen. Álvaro Obregón 9 Oct 1920 `"Indescifrable"` Telegram** (`#5520`) | `UNM FAPECFT id/2768`, ff. 28–29 ([UNM `fapecft/2768`](https://digitalrepository.unm.edu/fapecft/2768/)) | 4-row modular numeric homophonic table `F-G-U-P` (`[5, 6, 20, 15]`) | `500/500`, `+11.10 SD` over `max_null`, `Z = +13.8012` | `python3 publications/obregon_5520_garcia_vigil_1920/repro.py` |
+| `v2026.12.21-figaro-mi-1893` | **1893 *Le Figaro* `"MI"` Secret Love Correspondence (4 notices)** (`#6088, #6112, #8424, #6090`) | *Le Figaro* 14 Sept–4 Oct 1893 ([Didier Müller Index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php)) | Reversed-alphabet + reversed-digits substitution (`PT+CT=19` / `PT+digit=27`, `19/20`, `p <= 5.40e-20`) | `500/500`, `Z = +10.244`, `p_norm = 6.29e-25` | `python3 publications/figaro_mi_1893/repro.py` |
+| `v2026.12.21-figaro-s5-berthe-1882` | **1882 *Le Figaro* Series `"5"` (*"Ma Berthe chérie"*, 3 notices incl. Christmas Eve)** (`#8296, #8297, #8300`) | *Le Figaro* 1 June, 1 July, 24 Dec 1882 ([Didier Müller Index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php)) | French monoalphabetic substitution (`150/153` blind; `k=b` lexical lock) | `500/500`, `Z = +16.807`, `p_norm = 1.09e-63`, bidir LOO `+6.03 / +5.87` | `python3 publications/figaro_s5_berthe_1882/repro.py` |
+| `v2026.12.21-enigma-refutations-6206-sept41` | **Three-Study Forensic Enigma Refutation: Himmler (`#6206`), Sept 29–30, 1941 (`#6229–#6231` + `QTXMA`) & Batch C `*3`** | Primary scans linked by SHA-256 (Bundesarchiv / BGAC / *Cipherbrain*) | Forensic statistical & mechanical impossibility study (Enigma I / M3 / M4 / Abwehr G-312) | `0 / 400,000` authentic Enigma MC trials across all 3 studies (`p = 8.0e-7`, `2.4e-10`, `6.5e-13`) | `python3 publications/enigma_refutations_6206_sept41/repro.py` |
 
-## Verify All Four Publications in One Command
+## Verify All Seven Publications in One Command
 ```bash
 for s in publications/*/repro.py; do python3 "$s" || exit 1; done
 ```

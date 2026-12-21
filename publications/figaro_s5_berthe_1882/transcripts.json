@@ -1,0 +1,39 @@
+{
+  "series": "Le Figaro personal advertisements headed 5 (Paris, June-December 1882 — Ma Berthe cherie)",
+  "source_repository": "Bibliotheque nationale de France (Gallica) via Didier Muller Le Figaro facsimile index",
+  "coded_notices": [
+    {
+      "catalogue_id": 8296,
+      "date": "1882-06-01",
+      "filename": "8296_18820601-5.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820601-5.jpg",
+      "primary_scan_sha256": "a9f59402f026274baeadb059ecfe279782cf7a96d02283d5482de0b921919463",
+      "primary_scan_bytes": 30644,
+      "verbatim_full_notice": "5 viscysiq vld hncqch jlbqhd oclgf vhqgh luqh.",
+      "cipher_tokens_spaced": "viscysiq vld hncqch jlbqhd oclgf vhqgh luqh",
+      "cipher_char_count": 37
+    },
+    {
+      "catalogue_id": 8297,
+      "date": "1882-07-01",
+      "filename": "8297_18820701-5.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820701-5.jpg",
+      "primary_scan_sha256": "0f28a6339f57dde4259c395f3245c501b091f5d25993c6aee65934543eea5549",
+      "primary_scan_bytes": 33177,
+      "verbatim_full_notice": "5 lquh uiq sg vhs eh blquh hb fhdqch blgb bh klqdhc.",
+      "cipher_tokens_spaced": "lquh uiq sg vhs eh blquh hb fhdqch blgb bh klqdhc",
+      "cipher_char_count": 39
+    },
+    {
+      "catalogue_id": 8300,
+      "date": "1882-12-24",
+      "filename": "8300_18821224-5.jpg",
+      "source_url": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18821224-5.jpg",
+      "primary_scan_sha256": "0d92aaf71a964ef7eee265b1e1032acf506b0e5d5ade01f5c12c5686f80eadb5",
+      "primary_scan_bytes": 45208,
+      "verbatim_full_notice": "5 bcqdbh flfqhs dq jciqf blquh yslgf uhuh bh fhdqch jixxhuhg bh klqdh vlcbisb ul khcbph nphcqh.",
+      "cipher_tokens_spaced": "bcqdbh flfqhs dq jciqf blquh yslgf uhuh bh fhdqch jixxhuhg bh klqdh vlcbisb ul khcbph nphcqh",
+      "cipher_char_count": 77
+    }
+  ]
+}
