@@ -37,9 +37,14 @@
     "p": "PR",
     "P/": "PL",
     "b": "BR",
+    "B": "BL",
+    "c": "CR",
     "C": "CL",
-    "t": "TR",
-    "f": "FL"
+    "d": "DR",
+    "fr": "FR",
+    "f": "FL",
+    "g": "GR",
+    "t": "TR"
   },
   "special_conventions": {
     "null_marker": "Any base glyph or span with a '+' (cross) or crossed horizontal deletion bar written directly ABOVE it (annotated as [X^null]) is a cipher null (nula) or scribal cancellation and emits empty string.",

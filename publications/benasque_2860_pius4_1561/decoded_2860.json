@@ -1,648 +1,1885 @@
 {
-  "counts": {
-    "syllable": 856,
-    "base": 599,
-    "null": 35,
-    "literal": 6,
-    "punct": 69,
+  "target": "ES/FHB - CD/ALCORT/D/0055 (#2860)",
+  "edition": "Complete 12-page diplomatic edition (Folios 1r-6v; Folio 6r blank)",
+  "summary": {
+    "n_lines": 304,
+    "total_cipher_tokens": 5348,
+    "syllable": 2984,
+    "base": 2236,
+    "null": 121,
+    "literal": 7,
+    "punct": 231,
     "unmapped": 0
   },
-  "total_cipher_tokens": 1496,
-  "coverage_pct": 100.0,
   "lines": [
     {
       "type": "section",
-      "title": "FOLIO 6v (leaf_p12.jpg) — Exterior Spanish Archival Endorsement"
+      "title": "[SECTION: FOLIO 6v (leaf_p12.jpg) — Exterior Spanish Archival Endorsement]"
     },
     {
       "type": "line",
-      "section": "FOLIO 6v (leaf_p12.jpg) — Exterior Spanish Archival Endorsement",
       "label": "P12_ADDR01",
       "cipher": "06 17- 2 | 4+ 12 | b+ 22+",
       "plain": "COPIA DEL BREVE"
     },
     {
       "type": "line",
-      "section": "FOLIO 6v (leaf_p12.jpg) — Exterior Spanish Archival Endorsement",
       "label": "P12_ADDR02",
       "cipher": "4+ | [14_7^null] [19^null] | 17- 15 | 18' 2 19 ~",
       "plain": "DE  PIO QUAR~"
     },
     {
       "type": "line",
-      "section": "FOLIO 6v (leaf_p12.jpg) — Exterior Spanish Archival Endorsement",
       "label": "P12_ADDR03",
       "cipher": "216 | 206 b+ | 126 | 4+ | 22p 14 ~",
       "plain": "TO SOBRE LO DE VAN~"
     },
     {
       "type": "line",
-      "section": "FOLIO 6v (leaf_p12.jpg) — Exterior Spanish Archival Endorsement",
       "label": "P12_ADDR04",
       "cipher": "46 13p",
       "plain": "DOMA"
     },
     {
       "type": "section",
-      "title": "FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)"
+      "title": "[SECTION: FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)]"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)",
       "label": "P01_R01",
       "cipher": "b+ 22+ | 4+ | 17p 17p | 17- [14^null] 15 | 18' 2 19 216 | S 14 | 18+ | 4+ Cp 19p | 146 | [96^null] 9p ~",
       "plain": "BREVE DE PAPA PIO QUARTO EN QUE DECLARA NO HA~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)",
       "label": "P01_R02",
       "cipher": "22+ 19 20+ | 0p 22 20p 46 | p+ 10' 4- 0- 15 | 14- 14 8' 146 | 2 | 20' | 13p 10+ 20 ~",
       "plain": "VERSE CAUSADO PREIUDICIO NINGUNO A SU MAIES~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)",
       "label": "P01_R03",
       "cipher": "20 21p 4 | S 14 | S 12 | 4+ 19+ 0 96 | 18+ | 21- S 14+ | 2 12 | 19+ y 146 | 4+ | 14p ~",
       "plain": "STAD EN EL DERECHO QUE TIENE AL REYNO DE NA~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)",
       "label": "P01_R04",
       "cipher": "22p 19p | 176 19 | 9p 22+ 19 | 2 4 13- 21- 46 | 12p | 15 1+ 4- S 14 0- 2 | 4+ | 22p 14 ~",
       "plain": "VARA POR HAVER ADMITIDO LA OBEDIENCIA DE VAN~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)",
       "label": "P01_R05",
       "cipher": "46 13p | 06 14 | 21- 21' 126 | 4+ | 19+ y /. | y | S 14 | 12p | 20p 12p | 4+ | 126 20 | 19+ ~",
       "plain": "DOMA CON TITULO DE REY/. Y EN LA SALA DE LOS RE~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Spanish Archival Rubric (Lines R01-R06)",
       "label": "P01_R06",
       "cipher": "y+ 20 /.",
       "plain": "YES/."
     },
     {
       "type": "section",
-      "title": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)"
+      "title": "[SECTION: FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)]"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_HEAD",
       "cipher": "17- 22 20 | 17p 17p | 18' 2 19 21' 20",
       "plain": "PIUS PAPA QUARTUS"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L01",
       "cipher": "L 4 | 7' 21' 19p 13 | 19+ 10 | 13+ 136 19- 2 13 . | 176 20 21 | 146 20 tp 13",
       "plain": "AD FUTURAM REI MEMORIAM. POST NOSTRAM"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L02",
       "cipher": "2 4 | 2 176 20 216 12p 21' 20 | 15 7- 0- 22 13 | 2 20' 13 17 21- 15 14+ 13",
       "plain": "AD APOSTOLATUS OFICIUM ASUMPTIONEM"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L03",
       "cipher": "p+ 21+ 19 | 2 12- 15 20 | p- 14 0- 17+ 20 | 18- | 2 4 | p+ 20 21p 14 4p 13",
       "plain": "PRETER ALIOS PRINCIPES QUI AD PRESTANDAM"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L04",
       "cipher": "10 12 126 19' 13 | 146 13- 14+ | 146 1- 20 | S [12^null] 21 | 20+ 4- | 2 176 20 ~",
       "plain": "ILLORUM NOMINE NOBIS ET SEDI APOS~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L05",
       "cipher": "216 12- 0+ | 15 1+ 4- S 14 0- 2 13 | 15 19p 216 19+ 20 | 20' 15 20 | 4+",
       "plain": "TOLICE OBEDIENCIAM ORATORES SUOS DE"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L06",
       "cipher": "136 19+ | 13- 20+ 19' 14 21 : | 146 1- 12- 20 | 186 18+ | 22- 19 | L 14 216 ~",
       "plain": "MORE MISERUNT: NOBILIS QUOQUE VIR ANTO~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L07",
       "cipher": "[19p^null] 14- 22 20 | 4+ | 22+ 14 46 20 13+ | S [12^null] 21 | 146 1- 12- 20 | 13' ~",
       "plain": "NIUS DE VENDOSME ET NOBILIS MU~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L08",
       "cipher": "12- S 19 | 106 2 14p | S 10' 20 | 22 x6 19 | 18- | 20+ | 19+ 8+ 20 | 14p ~",
       "plain": "LIER IOANA EIUS UXOR QUI SE REGES NA~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L09",
       "cipher": "22p 19+ | 2 17+ 12p 14 21 | 13- 21+ 14 4' 13 | S 10' 20 4+ 13 | 15 7- ~",
       "plain": "VARE APELANT MITENDUM EIUSDEM OFI~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L10",
       "cipher": "0- 10 | 7' 14 8+ 14 4- | 0p [20++^null] 22 20p | 4' x+ 19' 14 21 | 2 4 | [12^null]",
       "plain": "CII FUNGENDI CAUSA DUXERUNT AD "
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L11",
       "cipher": "146 20 | 15 19p 216 19+ 13 | 20' 22 13 | 17+ t' 13 | 4+ | L 12 b+ 21- 20",
       "plain": "NOS ORATOREM SUUM PETRUM DE ALBRETIS"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L12",
       "cipher": "18+ 13 | 146 20 | 2 4 | 15 1+ 4- S 14 0- 2 13 | S 15 19' 13 | 146 13- 14+",
       "plain": "QUEM NOS AD OBEDIENCIAM EORUM NOMINE"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L13",
       "cipher": "p+ 20 21p 14 4p 13 | 10 21p | 2 4 [2^null] 13- 21+ 14 4' 13 | S 20+ | p6 20 ~",
       "plain": "PRESTANDAM ITA ADMITENDUM ESE PROS~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L14",
       "cipher": "17+ x- 13' 20 | 22 21 | 14' 12p | S x | 17p 19 21+ | 15 1 | S 2 13",
       "plain": "PEXIMUS UT NULA EX PARTE OB EAM"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L15",
       "cipher": "0p 22 20p 13 | 13- 14' S 19+ 14 21 | 10' 19p | 2 176 20 216 12- 0+",
       "plain": "CAUSAM MINUERENT IURA APOSTOLICE"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L16",
       "cipher": "20+ 4- 20 | 14+ 18+ | 0p 19- 20- 13- | 10 14 | [8^null] 0 9 19- 20 216",
       "plain": "SEDIS NEQUE CARISIMI IN CHRISTO"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L17",
       "cipher": "7- 12- 10 | 146 20 t- | 17 9- 12- 17- | 9- 20 17p 14- 2 19' 13 | 19+ 8- 20",
       "plain": "FILII NOSTRI PHILIPI HISPANIARUM REGIS"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L18",
-      "cipher": "0p 216 12- 0- | S 10' 20 18+ | 20' 0+ 206 19' 13 , | 10 14 | 10 17 206",
-      "plain": "CATOLICI EIUSQUE SUCESORUM, IN IPSO"
+      "cipher": "0p 216 12- 0- | S 10' 20 22+ | 20' 0+ 206 19' 13 , | 10 14 | 10 17 206",
+      "plain": "CATOLICI EIUSVE SUCESORUM, IN IPSO"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L19",
-      "cipher": "14p 22p 19+ | 19+ 8 146 , | 14+ 18+ | S 2 | {[...TO]} , | 18- 0 18p 13",
-      "plain": "NAVARE REGNO, NEQUE EA [...TO], QUICQUAM"
+      "cipher": "14p 22p 19+ | 19+ 8 146 , | 14+ 18+ | S 15 | 7p 0 216 , | 18- 0 18p 13",
+      "plain": "NAVARE REGNO, NEQUE EO FACTO, QUICQUAM"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L20",
-      "cipher": "10' 19+ | {[...]} | 10 14 | S 15 4+ 13 | 19+ 8 146 , | 22+ 12 | 22 12p | S 10' 20",
-      "plain": "IURE [...] IN EODEM REGNO, VEL ULA EIUS"
+      "cipher": "10' 19- 20 | 10 14 | S 15 4+ 13 | 19+ 8 146 , | 22+ 12 | 22 12p | S 10' 20",
+      "plain": "IURIS IN EODEM REGNO, VEL ULA EIUS"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L21",
-      "cipher": "17p 19 21+ | {[SU...TUR?]} | 2 1 | 10 10 20 4+ 13 | L 14 216 ~",
-      "plain": "PARTE [SU...TUR?] AB IISDEM ANTO~"
+      "cipher": "17p 19 21+ | 2 0 18- 19+ 19+ 21' 19 | 2 1 | 10 10 20 4+ 13 | L 14 216 ~",
+      "plain": "PARTE ACQUIRERETUR AB IISDEM ANTO~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1r (leaf_p01.jpg) — Papal Heading & Latin Opening (Lines L01-L22)",
       "label": "P01_L22",
       "cipher": "14- 15 | S 21 | 106 2 14p | 20+ | p6 | 19+ 8- 1' 20 | 14p 22p 19+",
       "plain": "NIO ET IOANA SE PRO REGIBUS NAVARE"
     },
     {
       "type": "section",
-      "title": "FOLIO 1v (leaf_p02.jpg) — Anchor Excerpts: 14 Dec 1560 Notarial Protest"
+      "title": "[SECTION: FOLIO 1v (leaf_p02.jpg) — Complete Diplomatic Transcription (Lines L01-L32)]"
     },
     {
       "type": "line",
-      "section": "FOLIO 1v (leaf_p02.jpg) — Anchor Excerpts: 14 Dec 1560 Notarial Protest",
       "label": "P02_L01",
       "cipher": "[18^null] 8+ 19+ 14 21- 1' 20 / | 10 21p 18+ | 4- S | {14} | 4+ 0+ 13 b- 20 | p6 x- ~",
       "plain": "GERENTIBUS/ ITAQUE DIE 14 DECEMBRIS PROXI~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1v (leaf_p02.jpg) — Anchor Excerpts: 14 Dec 1560 Notarial Protest",
       "label": "P02_L02",
-      "cipher": "13+ | p+ 21+ 19- 21- | L 14 14-",
-      "plain": "ME PRETERITI ANNI"
+      "cipher": "13+ | p+ 21+ 19- 21- | L 14 21+ | 18' 2 13 | 2 4 | 2 22 12p 13 | 20p ~",
+      "plain": "ME PRETERITI ANTE QUAM AD AULAM SA~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1v (leaf_p02.jpg) — Anchor Excerpts: 14 Dec 1560 Notarial Protest",
-      "label": "P02_L13_14_ANCHOR",
-      "cipher": "L 12+ xp 14 4 196 | 17+ 19+ 8 19- 146 | 0p 13+ 19+ | 2 176 20 216 12- 0+ | 146 21p 19- 15",
-      "plain": "ALEXANDRO PEREGRINO CAMERE APOSTOLICE NOTARIO"
+      "label": "P02_L03",
+      "cipher": "c- | 17p 12p 0- 10 | 146 20 t- | 19+ 8' 13 | 2 17+ 12p 21p 13 , | 22 21 | S 15 ~",
+      "plain": "CRI PALACII NOSTRI REGUM APELATAM, UT EO~"
     },
     {
       "type": "line",
-      "section": "FOLIO 1v (leaf_p02.jpg) — Anchor Excerpts: 14 Dec 1560 Notarial Protest",
-      "label": "P02_L19_22_ANCHOR",
-      "cipher": "L 14 146 | L | 0 9 19- 20 21- | 14p 21p 12- | 13- 12+ 20- 136 | 18- 14 8+ 14 21+ 20- 136 | 20+ xp 8+ 20- 136 , | 10 14 4- 0 21- 15 14+ | 18' 2 19 21p , | 4- S | 22+ 196 | 20p 1 1p 21- | 4+ 0- 13p | 18' 2 19 21p | 13+ 14 20- 20 | 4+ 0+ 13 b- 20",
-      "plain": "ANNO A CHRISTI NATALI MILESIMO QUINGENTESIMO SEXAGESIMO, INDICTIONE QUARTA, DIE VERO SABBATI DECIMA QUARTA MENSIS DECEMBRIS"
+      "label": "P02_L04",
+      "cipher": "19' 13 | 15 19p 216 19+ 13 | S 15 | 4- S | S x 0- 17+ 19+ | 06 14 20 21- ~",
+      "plain": "RUM ORATOREM EO DIE EXCIPERE CONSTI~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L05",
+      "cipher": "21' S 19p 13' 20 | p6 0+ 4+ 19+ 13' 20 : | 10 14 | 0' 1- 0' 126 | 146 20 t6",
+      "plain": "TUERAMUS PROCEDEREMUS: IN CUBICULO NOSTRO"
+    },
+    {
+      "type": "line",
+      "label": "P02_L06",
+      "cipher": "06 19p 13 | 21+ 20 21- 1' 20 | 4- 20+ 19 21+ | S [12^null] 21 | 4- 12- 8+ 14 ~",
+      "plain": "CORAM TESTIBUS DISERTE ET DILIGEN~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L07",
+      "cipher": "21+ 19 | p6 21+ 20 21p 21- | 20' 13' 20 | S 21 | 4+ Cp 19p 22- 13' 20",
+      "plain": "TER PROTESTATI SUMUS ET DECLARAVIMUS"
+    },
+    {
+      "type": "line",
+      "label": "P02_L08",
+      "cipher": "14- 9- 12 | S x | S 2 | 15 1+ 4- S 14 0- 2 | 2 | 146 1- 20 | L 0- 17- ~",
+      "plain": "NIHIL EX EA OBEDIENCIA A NOBIS ACIPI~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L09",
+      "cipher": "S 14 4p | p+ 10' 4- 0- 10 | 10 14 7+ 19- | 22+ 12+ | 0' 10 18p 13 | p+ ~",
+      "plain": "ENDA PREIUDICII INFERI VELE CUIQUAM PRE~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L10",
+      "cipher": "20+ 19 21- 13 18+ | 0p 19- 20- 136 | 10 17 20- | 7- 12- 15 | 146 20 t6 | 19+ ~",
+      "plain": "SERTIMQUE CARISIMO IPSI FILIO NOSTRO RE~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L11",
+      "cipher": "8- | 0p 216 12- 06 , | 20- 0' 21 | S x | 10 14 20 t' 13+ 14 216 | 17' B- 06 | P/+ ~",
+      "plain": "GI CATOLICO, SICUT EX INSTRUMENTO PUBLICO PLE~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L12",
+      "cipher": "14- 22 20 | 06 14 20 21p 21 | 20 17+ 19 | 10 17 20p | p6 21+ 20 21p 21- ~",
+      "plain": "NIUS CONSTAT SPER IPSA PROTESTATI~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L13",
+      "cipher": "15 14+ | 06 14 7+ 0 216 | 2 | 4- 12+ 0 216 | 7- 12- 15 | L 12+ xp 14 d6",
+      "plain": "ONE CONFECTO A DILECTO FILIO ALEXANDRO"
+    },
+    {
+      "type": "line",
+      "label": "P02_L14",
+      "cipher": "17+ 19+ g- 146 | 0p 13+ 19+ | 2 176 20 216 12- 0+ | 146 21p 19- 15 | 18+ 13",
+      "plain": "PEREGRINO CAMERE APOSTOLICE NOTARIO QUEM"
+    },
+    {
+      "type": "line",
+      "label": "P02_L15",
+      "cipher": "2 4 | 10 12p 13 | p6 21+ 20 21p 21- 15 14+ 13 | 2 4 9- 1' 10 13' 20 . | 0' ~",
+      "plain": "AD ILAM PROTESTATIONEM ADHIBUIMUS. CU~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L16",
+      "cipher": "10' 20 | 10 14 20 t' 13+ 14 21- | 9- 0 | S 20 21 | 21+ 146 19 / | 10 14",
+      "plain": "IUS INSTRUMENTI HIC EST TENOR/ IN"
+    },
+    {
+      "type": "line",
+      "label": "P02_L17",
+      "cipher": "146 13- 14+ | 46 13- 14- | L 13+ 14 | 17+ 19 | 96 0 | p+ 20+ [20^null] 14 20",
+      "plain": "NOMINE DOMINI AMEN PER HOC PRESENS"
+    },
+    {
+      "type": "line",
+      "label": "P02_L18",
+      "cipher": "17' B- 0' 13 | 10 14 20 t' 13+ 14 21' 13 | 0' 14 0 21- 20 | 10 14 146 ~",
+      "plain": "PUBLICUM INSTRUMENTUM CUNCTIS INNO~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L19",
+      "cipher": "21+ 20 0p 21 | 18 22 15 4 | L 14 146 | L | 0 9 19- 20 21- | 14p 21p ~",
+      "plain": "TESCAT QUOD ANNO A CHRISTI NATA~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L20",
+      "cipher": "12- | 13- 12+ 20- 136 | 18- 14 8+ 14 21+ 20- 136 | 20+ xp 8+ 20- 136 ,",
+      "plain": "LI MILESIMO QUINGENTESIMO SEXAGESIMO,"
+    },
+    {
+      "type": "line",
+      "label": "P02_L21",
+      "cipher": "10 14 4- 0 21- 15 14+ | 21+ 19 21- 2 | 4- S | 22+ 196 | 20p 1 1p 21-",
+      "plain": "INDICTIONE TERTIA DIE VERO SABBATI"
+    },
+    {
+      "type": "line",
+      "label": "P02_L22",
+      "cipher": "4+ 0- 13p | 18' 2 19 21p | 13+ 14 20- 20 | 4+ 0+ 13 b- 20 | 176 14 21- ~",
+      "plain": "DECIMA QUARTA MENSIS DECEMBRIS PONTI~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L23",
+      "cipher": "7- 0p 21' 20 | 20p 14 0 21- 20- 13- | 10 14 | 0 9 19- 20 216 | 17p t- 20",
+      "plain": "FICATUS SANCTISIMI IN CHRISTO PATRIS"
+    },
+    {
+      "type": "line",
+      "label": "P02_L24",
+      "cipher": "S 21 | 46 13- 14- | 146 20 t- | 46 13- 14- | 17- 10 | S 10' 20 | 146 13- 14- 20",
+      "plain": "ET DOMINI NOSTRI DOMINI PII EIUS NOMINIS"
+    },
+    {
+      "type": "line",
+      "label": "P02_L25",
+      "cipher": "4- 22- 14p | p6 22- 4+ 14 0- 2 | 17p 17+ | 18' 2 19 21- | L 14 146",
+      "plain": "DIVINA PROVIDENCIA PAPE QUARTI ANNO"
+    },
+    {
+      "type": "line",
+      "label": "P02_L26",
+      "cipher": "p- 136 | 10 14 | 13+ 10 | 17' B- [0+^null] 0- | 0p 13+ 19+ | 2 176 20 216 ~",
+      "plain": "PRIMO IN MEI PUBLICI CAMERE APOSTO~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L27",
+      "cipher": "12- 0+ | 146 21p 19- 10 | 21+ 20 21- 22 13 18+ | 10 14 frp 20 c- 17 ~",
+      "plain": "LICE NOTARII TESTIUMQUE INFRASCRIP~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L28",
+      "cipher": "216 19' 13 | 2 4 | 9+ 0 | 20 17+ 0- 2 21- 13 | 226 0p 216 19' 13",
+      "plain": "TORUM AD HEC SPECIATIM VOCATORUM"
+    },
+    {
+      "type": "line",
+      "label": "P02_L29",
+      "cipher": "17+ 19 206 14p [21^null] 12- 21+ 19 | 06 14 20 21- 21' 21' 20 , | p+ ~",
+      "plain": "PERSONALITER CONSTITUTUS, PRE~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L30",
+      "cipher": "12- 1p 21' 20 | 20p 14 21- 20- 13' 20 | 10 14 | 0 9 19- 20 216 | 17p ~",
+      "plain": "LIBATUS SANTISIMUS IN CHRISTO PA~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L31",
+      "cipher": "21+ 19 | S 21 | 46 13- [19^null] 14' 20 | 146 20 21+ 19 | 46 13- 14' 20 | 17- ~",
+      "plain": "TER ET DOMINUS NOSTER DOMINUS PI~"
+    },
+    {
+      "type": "line",
+      "label": "P02_L32",
+      "cipher": "22 20 | 17p 17p | 18' 2 19 21' 20 | 18- | 2 0+ 17- 21 | 14' 17+ 19 | 22+ ~",
+      "plain": "US PAPA QUARTUS QUI ACEPIT NUPER VE~"
     },
     {
       "type": "section",
-      "title": "FOLIO 3r (leaf_p05.jpg) — Anchor Excerpt: Public Consistory in the Aula Regum"
+      "title": "[SECTION: FOLIO 2r (leaf_p03.jpg) — Complete Diplomatic Transcription (Lines L01-L34)]"
     },
     {
       "type": "line",
-      "section": "FOLIO 3r (leaf_p05.jpg) — Anchor Excerpt: Public Consistory in the Aula Regum",
-      "label": "P05_L14_17_ANCHOR",
-      "cipher": "46 13- 14- 20 | {.D.} | 20p 14 0 21+ | 196 13p 14+ | S C+ 20- S | 0p 19 4- 14p 12- 1' 20 | 10 14 | P/+ 146 | S 21 | 17' 1 12- 06 | 06 14 20- 20 216 19- 15 | 10 14 | L 22 12p | 19+ 8' 13",
-      "plain": "DOMINIS .D. SANCTE ROMANE ECLESIE CARDINALIBUS IN PLENO ET PUBLICO CONSISTORIO IN AULA REGUM"
+      "label": "P03_L01",
+      "cipher": "14- 20+ | 2 4 | 2 12 13p 13 | 22 19 1+ 13 | 10 12' 20 t+ 13 | 46 ~",
+      "plain": "NISE AD ALMAM URBEM ILUSTREM DO~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L02",
+      "cipher": "13- 14' 13 | 17+ t' 13 | 4+ | L 12 b+ 21- 20 | 15 19p 216 19+ 13",
+      "plain": "MINUM PETRUM DE ALBRETIS ORATOREM"
+    },
+    {
+      "type": "line",
+      "label": "P03_L03",
+      "cipher": "20+ 19+ 14- 20- 136 19' 13 | 46 13- 146 19' 13 | L 14 216 14- 10 | [S^null] [12^null]",
+      "plain": "SERENISIMORUM DOMINORUM ANTONII "
+    },
+    {
+      "type": "line",
+      "label": "P03_L04",
+      "cipher": "S 21 | 106 2 14 14+ | 06 14 10' 8' 13 | 14p 22p 19+ | 19+ 8' 13 | [13^null] 14' 14 ~",
+      "plain": "ET IOANNE CONIUGUM NAVARE REGUM NUN~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L05",
+      "cipher": "0' 17p 216 19' 13 . | 20+ 22 | p6 | 19+ 8- 1' 20 | 20+ | 8+ 19+ 14 21- 22 13",
+      "plain": "CUPATORUM. SEU PRO REGIBUS SE GERENTIUM"
+    },
+    {
+      "type": "line",
+      "label": "P03_L06",
+      "cipher": "2 4 | p+ 20 21p 14 4p 13 | 15 1+ 4- S 14 0- 2 13 | 20p [2^null] 14 21- 21p ~",
+      "plain": "AD PRESTANDAM OBEDIENCIAM SANTITA~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L07",
+      "cipher": "21- | 20' S | 146 13- 14+ | 10 126 19 13 | 10 x 21p | 136 19+ 13 | 2 12- ~",
+      "plain": "TI SUE NOMINE ILORM IXTA MOREM ALI~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L08",
+      "cipher": "15 19' 13 | 19+ 8' 13 | 2 0 | [P/^null] p- 14 0- 17' 13 , | 226 12+ 14 20",
+      "plain": "ORUM REGUM AC PRINCIPUM, VOLENS"
+    },
+    {
+      "type": "line",
+      "label": "P03_L09",
+      "cipher": "4- 0 21' 13 | 15 19p 216 19+ 13 , | 96 146 19- 7- 0+ | 22 21 | 4+ 0+ [21^null] 21",
+      "plain": "DICTUM ORATOREM, HONORIFICE UT DECET"
+    },
+    {
+      "type": "line",
+      "label": "P03_L10",
+      "cipher": "S x 0- 17+ 19+ | S 21 | S 22 13 | 2 4 | S x 9- 1- 0- 15 14+ 13",
+      "plain": "EXCIPERE ET EUM AD EXHIBICIONEM"
+    },
+    {
+      "type": "line",
+      "label": "P03_L11",
+      "cipher": "4- 0 21+ | 15 1+ 4- S 14 0- S | 4+ | 136 19+ | 2 4 13- 21+ 19+ / | S 21",
+      "plain": "DICTE OBEDIENCIE DE MORE ADMITERE/ ET"
+    },
+    {
+      "type": "line",
+      "label": "P03_L12",
+      "cipher": "14- 9- 126 13- 14' 20 | 14 12 12- | p6 17 21+ 19 S 2 | p+ 10' 4- 0- 22 13",
+      "plain": "NIHILOMINUS NLLI PROPTEREA PREIUDICIUM"
+    },
+    {
+      "type": "line",
+      "label": "P03_L13",
+      "cipher": "7p 0+ 19+ , | 4+ c+ 22- 21 | 2 0 | 4+ Cp 19p 22- 21 | 2 0 | 4+ 20 0+ 19 ~",
+      "plain": "FACERE, DECREVIT AC DECLARAVIT AC DESCER~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L14",
+      "cipher": "14- 21 | S 21 | 4+ Cp 19p 21 | 15 13 14- | 13+ 12- 15 19- | 136 46 | 18 22 15",
+      "plain": "NIT ET DECLARAT OMNI MELIORI MODO QUO"
+    },
+    {
+      "type": "line",
+      "label": "P03_L15",
+      "cipher": "176 [20^null] 10 21 | S [12^null] 21 | 4+ 1' 10 21 | 18 22 15 4 | 17+ 19 | 18p 14 0' 14 ~",
+      "plain": "POIT ET DEBUIT QUOD PER QUANCUN~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L16",
+      "cipher": "18+ | 2 4 13- 20- 15 14+ 13 | S 21 | 19+ 0+ 17 0- 15 14+ 13 | 4- 0 21-",
+      "plain": "QUE ADMISIONEM ET RECEPCIONEM DICTI"
+    },
+    {
+      "type": "line",
+      "label": "P03_L17",
+      "cipher": "15 19p 216 19- 20 , | 2 4 | p+ 20 21p 14 4p 13 | 15 1+ 4- S 14 0- 2 13",
+      "plain": "ORATORIS, AD PRESTANDAM OBEDIENCIAM"
+    },
+    {
+      "type": "line",
+      "label": "P03_L18",
+      "cipher": "9' 10' 20 136 4- | S 21- 2 13 | 10 14 | 2 22 12p | 19+ 8' 13 | 14' 14 ~",
+      "plain": "HUIUSMODI ETIAM IN AULA REGUM NUN~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L19",
+      "cipher": "0' 17p 21p | 20p c- | 17p 12p 21- 10 | 10 14 | 18p | 2 12- 10 | 15 19p ~",
+      "plain": "CUPATA SACRI PALATII IN QUA ALII ORA~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L20",
+      "cipher": "216 19+ 20 | 19+ 8' 13 , | 19+ 0- 17- | 06 14 20' S 22+ 19' 14 21 | [22^null]",
+      "plain": "TORES REGUM, RECIPI CONSUEVERUNT "
+    },
+    {
+      "type": "line",
+      "label": "P03_L21",
+      "cipher": "2 22 21 | 186 20 0' 13 18+ | 2 12- 15 20 | 2 0 21' 20 | 10 14 | p+ ~",
+      "plain": "AUT QUOSCUMQUE ALIOS ACTUS IN PRE~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L22",
+      "cipher": "13- 20- 20 | 20+ 12 | 10 126 19' 13 | 15 0p 20- 15 14+ | 22+ 19 16 | 22+ 12",
+      "plain": "MISIS SEL ILORUM OCASIONE VERBO VEL"
+    },
+    {
+      "type": "line",
+      "label": "P03_L23",
+      "cipher": "7p 0 216 | 186 136 46 12- 1+ 21 | 7p 0- S 14 46 20 | p+ 7p 21- 20",
+      "plain": "FACTO QUOMODOLIBET FACIENDOS PREFATIS"
+    },
+    {
+      "type": "line",
+      "label": "P03_L24",
+      "cipher": "20+ 19+ 14- 20- 13- 20 | 06 14 10' 8- 1' 20 | 14- 10 12 | L 13 P/- 22 20",
+      "plain": "SERENISIMIS CONIUGIBUS NIIL AMPLIUS"
+    },
+    {
+      "type": "line",
+      "label": "P03_L25",
+      "cipher": "10' 19- 20 | 10 14 | 17+ 21- 216 19- 15 | 22+ 12 | 176 20+ 206 19- 15",
+      "plain": "IURIS IN PETITORIO VEL POSESORIO"
+    },
+    {
+      "type": "line",
+      "label": "P03_L26",
+      "cipher": "10 14 | 19+ 8 146 | 14p 22p 19+ | 2 22 21 | 2 12- 18p | S 10' 20",
+      "plain": "IN REGNO NAVARE AUT ALIQUA EIUS"
+    },
+    {
+      "type": "line",
+      "label": "P03_L27",
+      "cipher": "17p 19 21+ | 2 0 18- 19p 21' 19 | [22^null] | 2 22 21 | 2 0 18- 20- 21' 13",
+      "plain": "PARTE ACQUIRATUR  AUT ACQUISITUM"
+    },
+    {
+      "type": "line",
+      "label": "P03_L28",
+      "cipher": "S 20+ | 0+ 14 20+ 2 21' 19 | 18' 2 13 | L 14 21+ 2 | S 10 20 | 06 13 ~",
+      "plain": "ESE CENSEATUR QUAM ANTEA EIS COM~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L29",
+      "cipher": "17+ 21+ 19+ 21 | 14+ 0 | 2 12- 0' 10 | 2 12 21+ 19- | S 21 | p+ ~",
+      "plain": "PETERET NEC ALICUI ALTERI ET PRE~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L30",
+      "cipher": "20+ 19 21- 13 | 20p 14 0 21- 21p 21- | 20' S | 2 0 | 2 176 20 216 ~",
+      "plain": "SERTIM SANCTITATI SUE AC APOSTO~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L31",
+      "cipher": "12- 0+ | 20+ 4- | S 21 | 20+ 19+ 14- 20- 136 | 46 13- 146 | 17 9- ~",
+      "plain": "LICE SEDI ET SERENISIMO DOMINO PHI~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L32",
+      "cipher": "12- 176 | 9- 20 17p 14- 2 19' 13 | 19+ 8- | 0p 216 12- 06 | {etc.} | p+ ~",
+      "plain": "LIPO HISPANIARUM REGI CATOLICO etc. PRE~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L33",
+      "cipher": "10' 4- 0- 22 13 | 2 12- 186 4 | 10 14 | S 15 4+ 13 | 19+ 8 146 | 14p ~",
+      "plain": "IUDICIUM ALIQUOD IN EODEM REGNO NA~"
+    },
+    {
+      "type": "line",
+      "label": "P03_L34",
+      "cipher": "22p 19+",
+      "plain": "VARE"
     },
     {
       "type": "section",
-      "title": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)"
+      "title": "[SECTION: FOLIO 2v (leaf_p04.jpg) — Embedded 14 Dec 1560 Notarial Protest (Continued, Lines L01-L31 + Catchword)]"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
+      "label": "P04_L01",
+      "cipher": "2 22 21 | S 10' 20 | 17p 19 21+ | 20- 13- 12- 21+ 19 | 10 14 | 17+ 21- 216 ~",
+      "plain": "AUT EIUS PARTE SIMILITER IN PETITO~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L02",
+      "cipher": "19- 15 | 22+ 12 | 176 20+ 206 19- 15 | 10 14 | 7+ 19p 21' 19 , | 2 22 21",
+      "plain": "RIO VEL POSESORIO IN FERATUR, AUT"
+    },
+    {
+      "type": "line",
+      "label": "P04_L03",
+      "cipher": "2 12- 186 | 136 46 | 10 12p 21' 13 | 76 19+ | 10 14 21+ 12- 8p 21' 19 ,",
+      "plain": "ALIQUO MODO ILATUM FORE INTELIGATUR,"
+    },
+    {
+      "type": "line",
+      "label": "P04_L04",
+      "cipher": "20+ 4 | 15 13 14- 2 | 10 14 | S 10 20 4+ 13 | 20 21p 21' | S 21 | 21+ 19 ~",
+      "plain": "SED OMNIA IN EISDEM STATU ET TER~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L05",
+      "cipher": "13- 14- 20 | 19+ 13p 14+ 2 14 21 , | S 21 | 20- 14 21 , | 10 14 | 18- 1' 20",
+      "plain": "MINIS REMANEANT, ET SINT, IN QUIBUS"
+    },
+    {
+      "type": "line",
+      "label": "P04_L06",
+      "cipher": "4+ | p+ 20+ 14 21- | 2 14 21+ | 19+ 0+ 17 0- 15 14+ 13 | S 21 | 2 4 ~",
+      "plain": "DE PRESENTI ANTE RECEPCIONEM ET AD~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L07",
+      "cipher": "13- 20- 15 14+ 13 | 9' 10 20 136 4- | 19+ 17+ 19- 22 14 21' 19 | 10 14",
+      "plain": "MISIONEM HUISMODI REPERIUNTUR IN"
+    },
+    {
+      "type": "line",
+      "label": "P04_L08",
+      "cipher": "15 13 14- 1' 20 | S 21 | 17+ 19 | 15 13 14- 2 | 17+ 19 10 14 4+ | 2 0 | 20-",
+      "plain": "OMNIBUS ET PER OMNIA PERINDE AC SI"
+    },
+    {
+      "type": "line",
+      "label": "P04_L09",
+      "cipher": "4- 0 21' 20 | 15 19p 216 19 | 14' 12p 21+ [19^null] 14' 20 | 19+ 0- 17+ 19+ ~",
+      "plain": "DICTUS ORATOR NULATENUS RECIPERE~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L10",
+      "cipher": "21' 19 | 22+ 12 | 2 4 13- 21+ 19+ 21 19 | 20 10 0 18+ | 17+ 19 | 186 20 ~",
+      "plain": "TUR VEL ADMITERETR SICQUE PER QUOS~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L11",
+      "cipher": "0' 13 18+ | 21p 13 | S [0+^null] C+ 20- 2 20 21- 06 20 | 18' 2 13 | 20+ 0' 12p ~",
+      "plain": "CUMQUE TAM ECLESIASTICOS QUAM SECULA~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L12",
+      "cipher": "19+ 20 | 10' 4- 0+ 20 | 20 Bp 21p | S 10 20 | S 21 | S 15 19' 13 | 0' 10 12- ~",
+      "plain": "RES IUDICES SBLATA EIS ET EORUM CUILI~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L13",
+      "cipher": "1+ 21 , | 2 12- 21+ 19 | 10' 4- 0p 14 4- | S 21 | 10 14 21+ 19 p+ 21p 14 ~",
+      "plain": "BET, ALITER IUDICANDI ET INTERPRETAN~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L14",
+      "cipher": "4- | 7p 0' 12 21p 21+ , | 10' 4- 0p 19- | S [12^null] 21 | 10 14 21+ 19 p+ 21p ~",
+      "plain": "DI FACULTATE, IUDICARI ET INTERPRETA~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L15",
+      "cipher": "19- | 4+ 1+ 19+ / | 10 19- 21' 13 | 186 18+ | S 21 | 10 14 2 14+ , | 18- 0 ~",
+      "plain": "RI DEBERE/ IRITUM QUOQUE ET INANE, QUIC~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L16",
+      "cipher": "18- 4 | 20+ 0' 20 | 06 14 tp | 7p 0 21' 13 | 7' S 19- 21 | 20- 13- 12- ~",
+      "plain": "QUID SECUS CONTRA FACTUM FUERIT SIMILI~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L17",
+      "cipher": "21+ 19 | 4+ c+ 22- 21 | 06 14 tp [?^null] 19- 10 20 | 146 14 | 15 1 20 ~",
+      "plain": "TER DECREVIT CONTRARIIS NON OBS~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L18",
+      "cipher": "21p [2^null] 14 21- 1' 20 | 18- 1' 20 0' 13 18+ / | 20' 17+ 19 | 18- 1' 20 | 15 13 ~",
+      "plain": "TANTIBUS QUIBUSCUMQUE/ SUPER QUIBUS OM~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L19",
+      "cipher": "14- 1' 20 | S 21 | 20+ 14 8' 12- 20 | p+ [2^null] 13- 20- 20 | p+ 7p 21' 20 | 20p 14 ~",
+      "plain": "NIBUS ET SENGULIS PREMISIS PREFATUS SAN~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L20",
+      "cipher": "0 21- 20- 13' 20 | 46 13- 14' 20 | 146 20 21+ 19 | 20- 1- | 2 | 13+ | 146 ~",
+      "plain": "CTISIMUS DOMINUS NOSTER SIBI A ME NO~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L21",
+      "cipher": "21p 19- 15 | 17' B- 06 | 10 14 frp 20 c- 17 216 | 22 14' 13 | 22+ 12",
+      "plain": "TARIO PUBLICO INFRASCRIPTO UNUM VEL"
+    },
+    {
+      "type": "line",
+      "label": "P04_L22",
+      "cipher": "P/' 19p | 17' B- 0' 13 | 20+ 22 | 17' B- 0p | 7- S 19- | 2 21 18+",
+      "plain": "PLURA PUBLICUM SEU PUBLICA FIERI ATQUE"
+    },
+    {
+      "type": "line",
+      "label": "P04_L23",
+      "cipher": "[0p^null] | 06 14 7- 0- | 17+ 21- 10 21 | 10 14 20 t' 13+ 14 21' 13 | [S^null] [12^null]",
+      "plain": " CONFICI PETIIT INSTRUMENTUM "
+    },
+    {
+      "type": "line",
+      "label": "P04_L24",
+      "cipher": "S 21 | 10 14 20 t' 13+ 14 21p / | L 0 21p | 7' S 19' 14 21",
+      "plain": "ET INSTRUMENTA/ ACTA FUERUNT"
+    },
+    {
+      "type": "line",
+      "label": "P04_L25",
+      "cipher": "9+ 0 | p+ 13- 20p | [19p^null] | 196 13+ | 10 14 | 17p 12p 0- 15 | 2 ~",
+      "plain": "HEC PREMISA  ROME IN PALACIO A~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L26",
+      "cipher": "176 20 216 12- 06 | S 21 | 10 14 | 0p 13+ 19p | 20' S | 20 14 0 21- ~",
+      "plain": "POSTOLICO ET IN CAMERA SUE SNCTI~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L27",
+      "cipher": "21p 21- 20 / | p+ 20+ 14 21- 1' 20 | 10 1- 4+ 13 | 10 12' 20 t- ~",
+      "plain": "TATIS/ PRESENTIBUS IBIDEM ILUSTRI~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L28",
+      "cipher": "20- 13- 20 | S 21 | 19+ 22+ 19+ 14 4- 20- 13- 20 | 46 13- 14- 20",
+      "plain": "SIMIS ET REVERENDISIMIS DOMINIS"
+    },
+    {
+      "type": "line",
+      "label": "P04_L29",
+      "cipher": "106 2 14 14+ | 1p 17 21- 20 21p | 0- 0p 4p | 21- 21' 12- | 20p 14 ~",
+      "plain": "IOANNE BAPTISTA CICADA TITULI SAN~"
+    },
+    {
+      "type": "line",
+      "label": "P04_L30",
+      "cipher": "21- | C+ 13+ 14 21- 20 , | S [12^null] 21 | 0p 196 126 | 16 196 13+ 15",
+      "plain": "TI CLEMENTIS, ET CAROLO BOROMEO"
+    },
+    {
+      "type": "line",
+      "label": "P04_L31",
+      "cipher": "20p 14 21+ | 196 13p 14+ | S C+ 20- S | 0p 19 4- 14p 12- 1' 20 /.",
+      "plain": "SANTE ROMANE ECLESIE CARDINALIBUS/."
+    },
+    {
+      "type": "line",
+      "label": "P04_CATCH",
+      "cipher": "14+ 0 | 146 14",
+      "plain": "NEC NON"
+    },
+    {
+      "type": "section",
+      "title": "[SECTION: FOLIO 3r (leaf_p05.jpg) — Witnesses to the Protest & Public Consistory in the Aula Regum (Lines L01-L30 + Catchword)]"
+    },
+    {
+      "type": "line",
+      "label": "P05_L01",
+      "cipher": "14+ 0 | 146 14 | 19+ 22+ 19+ 14 4- 20- 136 | 17p t+ | 46 13- 146 | 12' ~",
+      "plain": "NEC NON REVERENDISIMO PATRE DOMINO LU~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L02",
+      "cipher": "46 22- 06 | 20- 136 14+ 21p | [S^null] [21^null] | S 17- 20 06 176 | 17- 20p 22 ~",
+      "plain": "DOVICO SIMONETA  EPISCOPO PISAU~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L03",
+      "cipher": "19+ [22^null] 14 20- | 20p 14 21- 20- 13- | 46 13- 14- | 146 20 t-",
+      "plain": "RENSI SANTISIMI DOMINI NOSTRI"
+    },
+    {
+      "type": "line",
+      "label": "P05_L04",
+      "cipher": "17p 17+ | 4p 21p 19- 15 , | S 21 | 19+ 22+ 19+ 14 46 | 17p t+",
+      "plain": "PAPE DATARIO, ET REVERENDO PATRE"
+    },
+    {
+      "type": "line",
+      "label": "P05_L05",
+      "cipher": "46 13- 146 | L 14 216 14- 15 | [f_12^null] | f6 19- 1+ 126 | S 17- 20 06 ~",
+      "plain": "DOMINO ANTONIO  FLORIBELO EPISCO~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L06",
+      "cipher": "176 | 12p 22+ 12- 146 , | 20' S | 20p 14 21- 21p 21- 20 | 20+ c+ 21p ~",
+      "plain": "PO LAVELINO, SUE SANTITATIS SECRETA~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L07",
+      "cipher": "19- 15 | 21+ 20 21- 1' 20 | 2 4 | p+ 13- 20p | 15 13 14- 2 | 226 0p ~",
+      "plain": "RIO TESTIBUS AD PREMISA OMNIA VOCA~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L08",
+      "cipher": "21- 20 | 2 4 9- 1- 21- 20 | [S^null] | 20 17+ 0- 2 12- 21+ 19 | 2 21 18+",
+      "plain": "TIS ADHIBITIS  SPECIALITER ATQUE"
+    },
+    {
+      "type": "line",
+      "label": "P05_L09",
+      "cipher": "196 8p 21- 20 /. | 20' 0 0+ 20- 22+ | S 10 20 4+ 13 | L 14 146",
+      "plain": "ROGATIS/. SUCCESIVE EISDEM ANNO"
+    },
+    {
+      "type": "line",
+      "label": "P05_L10",
+      "cipher": "10 14 4- 0 21- 15 14+ | 4- S | 13+ 14 20+ | S 21 | 176 14 21- 7- 0p ~",
+      "plain": "INDICTIONE DIE MENSE ET PONTIFICA~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L11",
+      "cipher": "21' | 18- 1' 20 | 20' pp , | 06 14 20 21- 21' 21' 20 | 06 19p 13 | p+ ~",
+      "plain": "TU QUIBUS SUPRA, CONSTITUTUS CORAM PRE~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L12",
+      "cipher": "12- 1p 216 | 20p 14 21- 20- 136 | 46 13- 146 | 146 20 t6 | 17- 15",
+      "plain": "LIBATO SANTISIMO DOMINO NOSTRO PIO"
+    },
+    {
+      "type": "line",
+      "label": "P05_L13",
+      "cipher": "17p 17p | 18' 2 19 216 | S 21 | 10 12' 20 t- 20- 13- 20 | 2 0 | 19+ ~",
+      "plain": "PAPA QUARTO ET ILUSTRISIMIS AC RE~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L14",
+      "cipher": "22+ 19+ 14 4- 20- 13- 20 | 46 13- 14- 20 | {.D.} | 20p 14 0 21+",
+      "plain": "VERENDISIMIS DOMINIS .D. SANCTE"
+    },
+    {
+      "type": "line",
+      "label": "P05_L15",
+      "cipher": "196 13p 14+ | S C+ 20- S | 0p 19 4- 14p 12- 1' 20 | 10 14 | P/+ 146",
+      "plain": "ROMANE ECLESIE CARDINALIBUS IN PLENO"
+    },
+    {
+      "type": "line",
+      "label": "P05_L16",
+      "cipher": "S 21 | 17' B- 06 | 06 14 20- 20 216 19- 15 | 10 14 | L 22 12p | 19+ ~",
+      "plain": "ET PUBLICO CONSISTORIO IN AULA RE~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L17",
+      "cipher": "8' 13 | [06^null] | 06 2 4 22 14p 21- 20 | 20 17+ 0 21p 1- 12- 20 | S 21",
+      "plain": "GUM  COADUNATIS SPECTABILIS ET"
+    },
+    {
+      "type": "line",
+      "label": "P05_L18",
+      "cipher": "96 146 19p 21' 20 | 22- 19 | {.D.} | 13p 19 0' 20 | L 14 216 14- 22 20",
+      "plain": "HONORATUS VIR .D. MARCUS ANTONIUS"
+    },
+    {
+      "type": "line",
+      "label": "P05_L19",
+      "cipher": "13' 19+ 21' 20 | 12+ 136 14- 0+ 14 20- 20 | p6 22- 14 0- S , | L ~",
+      "plain": "MURETUS LEMONICENSIS PROVINCIE, A~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L20",
+      "cipher": "18- 21p 14- S | 176 20 21 | p+ 20 21- 21p 13 | 2 1 | 10 12' 20 t- [20-^null]",
+      "plain": "QUITANIE POST PRESTITAM AB ILUSTRI"
+    },
+    {
+      "type": "line",
+      "label": "P05_L21",
+      "cipher": "46 13- 146 | 17+ t6 | L 12 b+ 21- 15 | 146 13- 14+ | 20+ 19+ 14- 20 ~",
+      "plain": "DOMINO PETRO ALBRETIO NOMINE SERENIS~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L22",
+      "cipher": "20- 136 19' 13 | L 14 216 14- 10 | S 21 | 106 2 14 14+ | 19+ 8' 13",
+      "plain": "SIMORUM ANTONII ET IOANNE REGUM"
+    },
+    {
+      "type": "line",
+      "label": "P05_L23",
+      "cipher": "20p 14 21- 20- 136 | 46 13- 146 | 146 20 t6 | p+ 7p 216 | 4+ 1- 21p 13",
+      "plain": "SANTISIMO DOMINO NOSTRO PREFATO DEBITAM"
+    },
+    {
+      "type": "line",
+      "label": "P05_L24",
+      "cipher": "15 1+ 4- S 14 0- 2 13 | 21p 12+ 13 | 9p 1' 10 21 | S 21 | 19+ 0- 21p ~",
+      "plain": "OBEDIENCIAM TALEM HABUIT ET RECITA~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L25",
+      "cipher": "22- 21 | 15 19p [0-^null] 21- 15 14+ 13 | 21+ 146 19- 20 | 14 frp 20 c- 17 ~",
+      "plain": "VIT ORATIONEM TENORIS NFRASCRIP~"
+    },
+    {
+      "type": "line",
+      "label": "P05_L26",
+      "cipher": "21- | 22 4+ 12- 0+ 21 / | 20- | 18' 2 14 21' 13 | 12+ 21- [0-^null] 21- S",
+      "plain": "TI UDELICET/ SI QUANTUM LETITIE"
+    },
+    {
+      "type": "line",
+      "label": "P05_L27",
+      "cipher": "176 14 21- 7- 0p 21' 20 | 21' 22 20 | L 14 216 14- 15 | 19+ 8-",
+      "plain": "PONTIFICATUS TUUS ANTONIO REGI"
+    },
+    {
+      "type": "line",
+      "label": "P05_L28",
+      "cipher": "14p 22p 19+ | S 21 | 106 2 14 14+ | 10 17 20- 22 20 | 22 x6 19-",
+      "plain": "NAVARE ET IOANNE IPSIUS UXORI"
+    },
+    {
+      "type": "line",
+      "label": "P05_L29",
+      "cipher": "2 21 21' 12- 21 | 1+ 2 21- 20- 13+ | 17p 21+ 19 | 21p 14 21' 13",
+      "plain": "ATTULIT BEATISIME PATER TANTUM"
+    },
+    {
+      "type": "line",
+      "label": "P05_L30",
+      "cipher": "{etc.} | 0' 10 | 18- 4+ 13 | 20 17+ [20^null] 0 21p 1- 12- | {.D.} | 13 . | L 14 21 15 .",
+      "plain": "etc. CUI QUIDEM SPECTABILI .D. M. ANTO."
+    },
+    {
+      "type": "line",
+      "label": "P05_CATCH",
+      "cipher": "p+ 20+ 14 21-",
+      "plain": "PRESENTI"
+    },
+    {
+      "type": "section",
+      "title": "[SECTION: FOLIO 3v (leaf_p06.jpg) — Floribellus's Consistory Response to Pierre d'Albret (Lines L01-L31 + Catchword)]"
+    },
+    {
+      "type": "line",
+      "label": "P06_L01",
+      "cipher": "p+ 20+ 14 21- | 176 20 21 | 7- 14- 21p 13 | S 10' 20 | 15 19p [0^null] 21- 15 14+ 13",
+      "plain": "PRESENTI POST FINITAM EIUS ORATIONEM"
+    },
+    {
+      "type": "line",
+      "label": "P06_L02",
+      "cipher": "19+ 22+ 19+ 14 4' 20 | 17p 21+ 19 | 46 13- 14' 20 | L 14 216 14- 22 20",
+      "plain": "REVERENDUS PATER DOMINUS ANTONIUS"
+    },
+    {
+      "type": "line",
+      "label": "P06_L03",
+      "cipher": "f6 19- 1+ [126^null] 12' 20 | S 17- 20 06 17' 20 | 12p 22+ 12- 14' 20 | [20^null] 2",
+      "plain": "FLORIBELUS EPISCOPUS LAVELINUS A"
+    },
+    {
+      "type": "line",
+      "label": "P06_L04",
+      "cipher": "20+ c+ 21- 20 | S 10' 20 4+ 13 | 20p 14 21- 20- 13- | 15 13 14- 1' 20",
+      "plain": "SECRETIS EIUSDEM SANTISIMI OMNIBUS"
+    },
+    {
+      "type": "line",
+      "label": "P06_L05",
+      "cipher": "2 22 4- S 14 21- 1' 20 | 2 12 21p | S 21 | 10 14 21+ 12- 8- 1- 12-",
+      "plain": "AUDIENTIBUS ALTA ET INTELIGIBILI"
+    },
+    {
+      "type": "line",
+      "label": "P06_L06",
+      "cipher": "226 0+ | 146 13- 14+ | 20' S | 20p 14 0 21- 21p 21- 20 | 19+ 20 176 14 ~",
+      "plain": "VOCE NOMINE SUE SANCTITATIS RESPON~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L07",
+      "cipher": "4- 21 | 10 14 | 9' 14 0 | 18- | 20+ 18- 21' 19 | 136 4' 13 | 22- 4+ 12- ~",
+      "plain": "DIT IN HUNC QUI SEQUITUR MODUM VIDELI~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L08",
+      "cipher": "0+ 21 / | 10 12' 20 t- 20 | 46 13- 14+ | 15 19p 216 19 | gp 21' 12p 21- 15",
+      "plain": "CET/ ILUSTRIS DOMINE ORATOR GRATULATIO"
+    },
+    {
+      "type": "line",
+      "label": "P06_L09",
+      "cipher": "20+ 19+ 14- 20- 136 19' 13 | 14p 22p 19+ | 19+ 8' 13 | L 14 216 14- 10",
+      "plain": "SERENISIMORUM NAVARE REGUM ANTONII"
+    },
+    {
+      "type": "line",
+      "label": "P06_L10",
+      "cipher": "S 21 | 106 2 14 14+ | 20p 14 0 21- 20- 136 | 46 13- 146 | 146 20 t6 | p6 ~",
+      "plain": "ET IOANNE SANCTISIMO DOMINO NOSTRO PRO~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L11",
+      "cipher": "1p 21p | S 21 | 17+ 19 10 14 4+ | 2 0 | 4+ 1+ [21^null] 21 | 2 0 0+ 17 21p",
+      "plain": "BATA ET PERINDE AC DEBET ACCEPTA"
+    },
+    {
+      "type": "line",
+      "label": "P06_L12",
+      "cipher": "S 21 | gp 21p | S 20 21 . | S x 0' 20p 21- 15 14+ 13 | 18p | 22 20-",
+      "plain": "ET GRATA EST. EXCUSATIONEM QUA USI"
+    },
+    {
+      "type": "line",
+      "label": "P06_L13",
+      "cipher": "20' 14 21 / | 186 4 | 20+ 19- 22 20 | 96 0 | 15 7- 0- 15 | 7' 14 0 21-",
+      "plain": "SUNT/ QUOD SERIUS HOC OFICIO FUNCTI"
+    },
+    {
+      "type": "line",
+      "label": "P06_L14",
+      "cipher": "20- 14 21 . | 20p 14 0 21- 21p 20 | 20' 2 | 2 0 0- 17- 21 . | 15 1+ ~",
+      "plain": "SINT. SANCTITAS SUA ACCIPIT. OBE~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L15",
+      "cipher": "4- S 14 [0^null] 21- 2 13 | 22+ 196 | 18' 2 13 | 17+ 19 | 21+ | 20p 14 0 21- ~",
+      "plain": "DIENTIAM VERO QUAM PER TE SANCTI~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L16",
+      "cipher": "21p 21- | 20' S | S 21 | 20+ 4- | 2 176 20 216 12- 0+ | 136 46",
+      "plain": "TATI SUE ET SEDI APOSTOLICE MODO"
+    },
+    {
+      "type": "line",
+      "label": "P06_L17",
+      "cipher": "p+ 20 21- 21+ 19' 14 21 | S 21 | 17+ 19 17+ 21' 15 | 20+ | p+ 20 ~",
+      "plain": "PRESTITERUNT ET PERPETUO SE PRES~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L18",
+      "cipher": "21- 21' 196 20 | [2^null] | S 20+ | p6 7+ 20- | 20' 14 21 | 12- 1+ 14 21+ 19",
+      "plain": "TITUROS  ESE PROFESI SUNT LIBENTER"
+    },
+    {
+      "type": "line",
+      "label": "P06_L19",
+      "cipher": "10 20 | S 21 | gp 216 | 2 14- 136 | 2 0 0- 17- 21 | 22 14p | 0' 13",
+      "plain": "IS ET GRATO ANIMO ACCIPIT UNA CUM"
+    },
+    {
+      "type": "line",
+      "label": "P06_L20",
+      "cipher": "22+ 14+ 19p 1- 12- 1' 20 | frp t- 1' 20 | 20' 10 20 | 20p 14 0 21+",
+      "plain": "VENERABILIBUS FRATRIBUS SUIS SANCTE"
+    },
+    {
+      "type": "line",
+      "label": "P06_L21",
+      "cipher": "196 13p 14+ | S C+ 20- S | 0p 19 4- 14p 12- 1' 20 | 13p 8 14p 13 ~",
+      "plain": "ROMANE ECLESIE CARDINALIBUS MAGNAM~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L22",
+      "cipher": "18+ | S 10 20 | 12p 22 4+ 13 | t- 1' 10 21 , | 186 4 | 06 13 13' ~",
+      "plain": "QUE EIS LAUDEM TRIBUIT, QUOD COMMU~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L23",
+      "cipher": "14- 20 | 20 21- 19 17- 20 | 20' S | 13+ 136 19+ 20 | p+ Cp 19+",
+      "plain": "NIS STIRPIS SUE MEMORES PRECLARE"
+    },
+    {
+      "type": "line",
+      "label": "P06_L24",
+      "cipher": "20+ | 10 14 21+ 12- 8+ 19+ | 4+ Cp 19p 14 21 , | 18- 4 | 10 17 206 20",
+      "plain": "SE INTELIGERE DECLARANT, QUID IPSOS"
+    },
+    {
+      "type": "line",
+      "label": "P06_L25",
+      "cipher": "10 12- 20 | 13p [10^null] 106 19- 1' 20 | 15 19 216 20 | 4+ 0+ 2 [12^null] 21 | [10^null]",
+      "plain": "ILIS MAIORIBUS ORTOS DECEAT "
+    },
+    {
+      "type": "line",
+      "label": "P06_L26",
+      "cipher": "18p | 17- S 21p 21+ , | 18p | 7- 4+ | 20p 14 0 21p 13 | 9p 14 0 | 20+ ~",
+      "plain": "QUA PIETATE, QUA FIDE SANCTAM HANC SE~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L27",
+      "cipher": "4+ 13 | 06 12+ 19+ | 4+ 1+ 2 14 21 | 10 21p 18+ | 146 14 | 4' 1- 21p 21",
+      "plain": "DEM COLERE DEBEANT ITAQUE NON DUBITAT"
+    },
+    {
+      "type": "line",
+      "label": "P06_L28",
+      "cipher": "18- 14 | 22 21 | 2 12- 15 19' 13 | 19+ 8' 13 | 20- 0 | p6 | S 15 19' 13 | [20^null]",
+      "plain": "QUIN UT ALIORUM REGUM SIC PRO EORUM "
+    },
+    {
+      "type": "line",
+      "label": "P06_L29",
+      "cipher": "20 21' 4- 15 | 7- 21 18+ | 15 17+ | 22 20' 19' 20 | 20- 21 | 2 4",
+      "plain": "STUDIO FITQUE OPE USURUS SIT AD"
+    },
+    {
+      "type": "line",
+      "label": "P06_L30",
+      "cipher": "06 14 0- 12- 22 13 , | 186 4 | 14' 17+ 19 | 10 14 4- x- 21 | 0+ ~",
+      "plain": "CONCILIUM, QUOD NUPER INDIXIT CE~"
+    },
+    {
+      "type": "line",
+      "label": "P06_L31",
+      "cipher": "12+ bp 14 4' 13 | S 21 | 18- S 21+ 13 | 2 0 | 17p 0+ 13 | 22 14- ~",
+      "plain": "LEBRANDUM ET QUIETEM AC PACEM UNI~"
+    },
+    {
+      "type": "line",
+      "label": "P06_CATCH",
+      "cipher": "22+ 19 20p 12-",
+      "plain": "VERSALI"
+    },
+    {
+      "type": "section",
+      "title": "[SECTION: FOLIO 4r (leaf_p07.jpg) — Reservation of King Philip II's Rights, Fiscal Procurator's Demand & Witness Preamble (Lines L01-L31)]"
+    },
+    {
+      "type": "line",
+      "label": "P07_L01",
+      "cipher": "22+ 19 20p 12- | S C+ 20- S | 19+ 20 21- 21' S 14 4p 13 , | S 19 ~",
+      "plain": "VERSALI ECLESIE RESTITUENDAM, ER~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L02",
+      "cipher": "8p | 10 17 206 20 | 22+ 196 | S 2 | 226 12' 14 21p 21+ | S 20 21",
+      "plain": "GA IPSOS VERO EA VOLUNTATE EST"
+    },
+    {
+      "type": "line",
+      "label": "P07_L03",
+      "cipher": "9+ 19- 21 18+ | 20p 14 0 21- 20- 13' 20 | 46 13- 14' 20 | 146 20 21+ 19",
+      "plain": "HERITQUE SANCTISIMUS DOMINUS NOSTER"
+    },
+    {
+      "type": "line",
+      "label": "P07_L04",
+      "cipher": "186 | 15 17 21- 13' 20 | 17p 19+ [20^null] 14 20 | S 19 8p | 17- 15 20 | 7- 12- ~",
+      "plain": "QUO OPTIMUS PARENS ERGA PIOS FILI~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L05",
+      "cipher": "15 20+ | S S 20+ | 4+ 1+ 21 | 14' 12p | [14^null] | 10 14 | 19+ | S 15 19' 13",
+      "plain": "OSE EESE DEBET NULA  IN RE EORUM"
+    },
+    {
+      "type": "line",
+      "label": "P07_L06",
+      "cipher": "06 13 136 4- 20 | 2 22 21 | 96 146 19- | 186 2 4 | 20p 14 ~",
+      "plain": "COMMODIS AUT HONORI QUOAD SAN~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L07",
+      "cipher": "0 21+ | 9' 10' 20 | 20+ 4- 20 | 4- 8 14- 21p 20 | 17p 21- S 21' 19",
+      "plain": "CTE HUIUS SEDIS DIGNITAS PATIETUR"
+    },
+    {
+      "type": "line",
+      "label": "P07_L08",
+      "cipher": "4+ 7' 21' 19' 20 , | [0^null] | 9+ 0 | 2 22 21+ 13 | 15 13 14- [20^null] 2 | 20p 14 ~",
+      "plain": "DEFUTURUS,  HEC AUTEM OMNIA SAN~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L09",
+      "cipher": "0 21- 21p 20 | 20' 2 | 10 14 21+ 12- 8- | 22' 12 21 | 2 0 21p",
+      "plain": "CTITAS SUA INTELIGI VULT ACTA"
+    },
+    {
+      "type": "line",
+      "label": "P07_L10",
+      "cipher": "20- 14+ | 0' 10' 20 18p 13 | p+ 10' 4- [0^null] 21- 15 | p+ 20+ 19 [21+^null] [13^null] ~",
+      "plain": "SINE CUIUSQUAM PREIUDITIO PRESER~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L11",
+      "cipher": "21- 13 | [0^null] | 0p 19- 20- 13- | 10 14 | 0 19- 20 216 | 7- 12- 10 | 20' 10",
+      "plain": "TIM  CARISIMI IN CRISTO FILII SUI"
+    },
+    {
+      "type": "line",
+      "label": "P07_L12",
+      "cipher": "20+ 19+ 14- 20- 13- | 46 13- 14- | 17 9- 12- 17- | 9- 20 17p 14- 2 ~",
+      "plain": "SERENISIMI DOMINI PHILIPI HISPANIA~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L13",
+      "cipher": "19' 13 | 19+ 8- 20 | 0p 216 12- 0- | 20 17+ 19 | 18- 1' 20 | p+ 13- 20 ~",
+      "plain": "RUM REGIS CATOLICI SPER QUIBUS PREMIS~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L14",
+      "cipher": "20- 20 | 15 13 14- 1' 20 | S 21 | 20- 14 8' 12- 20 | 13p 8 14- 7- 0' 20",
+      "plain": "SIS OMNIBUS ET SINGULIS MAGNIFICUS"
+    },
+    {
+      "type": "line",
+      "label": "P07_L15",
+      "cipher": "S 21 | S g+ 8- 22 20 | 10 19- 20 | 22 t- 22 20 18+ | 46 0 216 19",
+      "plain": "ET EGREGIUS IRIS UTRIUSQUE DOCTOR"
+    },
+    {
+      "type": "line",
+      "label": "P07_L16",
+      "cipher": "46 13- 14' 20 | L 12+ xp 14 4+ 19 | 17p 12- 14 21+ 19- 22 20",
+      "plain": "DOMINUS ALEXANDER PALINTERIUS"
+    },
+    {
+      "type": "line",
+      "label": "P07_L17",
+      "cipher": "20p 14 21- 20- 13- | 46 13- 14- | 146 20 t- | S 10' 20 22+ | 0p 13+ 19+",
+      "plain": "SANTISIMI DOMINI NOSTRI EIUSVE CAMERE"
+    },
+    {
+      "type": "line",
+      "label": "P07_L18",
+      "cipher": "p6 0' 19p 216 19 | 7- 20 0p 12- 20 | 10 1- 4+ 13 | p+ 20+ 14 20 | 17+ 21- ~",
+      "plain": "PROCURATOR FISCALIS IBIDEM PRESENS PETI~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L19",
+      "cipher": "10 21 | 2 1 | [2^null] | 15 13 14- 1' 20 | 0p 13+ 19+ | 2 176 20 216 12- 0+",
+      "plain": "IT AB  OMNIBUS CAMERE APOSTOLICE"
+    },
+    {
+      "type": "line",
+      "label": "P07_L20",
+      "cipher": "C+ 19- 0- 20 | S 12 | 146 21p 19- 10 20 | 10 1- 4+ 13 | [20^null] | 2 20- 20 ~",
+      "plain": "CLERICIS EL NOTARIIS IBIDEM  ASIS~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L21",
+      "cipher": "21+ 14 21- 1' 20 | S 21 | p+ 20+ 19 21- 13 | 2 | 13+ | L 12+ xp 14 ~",
+      "plain": "TENTIBUS ET PRESERTIM A ME ALEXAN~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L22",
+      "cipher": "d6 | 17+ 19+ g- 146 | [14^null] | 10 14 frp 20 c- 17 216 | S 10' 20 4+ 13",
+      "plain": "DRO PEREGRINO  INFRASCRIPTO EIUSDEM"
+    },
+    {
+      "type": "line",
+      "label": "P07_L23",
+      "cipher": "0p 13+ 19+ | 146 21p 19- 15 | 17' B- 06 , | 22 21 | 22 14' 13",
+      "plain": "CAMERE NOTARIO PUBLICO, UT UNUM"
+    },
+    {
+      "type": "line",
+      "label": "P07_L24",
+      "cipher": "22+ 12 | P/' 19p | 17' B- 0' 13 | 20+ 22 | 17' B- 0p | 06 14 7- 0+ ~",
+      "plain": "VEL PLURA PUBLICUM SEU PUBLICA CONFICE~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L25",
+      "cipher": "19+ | 10 14 20 t' 13+ 14 21' 13 | S [12^null] 21 | 10 14 20 t' [13+^null] [14^null] ~",
+      "plain": "RE INSTRUMENTUM ET INSTRU~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L26",
+      "cipher": "13+ 14 21p | 2 0 21p | 7' S 19' 14 21 | 9+ 0 | 10 14 | 17p 12p ~",
+      "plain": "MENTA ACTA FUERUNT HEC IN PALA~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L27",
+      "cipher": "0- 15 | [20^null] | 2 176 20 216 12- 06 | 10 14 | 2 22 12p | 18+ | 4- ~",
+      "plain": "CIO  APOSTOLICO IN AULA QUE DI~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L28",
+      "cipher": "0- 21' 19 | 19+ 8' 13 | 2 20- 20 21+ 14 21- 1' 20 | 9 1- 4+ 13",
+      "plain": "CITUR REGUM ASISTENTIBUS HBIDEM"
+    },
+    {
+      "type": "line",
+      "label": "P07_L29",
+      "cipher": "13' 12 21- 20 | 20p 14 21+ | 196 13p 14+ | S C+ 20- S | 0p 19 ~",
+      "plain": "MULTIS SANTE ROMANE ECLESIE CAR~"
+    },
+    {
+      "type": "line",
+      "label": "P07_L30",
+      "cipher": "4- 14p 12- 1' 20 | S 21 | p+ 20+ 19 21- 13 | 10 12' 20 t- 20- 13- 20",
+      "plain": "DINALIBUS ET PRESERTIM ILUSTRISIMIS"
+    },
+    {
+      "type": "line",
+      "label": "P07_L31",
+      "cipher": "S 21 | 19+ 22+ 19+ 14 4- 20- 13- 20 | 46 13- 14- 20 | 0p 196 126",
+      "plain": "ET REVERENDISIMIS DOMINIS CAROLO"
+    },
+    {
+      "type": "section",
+      "title": "[SECTION: FOLIO 4v (leaf_p08.jpg) — Closing Witnesses, Notarial Attestation & Papal Brief Resumption (Lines L01-L30)]"
+    },
+    {
+      "type": "line",
+      "label": "P08_L01",
+      "cipher": "20p 14 21- | 13p 19 21- 14- | 10 14 | 136 14 21- 1' 20 | 16 196 13+ 15 , | S 21 | 106 ~",
+      "plain": "SANTI MARTINI IN MONTIBUS BOROMEO, ET IO~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L02",
+      "cipher": "2 14 4+ | 1p 17 21- 20 21p | 0- 0p 4p | 21- 21' 12- | 20p 14 0 21- | C+ ~",
+      "plain": "ANDE BAPTISTA CICADA TITULI SANCTI CLE~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L03",
+      "cipher": "13+ 14 21- 20 | 0p 19 4- 14p 12- 1' 20 | 19+ 20 17+ 0 21- 22+ | 14' 14 0' ~",
+      "plain": "MENTIS CARDINALIBUS RESPECTIVE NUNCU~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L04",
+      "cipher": "17p 21- 20 | 18- | S 21- [20^null] 2 13 | 21+ 20 21+ 20 | 7' S 19' 14 [8^null] 14 21",
+      "plain": "PATIS QUI ETIAM TESTES FUERUNNT"
+    },
+    {
+      "type": "line",
+      "label": "P08_L05",
+      "cipher": "[S_21^null] | 20' pp 4- [2^null] 0 21+ | 4+ Cp 19p 21- 15 14- | 17+ 19 | 20p 14 ~",
+      "plain": " SUPRADICTE DECLARATIONI PER SAN~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L06",
+      "cipher": "21- 20- 13' [14^null] 13 | 46 13- 14' 13 | 146 20 t' 13 | 22 21 | 20' pp",
+      "plain": "TISIMUM DOMINUM NOSTRUM UT SUPRA"
+    },
+    {
+      "type": "line",
+      "label": "P08_L07",
+      "cipher": "7p 0 21+ . | S 21 | 18- 2 | S 86 | L 12+ xp 14 4+ 19 | 17+ 19+ ~",
+      "plain": "FACTE. ET QUIA EGO ALEXANDER PERE~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L08",
+      "cipher": "g- 14' 20 | 06 13+ 14 20- 20 | 0p 13+ 19+ | 2 176 20 216 12- 0+",
+      "plain": "GRINUS COMENSIS CAMERE APOSTOLICE"
+    },
+    {
+      "type": "line",
+      "label": "P08_L09",
+      "cipher": "146 21p 19- 22 20 | p+ [2^null] 13- 20- 20 | 15 13 14- 1' 20 | [S^null] [12^null] [21^null] [2^null]",
+      "plain": "NOTARIUS PREMISIS OMNIBUS "
+    },
+    {
+      "type": "line",
+      "label": "P08_L10",
+      "cipher": "S 21 | 20- 14 8' 12- 20 | 2 8p | 0' 13 | 20' pp 20 c- 17 21- 20",
+      "plain": "ET SINGULIS AGA CUM SUPRASCRIPTIS"
+    },
+    {
+      "type": "line",
+      "label": "P08_L11",
+      "cipher": "21+ 20 21- 1' 20 | 10 14 21+ 19 7' 10 | S 2 18+ | 15 13 14- 2",
+      "plain": "TESTIBUS INTERFUI EAQUE OMNIA"
+    },
+    {
+      "type": "line",
+      "label": "P08_L12",
+      "cipher": "10 14 | 2 0 21- 20 | 13+ 10 20 | 2 4 146 21p 22- , | 10 0 0- 19 ~",
+      "plain": "IN ACTIS MEIS ADNOTAVI, ICCIR~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L13",
+      "cipher": "06 | 96 0 | p+ 20+ [2^null] 14 20 | 4+ Cp 19p 21- 15 14- 20 | S 21 | 19+ ~",
+      "plain": "CO HOC PRESENS DECLARATIONIS ET RE~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L14",
+      "cipher": "0- 21p 21- 15 14- 20 | 15 19p 21- 15 14- 20 | 2 0 | 19+ 20 176 14 ~",
+      "plain": "CITATIONIS ORATIONIS AC RESPON~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L15",
+      "cipher": "20- | 10 14 20 t' 13+ 14 21' 13 | 2 12- S 14p | 13p 14' | 10 14 | [10^null] [12^null]",
+      "plain": "SI INSTRUMENTUM ALIENA MANU IN "
+    },
+    {
+      "type": "line",
+      "label": "P08_L16",
+      "cipher": "10 20 0+ | 20+ x | 76 12- 10 20 | 7- 4+ 12- 21+ 19 | [S^null] | 20 c- 17 21' 13",
+      "plain": "ISCE SEX FOLIIS FIDELITER  SCRIPTUM"
+    },
+    {
+      "type": "line",
+      "label": "P08_L17",
+      "cipher": "20- [g^null] 18 146 18+ | 13+ 15 | 06 14 20' S 216 | 13' 14- 21' 13 | 20' 1 20 ~",
+      "plain": "SIQNOQUE MEO CONSUETO MUNITUM SUBS~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L18",
+      "cipher": "c- 17 20- | S 21 | 17' B- 0p 22- | 10 14 | 7- 4+ 13 | p+ 13- 206 19' 13",
+      "plain": "CRIPSI ET PUBLICAVI IN FIDEM PREMISORUM"
+    },
+    {
+      "type": "line",
+      "label": "P08_L19",
+      "cipher": "196 8p 21' 20 . | 12- 0+ 21 | 10 8- 21' 19 | 2 21+ 14 21p | [p+^null]",
+      "plain": "ROGATUS. LICET IGITUR ATENTA "
+    },
+    {
+      "type": "line",
+      "label": "P08_L20",
+      "cipher": "p- [15^null] 15 19+ | p6 21+ 20 21p 21- 15 14+ | 17+ 19 | 146 20 | 10 14 | 0' 1- ~",
+      "plain": "PRIORE PROTESTATIONE PER NOS IN CUBI~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L21",
+      "cipher": "0' 126 | 146 20 t6 | 7p 0 21p : | S 21 | 176 20 21+ 19- 15 19+ | 17' ~",
+      "plain": "CULO NOSTRO FACTA: ET POSTERIORE PU~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L22",
+      "cipher": "B- 0+ | 17+ 19 | S 17- 20 06 17' 13 | 12p 22+ 12- 14' 14 | 20+ c+ ~",
+      "plain": "BLICE PER EPISCOPUM LAVELINUN SECRE~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L23",
+      "cipher": "21p 19- 22 13 | 146 20 t' 13 | 146 20 t6 | 146 13- 14+ | S x p+ [206_+^null] ~",
+      "plain": "TARIUM NOSTRUM NOSTRO NOMINE EXPRE~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L24",
+      "cipher": "206 18+ | 13p 14 4p 216 | 14' 12p | 4' 1- 21p 21- 15 | [S^null] [x+^null] [x+^null] [15^null]",
+      "plain": "SOQUE MANDATO NULA DUBITATIO "
+    },
+    {
+      "type": "line",
+      "label": "P08_L25",
+      "cipher": "S x 10 20 21+ 19+ | 176 20+ | 22- 4+ 21' 19 : | 18- 14 | 14' 12' 13",
+      "plain": "EXISTERE POSE VIDETUR: QUIN NULUM"
+    },
+    {
+      "type": "line",
+      "label": "P08_L26",
+      "cipher": "p+ 10' 4- 0- 22 13 | 15 1 | 2 4 13- 20p 13 | 2 | 146 1- 20 | 10 17 ~",
+      "plain": "PREIUDICIUM OB ADMISAM A NOBIS IP~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L27",
+      "cipher": "206 19' 13 | L 14 216 14- 10 | S 21 | 106 2 14 14+ | 15 1+ 4- S 14 [0-^null] ~",
+      "plain": "SORUM ANTONII ET IOANNE OBEDIEN~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L28",
+      "cipher": "21- 2 13 , | 14+ 0 | 20+ 4- | 2 176 20 216 12- 0+ , | 14+ 0 | 10 17 20-",
+      "plain": "TIAM, NEC SEDI APOSTOLICE, NEC IPSI"
+    },
+    {
+      "type": "line",
+      "label": "P08_L29",
+      "cipher": "[10^null] | 9- 20 17p 14- 2 19' [19^null] 13 | 19+ 8- | S 10' 20 22+ | 20' 0 0+ ~",
+      "plain": " HISPANIARUM REGI EIUSVE SUCCE~"
+    },
+    {
+      "type": "line",
+      "label": "P08_L30",
+      "cipher": "206 19- 1' 20 | 10 14 7+ 19- | 226 12' S 19- 13' 20 / | 21p 13+ 14",
+      "plain": "SORIBUS INFERI VOLUERIMUS/ TAMEN"
+    },
+    {
+      "type": "section",
+      "title": "[SECTION: FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)]"
+    },
+    {
+      "type": "line",
       "label": "P09_L01",
       "cipher": "2 1' 14 4p 21- 15 19- 20 | 0p 22 21+ 12+ | 0p 22 20p , | S 21 | 22 21",
       "plain": "ABUNDATIORIS CAUTELE CAUSA, ET UT"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L02",
       "cipher": "14- [10^null] 9- 12 | 15 13 14- 146 | 126 0- | 0' 10' 20 18+ | 4' 1- 21p 21- ~",
       "plain": "NIHIL OMNINO LOCI CUIUSQUE DUBITATI~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L03",
       "cipher": "15 14- | 2 22 21 | 0p 12' 13 14- S | 19+ 12- 14 18p 21' 19 | 17+ 19",
       "plain": "ONI AUT CALUMNIE RELINQUATUR PER"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L04",
       "cipher": "9p 20 | 12- 21+ 19p 20 | 4+ Cp 19p 13' 20 | S 21 | 20 21p 21' 10 13' 20 ,",
       "plain": "HAS LITERAS DECLARAMUS ET STATUIMUS,"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L05",
       "cipher": "146 20 | 17+ 19 | 9p 14 0 | 15 1+ 4- S 14 [0-^null] [21^null] 21- 2 13",
       "plain": "NOS PER HANC OBEDIENTIAM"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L06",
       "cipher": "p+ 20 21p 21p 13 | 10 14 | 2 22 12p | 19+ 8' 13 | [S^null] [21^null] [S^null]",
       "plain": "PRESTATAM IN AULA REGUM "
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L07",
       "cipher": "S 21 | S 21- 2 13 | 17+ 19 | S x p+ 20- 15 14+ 13 | 146 13- 14- 20",
       "plain": "ET ETIAM PER EXPRESIONEM NOMINIS"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L08",
       "cipher": "19+ 8- 10 | 146 12' 10 20+ | [17^null] p+ 10' 4- 0p 19+ | [17^null] p+ 7p 216",
       "plain": "REGII NOLUISE PREIUDICARE PREFATO"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L09",
       "cipher": "[46_13-_146_19+_8-^null] | 20+ [2^null] 19+ 14- 20- 136 | [46_13-_146^null] | 19+ ~",
       "plain": " SERENISIMO  RE~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L10",
       "cipher": "8- | 0p 216 12- 06 | 17 9- 12- 176 | S 21 | S 10' 20 | 20' 0 0+ 206 ~",
       "plain": "GI CATOLICO PHILIPO ET EIUS SUCCESO~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L11",
       "cipher": "19- [15^null] 1' 20 , | 14+ 18+ | 4+ 10' 19+ | 14+ 18+ | 4+ 7p 0 216 | 14+ 18+",
       "plain": "RIBUS, NEQUE DEIURE NEQUE DEFACTO NEQUE"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L12",
       "cipher": "10 14 | 17+ 21- 216 19- 15 | 14+ 18+ | 10 14 | 176 20+ 206 19- 15 | 14+ ~",
       "plain": "IN PETITORIO NEQUE IN POSESORIO NE~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L13",
       "cipher": "18+ | 10 14 | 21+ 14' 21p | 14+ 18+ | 2 12- 15 | 186 22- 20 | 136 46 ,",
       "plain": "QUE IN TENUTA NEQUE ALIO QUOVIS MODO,"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L14",
       "cipher": "14+ 18+ | 4+ | p+ 21+ 19- 216 , | 14+ 18+ | 10 14 | p+ 20+ 14 21- | 14+ 18+",
       "plain": "NEQUE DE PRETERITO, NEQUE IN PRESENTI NEQUE"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L15",
       "cipher": "10 14 | 7' 21' 196 , | 186 4 | 20- | p+ 10' 4- 0p 21' 13 | S 10 | 186 186",
       "plain": "IN FUTURO, QUOD SI PREIUDICATUM EI QUOQUO"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L16",
       "cipher": "136 46 | 7' 10 20+ | 06 14 21- 8+ 21 , | 2 22 21 | 20- 18p | S x",
       "plain": "MODO FUISE CONTIGET, AUT SIQUA EX"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L17",
       "cipher": "17p 19 21+ , | S 10' 20 | 10 13 13- 14' 21' 13 | 2 22 21",
       "plain": "PARTE, EIUS IMMINUTUM AUT"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L18",
       "cipher": "12p 1+ 7p 0 21' 13 | 7' 20 21 , | 19+ 226 0p 13' 20 | 17+ 19 | 9p 20",
       "plain": "LABEFACTUM FUST, REVOCAMUS PER HAS"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L19",
       "cipher": "12- 21+ 19p 20 | S 21 | 10 19- 21p 13' 20 | 15 13 14+ | 10 12' 4",
       "plain": "LITERAS ET IRITAMUS OMNE ILUD"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L20",
       "cipher": "p+ 10' 4- 0- 22 13 / | 10 17 20' 13 18+ | 19+ 8+ 13 | 0p 216 ~",
       "plain": "PREIUDICIUM/ IPSUMQUE REGEM CATO~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L21",
       "cipher": "12- 0' 13 | 10 14 | p- 20 21- 14' 13 | 20 21p 21' 13 | 136 21' | p6 ~",
       "plain": "LICUM IN PRISTINUM STATUM MOTU PRO~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L22",
       "cipher": "p- 15 | S 21 | S x | 0+ 19 21p | 20 0- S 14 [0-^null] 21- 2 | 2 0 | 4+",
       "plain": "PRIO ET EX CERTA SCIENTIA AC DE"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L23",
       "cipher": "2 176 20 216 12- 0+ | 176 21+ 20 21p 21- 20 | P/+ 14- 21' 4- 14+",
       "plain": "APOSTOLICE POTESTATIS PLENITUDINE"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L24",
       "cipher": "19+ 176 14- 13' 20 | 2 0 | 19+ 20 21- 21' 10 13' 20 . | 146 12+ 14 ~",
       "plain": "REPONIMUS AC RESTITUIMUS. NOLEN~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L25",
       "cipher": "21+ 20 | S x | 9p 0 | [2^null] | 15 1+ 4- S 14 21- 2 | 10 12- | 20' 0 ~",
       "plain": "TES EX HAC  OBEDIENTIA ILI SUC~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L26",
       "cipher": "0+ 206 19- 1' 20 22+ | S 10' 20 | p+ 10' 4- 0p [21^null] 21' 13 | [20-^null]",
       "plain": "CESORIBUSVE EIUS PREIUDICATUM "
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L27",
       "cipher": "S 20+ | 22 21 | 2 12- 186 | 136 46 | p+ 10' 4- 0p 19- | 176 20+ , | 14+ ~",
       "plain": "ESE UT ALIQUO MODO PREIUDICARI POSE, NE~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L28",
       "cipher": "18+ | 4- 19+ 0 21+ | 14+ 18+ | 10 14 4- 19+ 0 21+ , | 14+ 18+",
       "plain": "QUE DIRECTE NEQUE INDIRECTE, NEQUE"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L29",
       "cipher": "p- 14 0- 17p 12- 21+ 19 | 14+ 18+ | 17+ 19 | 06 14 20+ 18+ 14 ~",
       "plain": "PRINCIPALITER NEQUE PER CONSEQUEN~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5r (leaf_p09.jpg) — Complete Operative Decree (Lines L01-L30)",
       "label": "P09_L30",
       "cipher": "21- 2 13 | 22 12p 13 / | 10 21p | 22 21 | 10 14 | 14- 9- 126",
       "plain": "TIAM ULAM/ ITA UT IN NIHILO"
     },
     {
       "type": "section",
-      "title": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)"
+      "title": "[SECTION: FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)]"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L01",
       "cipher": "17+ 19 | S 2 13 | 15 1+ 4- S 14 21- 2 13 | 10' 20 | 10 17 20- 20 | L 14 ~",
       "plain": "PER EAM OBEDIENTIAM IUS IPSIS AN~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L02",
       "cipher": "216 14- 15 | S 21 | 106 2 14 14+ | 10 14 | 19+ 8 146 | [146^null] 14p ~",
       "plain": "TONIO ET IOANNE IN REGNO NA~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L03",
       "cipher": "22p 19+ , | 14+ 0 | 19+ , | 14+ 186 4 | 2 4 | 146 13+ 14 | 19+ 8 14-",
       "plain": "VARE, NEC RE, NEQUOD AD NOMEN REGNI"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L04",
       "cipher": "2 21- 14+ 21 , | 22 12p 13 22+ | 2 12- 2 13 | 20+ 18+ 12p 13",
       "plain": "ATINET, ULAMVE ALIAM SEQUELAM"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L05",
       "cipher": "2 0 18- 20- 21' 13 | 22+ 12 | 2 22 0 21' 13 | 7' 10 20+",
       "plain": "ACQUISITUM VEL AUCTUM FUISE"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L06",
       "cipher": "10 14 21+ 12- 8p 21' 19 , | 14+ 18+ | 4+ | 20+ 19+ [2^null] 14- 20- ~",
       "plain": "INTELIGATUR, NEQUE DE SERENISI~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L07",
       "cipher": "13- | 19+ 8- 20 | 0p 216 12- 0- | 18- 0 18p 13 | 10' 19+ | 4+ ~",
       "plain": "MI REGIS CATOLICI QUICQUAM IURE DE~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L08",
       "cipher": "tp [20^null] 0 21' 13 | 10 19- 21' 13 | S [12^null] 21 | 10 14p 14+ | 4+ ~",
       "plain": "TRACTUM IRITUM ET INANE DE~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L09",
       "cipher": "0+ 19 14+ 14 21+ 20 , | 20- 186 4 | 2 4 22+ 19 20' 20",
       "plain": "CERNENTES, SIQUOD ADVERSUS"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L10",
       "cipher": "9p 14 0 | 4+ Cp 19p 21- 15 14+ 13 | S 21 | 19+ 226 0p 21- ~",
       "plain": "HANC DECLARATIONEM ET REVOCATI~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L11",
       "cipher": "15 14+ 13 | 146 20 tp 13 | 2 | 186 18p 13 | 2 21+ 13 21p 19-",
       "plain": "ONEM NOSTRAM A QUOQUAM ATEMTARI"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L12",
       "cipher": "22 14 18p 13 | 06 14 21- [8+^null] 8+ 19- 21 | 4p 21p | 196 13+",
       "plain": "UNQUAM CONTIGERIT DATA ROME"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L13",
       "cipher": "2 17' 4 | 20p 14 21' 13 | 13p 19 0' 13 | 20' 1 | L 14 14' 126",
       "plain": "APUD SANTUM MARCUM SUB ANNULO"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L14",
       "cipher": "17- 20 0p 216 [2^null] 19- 20 | 4- S | {17} | 10' 12- 10 | 13- 12+ 20- ~",
       "plain": "PISCATORIS DIE 17 IULII MILESI~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L15",
       "cipher": "136 , | 18- 14 8+ 14 21+ 20- 136 | 20+ xp 8+ 20- 136 | p- ~",
       "plain": "MO, QUINGENTESIMO SEXAGESIMO PRI~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L16",
       "cipher": "136 , | 176 14 21- 7- 0p 21' 20 | 146 20 t- , | L 14 146 | 20+ ~",
       "plain": "MO, PONTIFICATUS NOSTRI, ANNO SE~"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L17",
       "cipher": "0' 14 46 /.",
       "plain": "CUNDO/."
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L18",
       "cipher": "L 14 216 14- 22 20 | f6 19- 1+ 12' 20",
       "plain": "ANTONIUS FLORIBELUS"
     },
     {
       "type": "line",
-      "section": "FOLIO 5v (leaf_p10.jpg) — Closing Clauses, Rome 17 July 1561 Date & Signature (Lines L01-L19)",
       "label": "P10_L19",
       "cipher": "12p 22+ 12- [14^null] 14' 20 /.",
       "plain": "LAVELINUS/."

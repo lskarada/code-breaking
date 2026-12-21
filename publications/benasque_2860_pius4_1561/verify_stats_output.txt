@@ -4,7 +4,7 @@ BENASQUE #2860 (ES/FHB - CD/ALCORT/D/0055) — DETERMINISTIC VERIFICATION
 [PROVENANCE] PASS
   Pre-Crack Corpus (4289 bytes): de51c6fb77ee77aa47d43bd1be454a1c3624498771687d12bb9587ffd38d1206
   External Primary PDF VERIFIED (6167114 bytes): 064f739ba56ef48e53f33eb345d89d7ce10a0578800ce7ae7e503aff932a29c2
-[DIPLOMATIC REPLAY] PASS — 87 lines, 1496 cipher tokens (syllables=856, bases=599, nulls=35, literals=6, unmapped=0)
+[DIPLOMATIC REPLAY] PASS — 304 lines, 5348 cipher tokens (syllables=2984, bases=2236, nulls=121, literals=7, unmapped=0)
 [GATE 1 — 1.00x MATCHED NULL PARITY] PASS (N_tok=806, N_words=288, n_nulls=500)
   Penalized obj  : real=-2.268886 vs null=-3.076187+/-0.025394 | Z_obj=+31.7915 | beats=500/500 (emp_p=1/501=0.001996)
   Unpenalized spc: real=-2.247286 vs null=-2.907339+/-0.049351 | Z_spc=+13.3747 | beats=500/500
