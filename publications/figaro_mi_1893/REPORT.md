@@ -1,7 +1,8 @@
-# First-Ever Certified Decipherment of the 1893 *Le Figaro* "MI" Secret Correspondence (#6088, #6112, #8424, #6090)
+# Independent Blind Verification & 5-Gate Statistical Certification of the 1893 *Le Figaro* "MI" Secret Correspondence (#6088, #6112, #8424, #6090)
 
-**Status:** 5-Gate Certified Plaintext Decipherment (Gates 1–4 PASSED; Gate 5 Hostile Verification Arbiter `dcd18418`: `VERDICT: CONFIRMED_CRACK`, `0 FATAL`)  
-**Catalogue IDs:** `#6088` (1893-09-14), `#6112` (1893-09-23), `#8424` (1893-09-29), `#6090` (1893-10-04) — all verified `VERDICT: CLEAR` / `OPEN_CHALLENGE` at live Gate 0 (`targets_tree = 1,604`, zero prior targets/PRs/issues, listed under *Non décryptées* in Didier Müller's *Le Figaro* index).  
+**Status:** Independent Blind Confirmation & 5-Gate Certified Decipherment (Gates 1–4 PASSED; Gate 5 Hostile Verification Arbiter `dcd18418`: `VERDICT: CONFIRMED_CRACK`, `0 FATAL`) — **NOT a first break**; merged on `dbourdeau/cyphersolver` (`targets/figaro1893mi/`, `#3101`, Dec 22, 2026, alongside PR `#2968` by Feng-Yi Wang) as independent verification contributing `#6112`/`#8424` transcriptions.  
+**Prior Art Credited:** **Daniel Navarro Leiva** published all four notices with the same key on **7 December 2026** (`Dani-Navarr0/Ciphers`, `Solved/Le Figaro/1893 MI family/`, linked from catalogue `#8424`). Our blind solver recovered the key independently on 21 December 2026 without consulting prior solutions because live `cyphersolver` Gate-0 checks saw `OPEN_CHALLENGE` and `0` target folders at run time. *(Key note: on `ajno8`, our blind key read `p = a`, whereas Navarro Leiva's regular key keeps `p = c` and marks the `a` as doubtful.)*  
+**Catalogue IDs:** `#6088` (1893-09-14), `#6112` (1893-09-23), `#8424` (1893-09-29), `#6090` (1893-10-04).  
 **Context Notices (Separate Codeword Layer — Explicitly NOT Claimed Deciphered):** `#8420` (1893-07-11), `#8421` (1893-07-17), `#8422` (1893-07-26), `#8423` (1893-07-30).  
 **Primary Source Repository:** Bibliothèque nationale de France (BnF Gallica), *Le Figaro* (Paris), *Correspondances personnelles*, 1893, as cropped and indexed by Didier Müller (`apprendre-en-ligne.net/crypto/Figaro/1893/`).
 

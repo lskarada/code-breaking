@@ -1,8 +1,8 @@
-# First-Ever Certified Decipherment of the 1882 *Le Figaro* Series "5" ("Ma Berthe chérie") Secret Love Correspondence (#8296, #8297, #8300)
+# Independent Blind Verification & 5-Gate Statistical Certification of the 1882 *Le Figaro* Series "5" ("Ma Berthe chérie") Correspondence (#8296, #8297, #8300)
 
-**Status:** 5-Gate Certified Plaintext Decipherment (Gates 1–4 PASSED; Gate 5 Hostile Verification Arbiter `7a96881d`: `VERDICT: CONFIRMED_CRACK`, `0 FATAL`)  
+**Status:** Independent Blind Confirmation & 5-Gate Certified Decipherment (Gates 1–4 PASSED; Gate 5 Hostile Verification Arbiter `7a96881d`: `VERDICT: CONFIRMED_CRACK`, `0 FATAL`) — **NOT a first break**; merged on `dbourdeau/cyphersolver` (`targets/figaro1882berthe/`, `#3038`, Dec 22, 2026, alongside PR `#2969` by Feng-Yi Wang) as independent verification, with credit for correcting `#8296`'s catalogue misread (`lquh` → `luqh`, *amie*).  
+**Prior Art Credited:** **Reinhard** (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md`, November 2026) and **Daniel Navarro Leiva** (`Dani-Navarr0/Ciphers`, `Solved/Le Figaro/1881-1882 Berthe family/`, 7 December 2026, including two earlier 1881 notices by the same writer) read all three notices earlier; catalogue entries `#8296`–`#8300` point to both. Our blind solver recovered the key independently on 21 December 2026 because live `cyphersolver` Gate-0 checks saw `OPEN_CHALLENGE` and `0` target folders at run time.  
 **Catalogue IDs:** `#8296` (1882-06-01), `#8297` (1882-07-01), `#8300` (1882-12-24 — Christmas Eve 1882).  
-**Live Gate-0 Clearance:** `#8296` and `#8297` returned `VERDICT: CLEAR` (`0` targets, `0` PRs, `0` issues, `OPEN_CHALLENGE`); `#8300` returned `OPEN_CHALLENGE` with `0` targets, `0` issues, and `1` unrelated false-positive numeric PR (`#2780 kopp1920no480`, catalogue `#6863`). All three are listed under *Non décryptées* in Didier Müller's *Le Figaro* index (`targets_tree = 1,604`).  
 **Primary Source Repository:** Bibliothèque nationale de France (BnF Gallica), *Le Figaro* (Paris), *Correspondances personnelles*, 1882, as cropped and indexed by Didier Müller (`apprendre-en-ligne.net/crypto/Figaro/1882/`).
 
 ---
@@ -68,7 +68,7 @@ A **100% blind, unconstrained 1-to-1 monoalphabetic simulated-annealing solver**
 | **Exact Occurrences (`N=153`)** | 14 | 3 | 2 | 7 | 31 | 3 | 1 | 2 | 18 | 1 | 2 | 9 | 6 | 6 | 5 | 2 | 12 | 8 | 14 | 7 |
 
 - **Transparent `k → v` vs `k → b` Accounting:** Cipher symbol `k` occurs only `3` times across all 153 characters (`klqdhc`, `klqdh`, `khcbph`). Under the purely character-level 4-gram Gutenberg LM (which uses zero lexicon), `k → v` (`-0.81461`) marginally edges out `k → b` (`-0.82213`, `Δ = -0.00752`) because `_va`/`_ve` prefixes outnumber `_ba`/`_be` in literary prose, yielding three French non-words (`vaiser`, `vaise`, `verthe`). Lexically in French, `k → b` is uniquely determined across all three occurrences: **`baiser`** (kiss), **`baise`** (kiss), and the 19th-century French given name **`Berthe`** (*ma Berthe chérie*). All statistical gates (`Z = +16.807`, Gate 2 `+6.028`/`+5.872`, Gate 3 `+18.162`) are computed strictly on the unedited blind solver without overriding `k`.
-- **Unattested Plaintext Letters:** `k, v, w, x, y, z` do not occur in the three 1882 notices. (Note: the catalogue mentions an uncatalogued 12 October 1881 clipping headed *Berami* containing `lquh` and `nphcqh` — *aime* and *chérie* — confirming the same key was likely already in use in October 1881, though *Berami* is not in the Cyphersolver catalogue and no prior solution exists anywhere in the literature or repository.)
+- **Unattested Plaintext Letters:** `k, v, w, x, y, z` do not occur in the three 1882 notices. (Note: the catalogue also notes earlier 1881 notices using the same key — including an October 1881 clipping headed *Berami* containing `lquh` and `nphcqh`, *aime* and *chérie* — which Daniel Navarro Leiva included in his 7 December 2026 `1881-1882 Berthe family` decipherment alongside Reinhard's November 2026 reading.)
 
 ---
 

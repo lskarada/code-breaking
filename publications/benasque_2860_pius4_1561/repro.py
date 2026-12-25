@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Standalone stdlib-Python 3.9+ deterministic reproduction & verification script for:
-1561 Pope Pius IV Secret Papal Brief to King Philip II on Navarre
-Archive Witness: ES/FHB - CD/ALCORT/D/0055 (DARA Aragon i=764905; Cyphersolver #2860)
+Spanish Enciphered Copy ('copia del breve') of Pope Pius IV's 17 July 1561 Papal Brief
+('Ad futuram rei memoriam') on Navarre
+Archive Witness: ES/FHB - CD/ALCORT/D/0055 (DARA Aragon i=764905; PDF https://opacaraimagenes.aragon.es/ba/c9/FHB_CD_ALCORT_D_0055.pdf; Cyphersolver #2860)
 
 Runs standalone from inside this publication directory or Zenodo archive.
 Pass --pdf <path> to also verify the external DARA Aragon PDF SHA-256.

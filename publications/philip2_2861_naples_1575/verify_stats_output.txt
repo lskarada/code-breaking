@@ -2,8 +2,8 @@
 Archive Reference     : ES/FHB - CD/ALCORT/D/0056 (DARA i=764906)
 External DARA PDF     : VERIFIED (1903106 bytes | sha256=05cb0f906708182483efb94682574142efaace91ecf30dba88f7b750878afe5f)
 transcript_v3_final   : sha256=f54c01141bd8dd5692c915bbc14f5732421de9d57c804ea2014dfb66a2835778
-key_table_2861.json   : sha256=3e4cd6e178b05bfdcf227aa8d33259ab158708e82c5653acc2beac8640da5bf2
-decoded_2861.json     : sha256=f5d18b9b6f96a34f2c428f245c80ebab042fbacba2cc83a6b0c9efa80e6ed061
+key_table_2861.json   : sha256=f3c43133a8d2515a9242b612df160170f91f5501cab04779a3201f138fc6eb64
+decoded_2861.json     : sha256=fcd5f9b925119e754cfd96d101c99cdc41e661b5fa59d9d8aa797cd465b67cf9
 
 --- LIVE GATE-0 RECEIPT ---
 Checked UTC           : 2026-12-20T04:14:41Z | targets_tree=1571 | targets_matches=[] | page=CLAIMED_ON_PAGE

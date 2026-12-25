@@ -2,7 +2,7 @@
   "target_id": "2861",
   "slug": "philip2_2861",
   "archive_ref": "ES/FHB - CD/ALCORT/D/0056 (Fundación Hospital de Benasque — Fondo Colección Documental / Fundación Alcort, DARA i=764906, Valle de Benasque, Huesca, Aragón, Spain; letter dated Naples, 14 April 1575)",
-  "cipher_family": "Philip II Cifra General (Devos Cg. 4-10, 1567-1575): 2-Axis Consonant-Vowel + Liquid-Cluster Syllabary with Reverse-VN/PR Bases & Nomenclators",
+  "cipher_family": "Two-axis Spanish consonant-vowel + liquid-cluster (CrV/ClV) syllabary with reverse VN/PR/ES bases and nomenclator codes (reconstructed from the ciphertext alone; earlier unverified Devos Cg. / Cifra General attribution dropped)",
   "axis1_vowel_modifiers": {
     "'": "A",
     "+": "E",
@@ -135,8 +135,8 @@
     "45": "[NOM:45]"
   },
   "nomenclator_contextual_notes": {
-    "97 h m u": "Appears in L02: 'que en esta [97] y [m u] se proveen' — likely two-glyph nomenclator pair such as 'ciudad y reyno' (or 'plaza y reyno'). Marked explicitly as unrecovered external nomenclator codes.",
-    "45": "Appears in L03: 'para la [45]' — likely two-digit nomenclator such as 'armada' or 'flota' or 'liga'. Marked explicitly as unrecovered external nomenclator code.",
-    "up": "Confirmed 4x in L01 ('digo a V.M.'), L04 ('hazienda de V.M.'), L07 ('cuestan a V.M.'), L10 ('Suplico a V.M.') — royal title nomenclator 'V.M.' (Vuestra Magestad), matching clear Spanish closing 'V. M.d'."
+    "97 h m u": "Appears in struck L02: 'que en esta [97] y [m u] se proveen' — likely two-glyph nomenclator pair such as 'ciudad y reyno' (or 'plaza y reyno'). Marked explicitly as unrecovered external nomenclator codes; the 27-line syllable-spaced Latin-letter postscript on f. 1r/1v does not repeat this clause and does not resolve them.",
+    "45": "Appears in L03: 'para la [45]' — likely two-digit nomenclator such as 'armada' or 'flota' or 'liga'. Marked explicitly as unrecovered external nomenclator code; not resolved by the Latin-letter postscript on f. 1r/1v.",
+    "up": "Confirmed 4x in L01 ('digo a V.M.'), L04 ('hazienda de V.M.'), L07 ('cuestan a V.M.'), L10 ('Suplico a V.M.') — royal title nomenclator 'V.M.' (Vuestra Magestad), matching clear Spanish closing 'V. M.d' and 'v. m.d' on f. 1v."
   }
 }

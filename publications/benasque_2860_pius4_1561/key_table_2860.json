@@ -1,7 +1,7 @@
 {
   "target": "ES/FHB - CD/ALCORT/D/0055 (#2860)",
-  "historical_identification": "Encrypted copy of the Secret Papal Brief of Pope Pius IV to King Philip II of Spain regarding the Kingdom of Navarre and Antoine de Bourbon (Duke of Vendome), dated Rome, San Marco, 17 July 1561, countersigned Antonius Floribellus Lavellinus",
-  "cipher_type": "16th-century Spanish-Papal numeric-base CV syllabary with 5 right-attached graphic vowel modifiers, 6 liquid-cluster bases, and over-crossed (+) null/cancellation marking",
+  "historical_identification": "Contemporary Spanish enciphered copy ('copia del breve') of Pope Pius IV's 17 July 1561 Papal Brief ('Ad futuram rei memoriam') regarding the Kingdom of Navarre and Antoine de Bourbon (Duke of Vendome), dated Rome, San Marco, 17 July 1561, countersigned Antonius Floribellus Lavellinus",
+  "cipher_type": "16th-century Spanish-Papal numeric-base CV syllabary with 5 right-attached graphic vowel modifiers, 11 liquid-cluster bases, and over-crossed (+) null/cancellation marking",
   "vowel_modifiers": {
     "p": {"vowel": "A", "glyph_description": "Right-attached looped descender 'p'"},
     "+": {"vowel": "E", "glyph_description": "Right-attached cross '+'"},

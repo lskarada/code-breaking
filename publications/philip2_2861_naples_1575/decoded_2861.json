@@ -3,7 +3,7 @@
   "transcript_path": "data/wave5/w2_virgin_viral_queue/t2_philip2861/transcript_v3_final.txt",
   "transcript_sha256": "f54c01141bd8dd5692c915bbc14f5732421de9d57c804ea2014dfb66a2835778",
   "key_table_path": "data/wave5/w2_virgin_viral_queue/t2_philip2861/key_table_2861.json",
-  "key_table_sha256": "3e4cd6e178b05bfdcf227aa8d33259ab158708e82c5653acc2beac8640da5bf2",
+  "key_table_sha256": "f3c43133a8d2515a9242b612df160170f91f5501cab04779a3201f138fc6eb64",
   "total_cipher_tokens": 379,
   "decoded_tokens": 375,
   "nomenclator_unresolved_tokens": 4,
