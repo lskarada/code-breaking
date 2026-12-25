@@ -79,6 +79,8 @@ Classical cryptanalysis benchmarks are notoriously vulnerable to subtle statisti
 
 ## Quickstart & Reproduction
 
+Run `uv run --offline --no-cache python -B tests/test_marignano_attribution.py` to check the Marignano edition’s credits, archive links, and four local scans offline.
+
 ```bash
 # 1. Build C++20 core release engine + ASan/UBSan binary + Liber Primus 29-rune engine + starter models
 make all

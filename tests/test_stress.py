@@ -510,8 +510,40 @@ class StressRunner:
         )
         aud_clear = audit_catalogue_entry(
             {"id": 99999, "outcome": None, "reserved": None, "vetting": {"verdict": "open"}},
-            live_check={"verdict": "CLEAR"},
+            live_check={"verdict": "CLEAR", "solve_page_200": True, "solve_page_collision": False, "solve_page_state": "OPEN_CHALLENGE"},
         )
+        from codebreaker.prior_art_gate import classify_solve_page_html
+        sp_open = classify_solve_page_html(
+            200,
+            "<title>No. 2310: Test cipher — help solve it</title><main>Hand this page to your AI agent. TASK: help read Unsolved Catalogue no. 2310 of the cyphersolver project. WHAT IS KNOWN Outcome so far: not yet attempted by the project</main>",
+            "https://cyphersolver.com/solve/2310.html",
+        )
+        sp_inprog = classify_solve_page_html(
+            200,
+            "<title>No. 2532: Test — help solve it</title><main>In progress here. targets/malen1615 is working on this cipher. TASK: help read Unsolved Catalogue no. 2532</main>",
+            "https://cyphersolver.com/solve/2532.html",
+        )
+        sp_left = classify_solve_page_html(
+            200,
+            "<title>No. 5814 has left the catalogue</title><main>Read from existing decipherment</main>",
+            "https://cyphersolver.com/solve/5814.html",
+        )
+        sp_prop = classify_solve_page_html(
+            200,
+            "<title>No. 5730: Anbie — help solve it</title><main>TASK: help read Unsolved Catalogue no. 5730 WHAT IS KNOWN A partial proposal only: Navarro Leiva</main>",
+            "https://cyphersolver.com/solve/5730.html",
+        )
+        sp_claimed = classify_solve_page_html(
+            200,
+            "<title>No. 2911: Machiavelli — help solve it</title><main>Being worked on. Someone has said they are working on this cipher. @BenHammersley, since 2026-12-17</main>",
+            "https://cyphersolver.com/solve/2911.html",
+        )
+        sp_wwi = classify_solve_page_html(
+            200,
+            "<title>No. 3117: PAAA Apr 5 — help solve it</title><main>George Lasry's Undeciphered list showed this message as unsolved when checked on 13 Dec 2026. Report a result</main>",
+            "https://cyphersolver.com/solve/3117.html",
+        )
+        sp_404 = classify_solve_page_html(404, "", "https://cyphersolver.com/solve/99999.html")
         aud_ok = (
             aud_3811["clearance"] == "ALREADY_SOLVED_IN_CORRECTION_NOTE"
             and not aud_3811["safe_for_blind_claim"]
@@ -525,6 +557,13 @@ class StressRunner:
             and not aud_print["safe_for_blind_claim"]
             and aud_clear["clearance"] == "OPEN_BLIND"
             and aud_clear["safe_for_blind_claim"]
+            and sp_open["page_state"] == "OPEN_CHALLENGE" and not sp_open["is_solved_collision"]
+            and sp_inprog["page_state"] == "IN_PROGRESS_TARGET" and sp_inprog["is_solved_collision"]
+            and sp_left["page_state"] == "LEFT_CATALOGUE_OR_SOLVED" and sp_left["is_solved_collision"]
+            and sp_prop["page_state"] == "PRIOR_PROPOSAL_OR_SOLVED" and sp_prop["is_solved_collision"]
+            and sp_claimed["page_state"] == "CLAIMED_ON_PAGE" and sp_claimed["is_solved_collision"]
+            and sp_wwi["page_state"] == "OPEN_CHALLENGE" and not sp_wwi["is_solved_collision"]
+            and sp_404["page_state"] == "NOT_FOUND" and not sp_404["is_solved_collision"]
         )
         ok_13 = em_acc >= 0.85 and anchor_ok and aud_ok
         self.record(

@@ -112,8 +112,12 @@ def audit_catalogue_entry(
             flags.append(f"LIVE_PR_MATCH: {len(live_check['pr_matches'])} PR(s)")
         if live_check.get("issue_matches"):
             flags.append(f"LIVE_ISSUE_MATCH: {len(live_check['issue_matches'])} issue(s)")
-        if live_check.get("solve_page_200"):
-            flags.append("LIVE_SOLVE_PAGE_200")
+        solve_collision = live_check.get("solve_page_collision")
+        if solve_collision is None:
+            solve_collision = live_check.get("solve_page_200")
+        if solve_collision:
+            state = live_check.get("solve_page_state") or "HTTP_200"
+            flags.append(f"LIVE_SOLVE_PAGE_COLLISION:{state}")
         if live_verdict != "CLEAR":
             if clearance == "OPEN_BLIND":
                 clearance = "BLOCKED_LIVE_PRIOR_ART" if live_verdict == "BLOCKED_PRIOR_ART" else "UNVERIFIED_OFFLINE_CACHE"
