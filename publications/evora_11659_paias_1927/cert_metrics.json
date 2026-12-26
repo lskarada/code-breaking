@@ -1,0 +1,100 @@
+{
+  "book_entries_parsed": 22704,
+  "independent_anchors_count": 763,
+  "evora_11659": {
+    "total_groups": 70,
+    "unique_groups": 61,
+    "decoded_as_sent_verbatim": 69,
+    "decoded_with_1digit_slip_23348_to_24348": 70,
+    "true_metrics": {
+      "valid_pages": 61,
+      "anchor_hits": 15,
+      "suf_ok": 14,
+      "suf_total": 14,
+      "syl_count": 0,
+      "composite": 73.0
+    },
+    "null_500": {
+      "anchor_hits": {
+        "true": 15,
+        "null_mean": 2.146,
+        "null_sd": 1.498,
+        "null_max": 15,
+        "Z": 8.58,
+        "beat": "499/500",
+        "p_emp": 0.00399
+      },
+      "suf_ok": {
+        "true": 14,
+        "null_mean": 5.166,
+        "null_sd": 1.902,
+        "null_max": 12,
+        "Z": 4.64,
+        "beat": "500/500",
+        "p_emp": 0.002
+      },
+      "composite": {
+        "true": 73.0,
+        "null_mean": 9.186,
+        "null_sd": 7.816,
+        "null_max": 67.0,
+        "Z": 8.16,
+        "beat": "500/500",
+        "p_emp": 0.002
+      }
+    },
+    "split_half": {
+      "h1_groups": 30,
+      "h2_groups": 31,
+      "h1_anchors": 9,
+      "h2_anchors": 6
+    }
+  },
+  "lm_11732": {
+    "total_groups": 18,
+    "unique_groups": 18,
+    "decoded_as_sent_verbatim": 18,
+    "true_metrics": {
+      "valid_pages": 18,
+      "anchor_hits": 6,
+      "num_hits_post_importancia": 4,
+      "syl_count": 0,
+      "composite": 34.0
+    },
+    "null_500": {
+      "anchor_hits": {
+        "true": 6,
+        "null_mean": 0.602,
+        "null_sd": 0.726,
+        "null_max": 4,
+        "Z": 7.43,
+        "beat": "500/500",
+        "p_emp": 0.002
+      },
+      "num_hits_post_importancia": {
+        "true": 4,
+        "null_mean": 0.02,
+        "null_sd": 0.14,
+        "null_max": 1,
+        "Z": 28.43,
+        "beat": "500/500",
+        "p_emp": 0.002
+      },
+      "composite": {
+        "true": 34.0,
+        "null_mean": -0.418,
+        "null_sd": 3.01,
+        "null_max": 10.0,
+        "Z": 11.44,
+        "beat": "500/500",
+        "p_emp": 0.002
+      }
+    },
+    "split_half": {
+      "h1_groups": 9,
+      "h2_groups": 9,
+      "h1_anchors": 4,
+      "h2_anchors": 2
+    }
+  }
+}

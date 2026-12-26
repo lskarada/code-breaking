@@ -1,0 +1,24 @@
+# Page and line in the Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890)
+# Rule for numeric group g (4 or 5 digits):
+#   printed_page = (g // 100) - 19
+#   line         = g % 100
+# Every entry eye-verified against the digitized 1890 print (Google Books zNuWr_gIfCoC, NYPL copy).
+group	page	line	entry	docs	note
+7936	60	36	Conveniente	169057 169059	
+3097	11	97	Amadeu	169057 169059	clear on both copies; proper name (official in Mozambique/Ultramar telegraph service)
+3419	15	19	Antecipar. Antecipação	169057 169059	
+5518	36	18	Caixa	169057 169059	refers to mutual-aid fund (Caixa de Auxílio / Associação privativa)
+19219	173	19	Publicar. Publicação	169057 169059	
+14360	124	60	Inspector	169057 169059	
+19289	173	89	Quadro	169057 169059	
+12978	110	78	Geral	169057 169059	Quadro Geral (General Staff)
+4142	22	42	Associar se. Associação	169057 169059	printed without hyphen ("Associar se. Associação.")
+10439	85	39	Empregado	169057 169059	
+17513	156	13	Organisação	169057 169059	
+19217	173	17	Publicado	169057 169059	
+20791	188	91	Segunda-feira	169057 169059	19 Jan 1917 was a Friday; next Monday was 22 Jan 1917
+10792	88	92	Entrar	169057 169059	
+6341	44	41	Cento	169057 169059	100
+21028	191	28	Setenta e sete	169057 169059	77 -> 177 escudos
+11101	92	01	Escudo	169057 169059	Portuguese currency (177$74)
+21025	191	25	Setenta e quatro	169057 169059	74 centavos

@@ -1,0 +1,68 @@
+# Page and line in the Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890)
+# Rule for 5-digit group d1 d2 d3 d4 d5:
+#   label = int(d2 + d3 + d4), line = int(d5 + d1)
+#   if label <= 405: printed_page = label - 287     (pages 1..118 -> labels 288..405, ascending)
+#   if label >= 406: printed_page = 644 - label     (pages 119..238 -> labels 525..406, descending)
+# Every entry eye-verified against the digitized 1890 print (Google Books zNuWr_gIfCoC, NYPL copy).
+group	page	line	entry	docs	note
+03799	92	90	Espalhar	98876	followed by clear "am se" (espalharam-se)
+03850	98	00	Excellentissimo	98876	occurs 3x
+04636	181	60	Repugnante	98876	
+04837	161	70	Penhorado	98876	
+04938	151	80	Noticia	98876	
+12923	5	31	Admiradôr	98876	followed by clear "a" (admiradora)
+13184	31	41	Boato	98876	
+13783	91	31	Esclarecimento	98876	
+13816	94	61	Esta	98876	occurs 2x
+14051	118	11	Illeso	98876	
+14428	202	81	Tranquillidade	98876	
+14785	166	51	População	98876	
+15145	130	51	Justificar	98876	
+23107	23	72	Attentado	98876	occurs 3x
+23348	47	82	Cincoenta e cinco	98876	1-digit slip as sent; 24348 -> p. 210, line 82 "Vida" ("contra [a vida do] Excellentissimo Presidente da Republica")
+23533	66	32	Dar	98876	followed by clear "me" (dar-me)
+23665	79	52	Disparado	98876	
+24614	183	42	Revoltante	98876	
+24652	179	22	Reduzido	98876	
+32949	7	93	Agradeço muito	98876	
+33032	16	23	Apesar de	98876	
+33344	47	43	Cidade	98876	
+34005	113	53	Guarnição	98876	
+34452	199	23	Tenente	98876	
+34542	190	23	Fui	98876	
+34614	183	43	Revoltar. Revolta	98876	
+34901	154	13	Official	98876	followed by clear "es" (officiaes)
+43893	102	34	Favòr	98876	printed "Favòr." (modern "favor")
+44658	179	84	Região	98876	
+44755	169	54	Presidente da republica	98876	occurs 3x
+45067	138	74	Madrugada	98876	
+53036	16	65	Após	98876	
+53683	81	35	Dois	98876	
+53808	93	85	Espirito	98876	followed by clear "s" (espiritos)
+53901	103	15	Felicidade	98876	
+54793	165	35	Poder	98876	
+54970	147	05	Moraes	98876	Tenente Alfredo de Morais Sarmento
+63386	51	66	Comboio	98876	
+63445	57	56	Conhecido	98876	followed by clear "a" (conhecida; or preposition "a muito reduzido")
+63466	59	66	Contra	98876	
+63755	88	56	Entendo	98876	followed by clear "a" (entenda)
+63849	97	96	Sua excellencia	98876	occurs 2x
+63901	103	16	Felicitação	98876	followed by clear "oes" (felicitações)
+64520	192	06	Sincero	98876	occurs 2x, followed by "as" (sinceras) and "a" (sincera)
+64924	152	46	Numero	98876	
+64968	148	86	Nada	98876	
+73725	85	57	Emquanto	98876	
+73850	98	07	Excepcional	98876	followed by clear "es" (excepcionaes)
+74582	186	27	Sahir	98876	
+74719	173	97	Qualidade	98876	followed by clear "s" (qualidades)
+75213	123	37	Informado	98876	
+83045	17	58	Apresentar. Apresentação	98876	
+83331	46	18	Chegada	98876	
+83993	112	38	Grande	98876	
+84430	201	08	Tiro	98876	followed by clear "s" (tiros)
+84440	200	08	Terrorista	98876	followed by clear "s" (terroristas)
+84575	187	58	Sarmento	98876	Tenente Alfredo de Morais Sarmento
+85218	123	88	Injustificavel	98876	
+93391	52	19	Commandante	98876	
+93904	103	49	Ferir. Ferimento	98876	followed by clear "am" (feriram)
+94460	198	09	Tarde	98876	

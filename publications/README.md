@@ -19,6 +19,13 @@ The Naples letter is unsigned. The Duke of Sessa is the likely author. The Mantu
 
 **Historical priority remains unverified.** Each of these four folders preserves its original 20 December receipt with the decision `BLOCKED_PRIOR_ART`. The later credit decisions establish attribution. They do not change those receipts.
 
+### Portuguese 1890 codebook editions (submitted 26 December 2026; live Gate 0 `CLEAR`)
+
+| Edition | Coverage as sent | Source record | Codebook |
+| --- | --- | --- | --- |
+| [Civil Governor of Évora to the Minister of the Interior, 12 August 1927 (#11659)](evora_11659_paias_1927/) | 69 of 70 groups (98.6%; 70/70 with 1-digit slip `23348→24348` *Vida*) | [PT/MPR/AOC/CX081/007 (Record 98876)](https://www.arquivo.museu.presidencia.pt/viewer?id=98876&recordType=Description) | *Diccionario Cryptographico* (Lisbon, 1890), folded pagination |
+| [Lourenço Marques Telegraph Service to Lisbon, 18 January 1917 (#11732)](lm_11732_mocambique_1917/) | 18 of 18 groups (100.0%) across both witnesses | [PT/MPR/AAJA/CX235/0110 (Record 169057)](https://www.arquivo.museu.presidencia.pt/viewer?id=169057&recordType=Description) · [0112 (169059)](https://www.arquivo.museu.presidencia.pt/viewer?id=169059&recordType=Description) | *Diccionario Cryptographico* (Lisbon, 1890), `page = g // 100 - 19` |
+
 ## Independent checks
 
 - [Le Figaro, Berthe series, 1882](figaro_s5_berthe_1882/) · Three notices and a correction to catalogue #8296. Earlier readings by Reinhard and Daniel Navarro Leiva. [Credit record #2949](https://github.com/dbourdeau/cyphersolver/issues/2949).

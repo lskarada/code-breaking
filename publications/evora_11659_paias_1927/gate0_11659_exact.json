@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": "2026-12-26T18:02:26Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "11659",
+  "keywords": [
+    "98876",
+    "03850",
+    "44755"
+  ],
+  "verdict": "CLEAR",
+  "safe_for_first_ever_claim": true,
+  "targets_tree_sha": "9b00c15d4a4e5c256c7cf79360121067d427e99d",
+  "targets_tree_count": 2403,
+  "targets_matches": [],
+  "pr_matches": [],
+  "issue_matches": [],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/11659.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 11659: Civil governor of Évora to the Minister of the Interior, coded telegram of 12 August 1927 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-26T18:03:14Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "98876 03850 44755"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "98876 03850 44755 civil governor cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "98876 03850 44755 civil decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "Civil governor of Évora to the Minister of the Interior, coded telegram of 12 August 1927 98876 03850 44755"
+      }
+    ],
+    "verdict": "OPEN_CLEAR",
+    "elapsed_s": 26.79,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": []
+  },
+  "catalogue_audit": {
+    "id": 11659,
+    "title": "Civil governor of Évora to the Minister of the Interior, coded telegram of 12 August 1927",
+    "clearance": "OPEN_BLIND",
+    "safe_for_blind_claim": true,
+    "flags": []
+  },
+  "errors": []
+}
