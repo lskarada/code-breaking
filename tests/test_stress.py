@@ -544,6 +544,19 @@ class StressRunner:
             "https://cyphersolver.com/solve/3117.html",
         )
         sp_404 = classify_solve_page_html(404, "", "https://cyphersolver.com/solve/99999.html")
+        sp_prop_ext = classify_solve_page_html(
+            200,
+            "<title>No. 8424: MI — help solve it</title><main>TASK: help read Unsolved Catalogue no. 8424 WHAT IS KNOWN A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers)</main>",
+            "https://cyphersolver.com/solve/8424.html",
+        )
+        aud_8424 = audit_catalogue_entry(
+            {"id": 8424, "outcome": None, "known": "A proposed reading: Navarro Leiva (Dani-Navarr0/Ciphers)"},
+            live_check={"verdict": "CLEAR", "solve_page_collision": False, "solve_page_state": "OPEN_CHALLENGE"},
+        )
+        aud_11855 = audit_catalogue_entry(
+            {"id": 11855, "outcome": "read elsewhere: Hungarian hymn verses, not a cipher"},
+            live_check={"verdict": "CLEAR", "solve_page_collision": False, "solve_page_state": "OPEN_CHALLENGE"},
+        )
         aud_ok = (
             aud_3811["clearance"] == "ALREADY_SOLVED_IN_CORRECTION_NOTE"
             and not aud_3811["safe_for_blind_claim"]
@@ -557,10 +570,13 @@ class StressRunner:
             and not aud_print["safe_for_blind_claim"]
             and aud_clear["clearance"] == "OPEN_BLIND"
             and aud_clear["safe_for_blind_claim"]
+            and aud_8424["clearance"] == "ALREADY_PUBLISHED" and not aud_8424["safe_for_blind_claim"]
+            and aud_11855["clearance"] == "ALREADY_SOLVED_ELSEWHERE" and not aud_11855["safe_for_blind_claim"]
             and sp_open["page_state"] == "OPEN_CHALLENGE" and not sp_open["is_solved_collision"]
             and sp_inprog["page_state"] == "IN_PROGRESS_TARGET" and sp_inprog["is_solved_collision"]
             and sp_left["page_state"] == "LEFT_CATALOGUE_OR_SOLVED" and sp_left["is_solved_collision"]
             and sp_prop["page_state"] == "PRIOR_PROPOSAL_OR_SOLVED" and sp_prop["is_solved_collision"]
+            and sp_prop_ext["page_state"] == "PRIOR_PROPOSAL_OR_SOLVED" and sp_prop_ext["is_solved_collision"]
             and sp_claimed["page_state"] == "CLAIMED_ON_PAGE" and sp_claimed["is_solved_collision"]
             and sp_wwi["page_state"] == "OPEN_CHALLENGE" and not sp_wwi["is_solved_collision"]
             and sp_404["page_state"] == "NOT_FOUND" and not sp_404["is_solved_collision"]

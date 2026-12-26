@@ -6,6 +6,7 @@ import io
 import json
 import os
 import sys
+import tempfile
 import unittest
 import urllib.error
 import urllib.parse
@@ -292,6 +293,85 @@ class TestCodeBreakerLitScoopAndStageA2(unittest.TestCase):
         self.assertNotIn("m1_results.json", prompt)
         self.assertNotIn("asan_ok.txt", prompt)
         self.assertGreater(pkt["invariants"]["N"], 0)
+
+    def test_gate0_catches_external_repo_proposals_read_elsewhere_and_refreshes_catalogue(self) -> None:
+        from codebreaker.campaign import audit_catalogue_entry
+
+        # 1. #8424-style external GitHub proposed reading in `known` + `open`
+        aud_8424 = audit_catalogue_entry(
+            {
+                "id": 8424,
+                "title": "Le Figaro MI 1893-09-29",
+                "open": "The gaps and uncertain expansions of the proposal; the notice stays open.",
+                "outcome": None,
+                "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f)",
+            },
+            live_check={"verdict": "CLEAR", "solve_page_collision": False, "solve_page_state": "OPEN_CHALLENGE"},
+        )
+        self.assertFalse(aud_8424["safe_for_blind_claim"])
+        self.assertEqual(aud_8424["clearance"], "ALREADY_PUBLISHED")
+
+        # 2. #11855-style "read elsewhere: ... not a cipher" in `outcome`
+        aud_11855 = audit_catalogue_entry(
+            {
+                "id": 11855,
+                "title": "Duke August 1592 commonplace book",
+                "outcome": "read elsewhere: Hungarian hymn verses in Szekely script, not a cipher",
+            },
+            live_check={"verdict": "CLEAR", "solve_page_collision": False, "solve_page_state": "OPEN_CHALLENGE"},
+        )
+        self.assertFalse(aud_11855["safe_for_blind_claim"])
+        self.assertEqual(aud_11855["clearance"], "ALREADY_SOLVED_ELSEWHERE")
+
+        # 3. Truly open #4375-style entry ("No complete decipherment located") MUST stay CLEAR
+        aud_4375 = audit_catalogue_entry(
+            {
+                "id": 4375,
+                "title": "Rodrigo del Castillo to Emperor Charles V, 12 May 1527",
+                "open": None,
+                "outcome": None,
+                "status": "Original ciphertext survives. No complete decipherment located.",
+                "vetting": {"verdict": "open"},
+            },
+            live_check={"verdict": "CLEAR", "solve_page_collision": False, "solve_page_state": "OPEN_CHALLENGE"},
+        )
+        self.assertTrue(aud_4375["safe_for_blind_claim"])
+        self.assertEqual(aud_4375["clearance"], "OPEN_BLIND")
+
+        # 4. Solve page HTML classifier catches "A proposed reading" and external GitHub solver links
+        sp_prop_read = pag.classify_solve_page_html(
+            200,
+            "<title>No. 8424: MI — help solve it</title>"
+            "<main>TASK: help read Unsolved Catalogue no. 8424 WHAT IS KNOWN "
+            "A proposed reading, not checked here: Navarro Leiva (github.com/Dani-Navarr0/Ciphers)</main>",
+            "https://cyphersolver.com/solve/8424.html",
+        )
+        self.assertEqual(sp_prop_read["page_state"], "PRIOR_PROPOSAL_OR_SOLVED")
+        self.assertTrue(sp_prop_read["is_solved_collision"])
+
+        sp_reinhard = pag.classify_solve_page_html(
+            200,
+            "<title>No. 8296: 5 — help solve it</title>"
+            "<main>TASK: help read Unsolved Catalogue no. 8296 WHAT IS KNOWN "
+            "aureleindicia/figaro-cryptogrammes</main>",
+            "https://cyphersolver.com/solve/8296.html",
+        )
+        self.assertEqual(sp_reinhard["page_state"], "PRIOR_PROPOSAL_OR_SOLVED")
+        self.assertTrue(sp_reinhard["is_solved_collision"])
+
+        # 5. refresh_live_catalogue skips fresh cache and atomically writes when stale
+        with tempfile.TemporaryDirectory() as td:
+            cat_file = Path(td) / "catalogue.json"
+            payload = json.dumps({"entries": [{"id": i} for i in range(1005)]}).encode("utf-8")
+            fake_proc = mock.Mock(returncode=0, stdout=payload, stderr=b"")
+            with mock.patch.object(pag.subprocess, "run", return_value=fake_proc):
+                r1 = pag.refresh_live_catalogue(cat_file, max_age_s=3600)
+                self.assertTrue(r1["refreshed"])
+                self.assertEqual(r1["entries"], 1005)
+                # Second call immediately sees fresh cache and skips download
+                r2 = pag.refresh_live_catalogue(cat_file, max_age_s=3600)
+                self.assertFalse(r2["refreshed"])
+                self.assertEqual(r2["reason"], "fresh_cache")
 
 
 if __name__ == "__main__":

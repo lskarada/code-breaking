@@ -45,7 +45,10 @@ from codebreaker.lit_scoop import check_academic_literature  # noqa: E402
 
 REPO = "dbourdeau/cyphersolver"
 DEFAULT_CATALOGUE = _PYTHON_DIR.parent / "data" / "cyphersolver" / "catalogue.json"
-USER_AGENT = "codebreaker-prior-art-gate/1.0"
+CATALOGUE_RAW_URL = f"https://raw.githubusercontent.com/{REPO}/main/catalogue.json"
+CATALOGUE_MAX_AGE_S = 6 * 3600  # auto-refresh local catalogue.json if older than 6 hours
+CATALOGUE_STALE_HARD_FAIL_S = 24 * 3600
+USER_AGENT = "codebreaker-prior-art-gate/2.1"
 
 
 def _gh_api_json(endpoint: str) -> Any:
@@ -211,12 +214,39 @@ def classify_solve_page_html(status: int, html: str, url: str) -> Dict[str, Any]
             "reason": f"Page cites active project target(s): {page_targets or ['in progress']}",
         }
 
-    if "read from existing decipherment" in main_low or "a partial proposal" in main_low or "partial proposal only" in main_low:
+    _prior_phrases = (
+        "read from existing decipherment",
+        "a partial proposal",
+        "partial proposal only",
+        "a proposed reading",
+        "proposed reading",
+        "read elsewhere",
+        "already solved",
+        "already deciphered",
+        "already read",
+        "dani-navarr0",
+        "aureleindicia",
+        "navarro leiva",
+    )
+    _matched_prior = next((p for p in _prior_phrases if p in main_low), None)
+    _ext_gh_solver = re.search(
+        r"github\.com/(?!dbourdeau/cyphersolver\b)[^\s\"'<>]+",
+        main_low,
+    )
+    if _matched_prior or (
+        _ext_gh_solver
+        and any(w in main_low for w in ("what is known", "proposal", "solution", "solved", "commit", "decipher"))
+    ):
+        why = (
+            f"Page records prior proposal/solution cue ({_matched_prior})"
+            if _matched_prior
+            else f"Page links external GitHub solver repo ({_ext_gh_solver.group(0)[:80]})"
+        )
         return {
             **base,
             "page_state": "PRIOR_PROPOSAL_OR_SOLVED",
             "is_solved_collision": True,
-            "reason": "Page records existing decipherment or partial proposal",
+            "reason": why,
         }
 
     outcome_m = re.search(r"outcome so far:\s*([^\n.]{1,120})", main_low)
@@ -308,8 +338,77 @@ def check_solve_page(catalogue_id: Optional[str]) -> Dict[str, Any]:
         raise RuntimeError(f"Network error checking {url} (curl: {curl_err}; urllib: {exc})") from exc
 
 
-def load_catalogue_entry(catalogue_id: Optional[str], catalogue_path: Path) -> Optional[Dict[str, Any]]:
-    if not catalogue_id or not catalogue_path.exists():
+def refresh_live_catalogue(
+    catalogue_path: Path = DEFAULT_CATALOGUE,
+    *,
+    max_age_s: float = CATALOGUE_MAX_AGE_S,
+    force: bool = False,
+    url: str = CATALOGUE_RAW_URL,
+) -> Dict[str, Any]:
+    """Download fresh live catalogue.json from dbourdeau/cyphersolver when missing or stale."""
+    now = time.time()
+    age_s: Optional[float] = None
+    if catalogue_path.exists():
+        age_s = max(0.0, now - catalogue_path.stat().st_mtime)
+        if not force and age_s < max_age_s:
+            return {"refreshed": False, "reason": "fresh_cache", "age_s": round(age_s, 1), "path": str(catalogue_path)}
+
+    raw_bytes: Optional[bytes] = None
+    curl_err = ""
+    try:
+        proc = subprocess.run(
+            ["curl", "-sS", "-L", "--fail", "--max-time", "30", "-A", USER_AGENT, url],
+            capture_output=True,
+            timeout=35,
+            check=False,
+        )
+        if proc.returncode == 0 and len(proc.stdout) > 1_000:
+            raw_bytes = proc.stdout
+        else:
+            curl_err = (proc.stderr.decode("utf-8", errors="replace") or f"exit {proc.returncode}").strip()
+    except FileNotFoundError:
+        curl_err = "curl not found"
+
+    if raw_bytes is None:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT}, method="GET")
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw_bytes = resp.read()
+        except Exception as exc:
+            raise RuntimeError(f"Failed refreshing live catalogue.json from {url} (curl: {curl_err}; urllib: {exc})") from exc
+
+    parsed = json.loads(raw_bytes.decode("utf-8"))
+    rows = parsed if isinstance(parsed, list) else parsed.get("entries", parsed.get("rows", []))
+    if not isinstance(rows, list) or len(rows) < 1000:
+        raise RuntimeError(f"Refreshed catalogue payload invalid (entries={len(rows) if isinstance(rows, list) else 'bad'})")
+
+    catalogue_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = catalogue_path.with_suffix(".json.tmp")
+    tmp_path.write_bytes(raw_bytes)
+    tmp_path.replace(catalogue_path)
+    return {"refreshed": True, "reason": "downloaded", "entries": len(rows), "path": str(catalogue_path)}
+
+
+def load_catalogue_entry(
+    catalogue_id: Optional[str],
+    catalogue_path: Path,
+    *,
+    refresh_if_stale: bool = False,
+    force_refresh: bool = False,
+) -> Optional[Dict[str, Any]]:
+    if not catalogue_id:
+        return None
+    if refresh_if_stale or force_refresh:
+        try:
+            refresh_live_catalogue(catalogue_path, force=force_refresh)
+        except Exception:
+            # Fail closed if cache is missing or older than 24h; allow slightly stale (<24h) fallback otherwise
+            if not catalogue_path.exists():
+                raise
+            age_s = max(0.0, time.time() - catalogue_path.stat().st_mtime)
+            if age_s > CATALOGUE_STALE_HARD_FAIL_S:
+                raise
+    if not catalogue_path.exists():
         return None
     raw = json.loads(catalogue_path.read_text(encoding="utf-8"))
     rows = raw if isinstance(raw, list) else raw.get("entries", raw.get("rows", []))
@@ -345,6 +444,8 @@ def run_prior_art_gate(
     include_literature: bool = True,
     lit_min_year: int = 0,
     lit_synonyms: Optional[Sequence[str]] = None,
+    refresh_catalogue: bool = False,
+    force_refresh_catalogue: bool = False,
 ) -> Dict[str, Any]:
     """Execute full fail-closed live prior-art clearance check."""
     now_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -408,8 +509,20 @@ def run_prior_art_gate(
     except Exception as exc:
         result["errors"].append(f"solve_page: {exc}")
 
-    # 5. Live academic literature scoop check (OpenAlex 4x OR + Crossref + Zenodo)
-    entry = load_catalogue_entry(catalogue_id, catalogue_path)
+    # 5. Live catalogue entry load (auto-refreshing stale cache when enabled) + academic literature scoop
+    entry: Optional[Dict[str, Any]] = None
+    try:
+        if refresh_catalogue or force_refresh_catalogue:
+            entry = load_catalogue_entry(
+                catalogue_id,
+                catalogue_path,
+                refresh_if_stale=refresh_catalogue,
+                force_refresh=force_refresh_catalogue,
+            )
+        else:
+            entry = load_catalogue_entry(catalogue_id, catalogue_path)
+    except Exception as exc:
+        result["errors"].append(f"catalogue_sync: {exc}")
     entry_title = str((entry or {}).get("title") or "").strip()
     lit_collision = False
     if include_literature:
@@ -483,6 +596,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     ap.add_argument("--id", dest="catalogue_id", default=None, help="Catalogue numeric ID (e.g. 2393)")
     ap.add_argument("--keywords", nargs="*", default=[], help="Author, archive, shelfmark, or year keywords")
     ap.add_argument("--catalogue", type=Path, default=DEFAULT_CATALOGUE, help="Path to local catalogue.json (optional)")
+    ap.add_argument("--refresh-catalogue", action="store_true", help="Force immediate download of live catalogue.json")
+    ap.add_argument("--no-refresh-catalogue", action="store_true", help="Disable 6-hour auto-refresh of local catalogue.json")
     ap.add_argument("--tree-cache", type=Path, default=None, help="Optional JSON cache path for live targets/ tree within a sweep")
     ap.add_argument("--skip-literature", action="store_true", help="Skip academic Crossref/OpenAlex/Zenodo scoop layer")
     ap.add_argument("--lit-min-year", type=int, default=0, help="Ignore academic publications earlier than this year")
@@ -508,6 +623,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         include_literature=not args.skip_literature,
         lit_min_year=args.lit_min_year,
         lit_synonyms=args.lit_synonym,
+        refresh_catalogue=(not args.no_refresh_catalogue) and (args.catalogue == DEFAULT_CATALOGUE),
+        force_refresh_catalogue=args.refresh_catalogue,
     )
 
     if args.tree_cache and cached_tree is None and res.get("targets_tree_sha") and res.get("targets_tree_count", 0) >= 100:

@@ -8,6 +8,7 @@ import html
 import json
 import math
 import random
+import re
 import struct
 import time
 from functools import lru_cache
@@ -23,6 +24,20 @@ DEFAULT_LANGS: Tuple[str, ...] = ("en", "fr", "it", "la", "de", "es")
 SUBSTITUTION_FAMILIES = {"mono", "homophonic", "syllabary"}
 VERDICT_RANK = {"CONFIRMED_CRACK": 3, "PARTIAL_SIGNAL": 2, "NO_SIGNAL": 1, "UNVERIFIED": 0}
 
+_EXT_PRIOR_ART_RE = re.compile(
+    r"("
+    r"dani-navarr0|aureleindicia|navarro\s+leiva|"
+    r"\ba\s+proposed\s+reading\b|\bproposed\s+reading\b|"
+    r"\bread\s+elsewhere\b|\balready\s+(?:solved|deciphered|read)\b|"
+    r"\bpublished\s+decipherment\b|\bdeciphered\s+in\s+print\b|"
+    r"(?<!no\s)\bcontemporary\s+decipherment\b|"
+    r"(?<!no\s)\binterlinear\s+decipherment\b|"
+    r"\btargets/[a-z0-9_.-]+|"
+    r"github\.com/(?!dbourdeau/cyphersolver\b)[^\s)\"'>]+/(?:ciphers|figaro|decrypt|solv)"
+    r")",
+    re.IGNORECASE,
+)
+
 
 def audit_catalogue_entry(
     entry: Dict[str, Any],
@@ -34,7 +49,9 @@ def audit_catalogue_entry(
     Requires a passing `live_check` receipt (from `codebreaker.prior_art_gate`)
     verifying the full live `targets/` Git tree, all PRs, all issues, and live
     solve pages. Also hard-blocks on:
-      - `reserved`, `outcome`, `known`, or disqualified `status`,
+      - `reserved`, `claimed_by`/`claim`, `target`/`targets`, `outcome`, `known`, or disqualified `status`,
+      - `open` set to False or containing a prior-proposal note,
+      - external solver repos / prior-solution notes in any metadata field (`known`, `why`, `score_note`, `status`, etc.),
       - `correction_note` showing a prior contributor already read/solved it,
       - `vetting.key_held` indicating a reconstructed key table already exists,
       - `vetting.seen.cipher` indicating clear gloss or written keyword on the leaf,
@@ -47,10 +64,39 @@ def audit_catalogue_entry(
         flags.append(f"RESERVED: {entry.get('reserved')}")
         clearance = "DO_NOT_TOUCH_RESERVED"
 
-    if entry.get("outcome"):
-        flags.append(f"OUTCOME_SET: {entry.get('outcome')}")
+    claimed_val = entry.get("claimed_by") or entry.get("claim")
+    if claimed_val:
+        flags.append(f"CLAIMED_IN_CATALOGUE: {str(claimed_val)[:140]}")
+        if clearance == "OPEN_BLIND":
+            clearance = "DO_NOT_TOUCH_RESERVED"
+
+    linked_target = entry.get("target") or entry.get("targets")
+    if linked_target:
+        flags.append(f"TARGET_LINKED_IN_CATALOGUE: {str(linked_target)[:140]}")
         if clearance == "OPEN_BLIND":
             clearance = "ALREADY_ATTEMPTED"
+
+    outcome_txt = str(entry.get("outcome") or "").strip()
+    if outcome_txt:
+        flags.append(f"OUTCOME_SET: {outcome_txt[:180]}")
+        if clearance == "OPEN_BLIND":
+            low_out = outcome_txt.lower()
+            if any(w in low_out for w in ("read elsewhere", "not a cipher", "already ", "solved", "deciphered")):
+                clearance = "ALREADY_SOLVED_ELSEWHERE"
+            else:
+                clearance = "ALREADY_ATTEMPTED"
+
+    open_val = entry.get("open")
+    if open_val is False:
+        flags.append("OPEN_FALSE")
+        if clearance == "OPEN_BLIND":
+            clearance = "NOT_OPEN"
+    elif isinstance(open_val, str) and open_val.strip():
+        low_open = open_val.strip().lower()
+        if any(w in low_open for w in ("proposal", "already", "solved", "deciphered", "read elsewhere")):
+            flags.append(f"OPEN_NOTE_PRIOR_PROPOSAL: {open_val.strip()[:160]}")
+            if clearance == "OPEN_BLIND":
+                clearance = "ALREADY_PUBLISHED"
 
     known_txt = str(entry.get("known") or "").strip()
     if known_txt:
@@ -63,6 +109,16 @@ def audit_catalogue_entry(
         flags.append("STATUS_DISQUALIFIED_OR_SUPERSEDED")
         if clearance == "OPEN_BLIND":
             clearance = "ALREADY_SOLVED_OR_NONCIPHER"
+
+    for fld in ("known", "why", "score_note", "status", "status_append", "folio_note", "notes", "summary"):
+        val = str(entry.get(fld) or "").strip()
+        if not val:
+            continue
+        m = _EXT_PRIOR_ART_RE.search(val)
+        if m:
+            flags.append(f"EXTERNAL_PRIOR_ART_IN_{fld.upper()}: {m.group(0)[:120]}")
+            if clearance == "OPEN_BLIND":
+                clearance = "ALREADY_PUBLISHED"
 
     corr = str(entry.get("correction_note") or "").strip()
     if corr:
