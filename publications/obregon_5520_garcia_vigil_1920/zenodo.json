@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Decipherment of General Manuel García Vigil's 9 October 1920 Telegram Marked \"Indescifrable\" to General Álvaro Obregón (UNM FAPECFT id/2768 ff. 28–29, Catalogue #5520)",
+    "title": "Manuel García Vigil to Álvaro Obregón, 9 October 1920 · Telegram (UNM FAPECFT 2768)",
     "upload_type": "publication",
     "publication_type": "preprint",
     "publication_date": "2026-12-20",
@@ -9,7 +9,7 @@
         "name": "Skarada, Lance"
       }
     ],
-    "description": "Complete cryptanalytic decipherment, diplomatic edition, and 5-Gate statistical certification of General Manuel García Vigil's 9 October 1920 cipher telegram from Ciudad Juárez to President-Elect General Álvaro Obregón, originally stamped \"Indescifrable\" by Obregón's receiving telegraph staff (UNM Digital Repositories, FAPECFT id/2768, ff. 28–29; Cyphersolver Catalogue #5520). Running an exact exhaustive search across all 26^4 = 456,976 four-row modular homophonic keys on the raw unedited 173-token transcription (retaining all 4 telegraphist errors verbatim and using zero prior witnesses), we recover the 4-row table F-G-U-P (shifts [5, 6, 20, 15], including newly attested Row 4 starting at 79=P). The recovered key shares Rows 2 (G) and 3 (U) with the May 1920 Obregón table T-G-U-Z documented in dbourdeau/cyphersolver PR #2494 (Brice Dudout with Claude), which explicitly recorded #5520 as unresolved. Certified across 1.00x matched exhaustive 500-null control (500/500, emp_p=1/501, +11.10 SD above max_null, Z=+13.8012), bidirectional zero-refit split-half LOO (Z=+7.7013 / +9.6065), 6-language blind control (Spanish beats closest distractor by +0.6785 nats/4-gram), deterministic replay, and independent visual scan verification. The decrypted Spanish dispatch reveals García Vigil pressing Obregón to fulfill a promise regarding General Gustavo Elizondo, claiming documentary proof of Elizondo's official interference in federal congressional elections in Oaxaca.",
+    "description": "Edition of the telegram on pages 28–29 of UNM FAPECFT 2768. CypherSolver credits Lance Skarada with a partial reading of catalogue #5520, covering 30 of 36 words. Historical priority remains unverified.",
     "access_right": "open",
     "license": "cc-by-4.0",
     "keywords": [
@@ -25,12 +25,12 @@
     ],
     "related_identifiers": [
       {
-        "identifier": "https://digitalrepository.unm.edu/fapecft/2768/",
+        "identifier": "https://econtent.unm.edu/digital/collection/fapecft/id/2768",
         "relation": "isDerivedFrom",
         "scheme": "url"
       },
       {
-        "identifier": "https://cyphersolver.com/solve/5520.html",
+        "identifier": "https://cyphersolver.com/garciavigil1920.html",
         "relation": "references",
         "scheme": "url"
       }

@@ -1,18 +1,15 @@
 # Decipherment of General Manuel García Vigil's Telegram Marked "Indescifrable" to General Álvaro Obregón (9 October 1920, UNM FAPECFT `id/2768` ff. 28–29, Catalogue `#5520`)
 
 - **Target:** General Manuel García Vigil → President-Elect General Álvaro Obregón, cipher telegram stamped `"Indescifrable"`, sent from Ciudad Juárez, Chihuahua, 9 October 1920 (`Núm. 754`, `Pase 687`)
-- **Primary Archive Source:** University of New Mexico Digital Repositories, Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), `https://digitalrepository.unm.edu/fapecft/2768/` (`fapecft_2768.pdf`, ff. 28–29, `7,325,855` bytes, SHA-256 `563685a5c0642303772e501b1d52370800307d043c73e01b67103b457e5703d5`)
-- **Catalogue Reference:** Cyphersolver Catalogue `#5520` (`https://cyphersolver.com/solve/5520.html`, verified `OPEN_CHALLENGE`, `page_targets: []` at `2026-12-20T12:21:35Z`)
-- **Certification Status:** **`CONFIRMED_CRACK` — 100% 5-Gate Certified** (Independent Gate-5 Arbiter `60c80658`, `0 FATAL`)
+- **Primary Archive Source:** University of New Mexico, New Mexico Digital Collections, Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), [record 2768](https://econtent.unm.edu/digital/collection/fapecft/id/2768) · [PDF, pp. 28–29](https://econtent.unm.edu/digital/api/collection/fapecft/id/2768/download#page=28) (`fapecft_2768.pdf`, ff. 28–29, `7,325,855` bytes, SHA-256 `563685a5c0642303772e501b1d52370800307d043c73e01b67103b457e5703d5`)
+- **Public credit for #5520.** CypherSolver credits Lance Skarada with a [partial reading](https://cyphersolver.com/garciavigil1920.html) on [25 December 2026](https://github.com/dbourdeau/cyphersolver/issues/2951). The filed edition counts 30 of 36 words.
 - **Recovered Cipher System:** 4-Row Modular Numeric Homophonic Substitution Table **`F-G-U-P`** (shifts `[5, 6, 20, 15]` across rows `01–26`, `27–52`, `53–78`, `79–99`)
 
 ---
 
-## 1. Prior-Art Clearance & Lineage Attribution
+## 1. Publication history and attribution
 
-A live read-only Gate-0 check (`results/wave6/preflight/prior_art_obregon_5520_verified.json`, `2026-12-20T12:21:35Z`) across the full `dbourdeau/cyphersolver` repository (`1,571` target folders, all PRs, all issues, and live solve page) verified:
-
-1. **Catalogue `#5520` is unsolved (`OPEN_CHALLENGE`):** `https://cyphersolver.com/solve/5520.html` returned HTTP `200` with `page_targets: []` (`"Open help-solve-it challenge with no project target, claim, or prior proposal"`), and `targets_matches: []`.
+1. The [20 December 2026 receipt](prior_art_obregon_5520_verified.json) records `BLOCKED_PRIOR_ART`. Historical priority remains unverified.
 2. **Direct Audit of PR `#2494` (`results/wave6/preflight/pr2494_audit.json`, audited `2026-12-20T13:27:45Z`):** The live keyword query matched merged PR `#2494` (`targets/huerta1920`, Brice Dudout with Claude, merged `2026-12-18T01:14:58Z`), which documented two May 1920 four-row tables in the Obregón papers (`T-G-U-Z` and `E-C-P`, building on `zertuche1920`, `villarreal1920`, and `pesqueira1916`). Verbatim inspection of PR `#2494`'s body and `targets/huerta1920/NOTES.md` confirms `#5520` was **not** solved:
    > `"5520 (García Vigil) is a different, unresolved system."`
    > `"- UNM 5520 (García Vigil) and the April 1920 wires 5521/5522 (UNM 5845): other systems, T-G-U-Z gives noise - blocker: no-key-material"`

@@ -24,3 +24,5 @@ __pycache__/
 !results/liber_primus/forensic_profile.json
 !results/liber_primus/state.json
 !docs/index.html
+!docs/credits.html
+!docs/credits.json

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Historical correspondence · Lance Skarada</title>
+<meta name="description" content="A dated record of historical editions, independent checks and other work credited to Lance Skarada by CypherSolver.">
+<style>
+:root{color-scheme:light dark;--paper:#faf8f2;--ink:#192f31;--quiet:#526665;--rule:#d6d8cf;--deep:#124944;--mint:#d9ebe3;--ochre:#f3e3c8;--rust:#79451c;--soft:#ecebe5;--muted:#506061}
+@media(prefers-color-scheme:dark){:root{--paper:#141d1e;--ink:#f1eee4;--quiet:#b5c2c1;--rule:#3e5151;--deep:#9cdbcc;--mint:#284a40;--ochre:#503822;--rust:#ffdaab;--soft:#2a393a;--muted:#c1d4d1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(1040px,90%);margin:0 auto;padding:24px 0 48px}
+a{color:var(--deep);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+nav,footer,.bar,.filters,.status{display:flex;align-items:center;gap:12px 21px;flex-wrap:wrap}
+nav,footer,.bar,.status{justify-content:space-between}
+nav{border-bottom:1px solid var(--rule);padding-bottom:18px;font-size:.9rem}
+nav strong{font:600 1.28rem Georgia,serif;letter-spacing:-.03em;margin-right:auto}
+nav a,.filters a,footer a{text-decoration:none}
+header{padding:clamp(26px,4vw,50px) 0 26px}
+small,.label{color:var(--quiet);font-size:.81rem}
+.label{letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;font-weight:650}
+h1,h2,p{margin:0}
+h1{font:400 clamp(2.4rem,5.6vw,4rem)/1.02 Georgia,serif;letter-spacing:-.043em;margin:10px 0 14px;text-wrap:balance}
+header p,footer p{color:var(--quiet);max-width:65ch}
+#stats{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:20px 0;margin:0;border-block:1px solid var(--rule);padding:22px 0}
+#stats[hidden]{display:none}
+#stats div{padding:0 clamp(14px,3vw,38px);border-left:1px solid var(--rule)}
+#stats div:first-child{padding-left:0;border:0}
+dt{font-size:.85rem;color:var(--quiet)}
+dd{margin:0;font:400 clamp(2.2rem,4.2vw,3rem)/1.24 Georgia,serif;color:var(--deep);font-variant-numeric:tabular-nums}
+dd span{font:400 .97rem/1.2 -apple-system,BlinkMacSystemFont,sans-serif;color:var(--quiet)}
+.status{margin:12px 0 35px;font-size:.8rem;color:var(--quiet);gap:5px}
+#health[data-warn]{color:var(--rust);font-weight:600}
+h2{font:400 1.85rem Georgia,serif;letter-spacing:-.03em}
+.bar{padding-bottom:12px}
+.filters{gap:5px}
+button{border:1px solid transparent;border-radius:2rem;padding:7px 13px;background:transparent;font:inherit;font-size:.88rem;color:var(--quiet);cursor:pointer}
+button:hover{border-color:var(--rule)}
+button[aria-pressed=true]{background:var(--deep);color:var(--paper)}
+ul{padding:0;margin:0;list-style:none}
+li a{display:grid;grid-template-columns:9.4rem minmax(0,1fr) auto;align-items:center;gap:20px;padding:16px 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+li a:hover{text-decoration:none}
+li a:hover .title{text-decoration:underline;text-underline-offset:4px}
+.title{font:400 1.2rem/1.36 Georgia,serif;overflow-wrap:anywhere}
+.tag{font-size:.79rem;line-height:1.3;background:var(--soft);color:var(--muted);padding:5px 10px;border-radius:5px;width:max-content;font-weight:600}
+.full{background:var(--mint);color:var(--deep)}
+.partial{background:var(--ochre);color:var(--rust)}
+.out{color:var(--quiet)}
+#summary{margin:8px 0 26px;font-size:.86rem;color:var(--quiet)}
+footer{border-top:1px solid var(--rule);padding-top:20px;font-size:.85rem}
+footer p{flex:1 1 35ch}
+@media(max-width:700px){
+ nav strong{width:100%}nav{gap:8px 15px}
+ #stats{grid-template-columns:1fr 1fr}#stats div:nth-child(odd){padding-left:0;border:0}
+ .status{margin-bottom:25px}
+ li a{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
+ .title{grid-column:1;grid-row:2}.out{grid-column:2;grid-row:1/3}
+ .filters{gap:2px}button{min-height:44px;padding-inline:12px}
+}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Research"><strong>Lance Skarada</strong>
+<a href="https://github.com/lskarada/code-breaking/tree/main/publications">Publications</a>
+<a href="./index.html">Marignano edition</a>
+<a href="https://cyphersolver.com/people/lskarada.html">Public profile ↗</a></nav>
+<header><div class="label">CypherSolver &nbsp; / &nbsp; Contributor record</div>
+<h1>Historical correspondence</h1>
+<p>Letters, telegrams and newspaper notices. Credits follow the public ledger.</p></header>
+<dl id="stats" hidden>
+ <div><dt>Contributor rank</dt><dd id="rank">—</dd></div>
+ <div><dt>Points</dt><dd id="points">—</dd></div>
+ <div><dt>Full readings</dt><dd id="full">—</dd></div>
+ <div><dt>Partial readings</dt><dd id="partial">—</dd></div>
+</dl>
+<div class="status"><span id="snapshot">Dated public record</span>
+<a href="https://github.com/lskarada/code-breaking/actions/workflows/credits.yml" id="health" aria-live="polite">Daily check history ↗</a></div>
+<div class="bar"><h2>Credits</h2><div class="filters" aria-label="Filter by credit type" role="group">
+<button type="button" data-view="all" aria-pressed="true">All</button>
+<button type="button" data-view="solutions" aria-pressed="false">Solutions</button>
+<button type="button" data-view="other" aria-pressed="false">Other credits</button>
+</div></div>
+<ul id="entries"></ul><p id="summary" aria-live="polite">Loading the saved record…</p>
+<noscript>Visit the <a href="https://github.com/lskarada/code-breaking#readme">text summary</a> for the current record.</noscript>
+<footer><p>Full readings meet CypherSolver’s 95% word threshold. Independent checks and reuse credits are counted separately. Attribution alone does not establish historical priority.</p>
+<a href="https://cyphersolver.com/contributors.html">Scoring and credits ↗</a></footer>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const repo = "lskarada/code-breaking";
+const roles = {full:"Full", partial:"Partial", check:"Independent check", reuse:"Reuse credit"};
+const decisions = {figaro1882berthe:2949,figaro1893mi:2950,guastalla1683:2953};
+const profile = "https://cyphersolver.com/people/lskarada.html";
+const fmt = n => n.toLocaleString("en-US");
+let record, fromMain = false, view = "all";
+function element(tag, text, style) {
+  const e = document.createElement(tag);
+  e.textContent = text;
+  if (style) e.className = style;
+  return e;
+}
+function show() {
+  if (!record) return;
+  const rows = record.entries.filter(r => view === "all" ||
+    (view === "solutions") === ["full","partial"].includes(r.role));
+  $("entries").replaceChildren();
+  for (const r of rows) {
+    const a = document.createElement("a");
+    const issue = Object.hasOwn(decisions,r.slug) && decisions[r.slug];
+    a.href = r.source === "page" ? "https://cyphersolver.com/"+r.slug+".html" :
+      issue ? "https://github.com/dbourdeau/cyphersolver/issues/"+issue : profile+"#work";
+    const arrow = element("span","↗","out");
+    arrow.setAttribute("aria-hidden","true");
+    a.append(element("span",roles[r.role],"tag "+r.role),element("span",r.title,"title"),arrow);
+    const li = document.createElement("li");
+    li.append(a);
+    $("entries").append(li);
+  }
+  $("summary").textContent = rows.length+" of "+record.entries.length+" credits shown";
+}
+for (const b of document.querySelectorAll("[data-view]")) b.onclick = () => {
+  view = b.dataset.view;
+  for (const item of document.querySelectorAll("[data-view]"))
+    item.setAttribute("aria-pressed",String(b === item));
+  show();
+};
+async function get(url) {
+  const response = await fetch(url,{credentials:"omit",cache:"no-cache",signal:AbortSignal.timeout(9500)});
+  if (!response.ok) throw Error();
+  return response.json();
+}
+async function load(url, main = false) {
+  const d = await get(url);
+  if (!/^\d{4}-\d\d-\d\d$/.test(d.updated) || ![d.rank,d.contributors,d.points].every(Number.isSafeInteger)
+      || d.rank < 1 || d.rank > d.contributors || d.points < 0 || !Array.isArray(d.entries)
+      || !d.entries.length || d.entries.some(r=>!Object.hasOwn(roles,r.role) || typeof r.title !== "string"
+          || !/^[a-zA-Z0-9_-]+$/.test(r.slug) || !["page","notes"].includes(r.source))) throw Error();
+  if (record && (d.updated < record.updated || (fromMain && !main && d.updated === record.updated))) return;
+  fromMain = main;
+  record = d;
+  $("stats").hidden = false;
+  $("rank").textContent = "#"+fmt(d.rank);
+  $("rank").append(element("span"," of "+fmt(d.contributors)));
+  $("points").textContent = fmt(d.points);
+  for (const role of ["full","partial"]) $(role).textContent = d.entries.filter(r=>r.role===role).length;
+  $("snapshot").textContent = "Snapshot updated "+d.updated+" UTC";
+  show();
+}
+async function status() {
+  const a = $("health");
+  try {
+    const runs = await get("https://api.github.com/repos/"+repo+"/actions/workflows/credits.yml/runs?branch=main&status=completed&per_page=1");
+    const r = runs.workflow_runs[0];
+    const when = new Date(r.updated_at);
+    const stale = Date.now() - when.getTime() > 48*3600000;
+    const ok = r.conclusion === "success";
+    if (stale || !ok) a.dataset.warn = "";
+    a.textContent = (!ok ? "Check failed" : stale ? "Check overdue" : "Checked")+" · "+when.toISOString().slice(0,16).replace("T"," ")+" UTC ↗";
+  } catch {
+    a.textContent = "Check time unavailable · View history ↗";
+  }
+}
+status();
+// Commits made by GITHUB_TOKEN do not rebuild branch-based Pages.
+(async () => {
+  const mirror = "https://raw.githubusercontent.com/"+repo+"/main/docs/credits.json";
+  await Promise.allSettled([load("./credits.json"),load(mirror,true)]);
+  if (!record) $("summary").textContent = "Snapshot unavailable. Use the public profile above.";
+  else if (!fromMain) $("snapshot").append(" · Saved copy");
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,7 @@
 # 1575 Viceregal Naples Cipher Letter to King Philip II (`ES/FHB - CD/ALCORT/D/0056`, Catalogue `#2861`)
 
-**Status:** 5-Gate-Verified Cipher Block Read (`375 / 379` cipher tokens = `98.94%`, `0` unmapped tokens, `4` open external nomenclator codes) + 27-Line Latin-Letter Syllable-Spaced Spanish Postscript Transcribed (PDF pp. 1–2)  
+**Public credit.** CypherSolver credits Lance Skarada with a [full reading](https://cyphersolver.com/naples1575.html) on [25 December 2026](https://github.com/dbourdeau/cyphersolver/issues/2952). The decision counts 174 of 181 words and treats the 27 lines of postscript separately.
+
 **Target:** 1575 Viceregal Naples Cipher Letter to King Philip II (`#2861`)  
 **Archive Reference:** `ES/FHB - CD/ALCORT/D/0056` — Fundación Hospital de Benasque, Fondo Colección Documental / Fundación Alcort (DARA record `i=764906`, Valle de Benasque, Huesca, Aragón, Spain)  
 **Document Date & Place:** Naples, **14 April 1575** (*"De Napoles a 14 de Abril 1575"*, clear-text closing on PDF p. 1 / f. 1r, exported locally as `folio_4.jpg`)  
@@ -9,18 +10,9 @@
 
 ---
 
-## 1. Live Gate-0 Prior-Art Receipt & Transparency Statement
+## 1. Publication history
 
-- **Fresh Live Gate-0 Receipt:** `results/wave6/preflight/prior_art_philip2_2861_clean.json`
-  - **Checked UTC:** `2026-12-20T04:14:41Z`
-  - **Repository Scanned:** `dbourdeau/cyphersolver` full Git Tree (`1,571` entries in `targets/`, tree SHA `da943c2f13`)
-  - **`targets/` Folder Matches:** `[]` (no solved or in-progress target folder exists for `#2861`)
-  - **Live Challenge Page (`https://cyphersolver.com/solve/2861.html`):** HTTP `200`, `page_state: "CLAIMED_ON_PAGE"` — reflects strictly the user's own Wave-5 soft claim (`lskarada`, issue `#2718`, posted `2026-12-18`, recorded in PR `#2761`, standing until `2027-01-01`). No other contributor claim or solution exists on the page.
-  - **Automated Gate Verdict:** `BLOCKED_PRIOR_ART` (`4` PR matches, `13` issue matches, `CLAIMED_ON_PAGE`). Exact audit of every returned match:
-    1. **User's own prior soft claims / audit threads:** Issues `#2717`–`#2724`, `#2727`, and PR `#2761` (recording `lskarada`'s own soft claim `#2718` on `2026-12-18`).
-    2. **Prior negative key-sheet test (explicitly credited):** **Brice Dudout (with Claude), issue `#779` / PR `#801`** established that the Benasque key sheet `ES/FHB - CD/ALCORT/D/0042` is an earlier c. 1547–1553 imperial cipher that does **not** decrypt `#2860`, `#2861`, `#2862`, or `#2864`. Our ciphertext-only recovery confirms that `#2861` uses a distinct two-axis Spanish syllabary/nomenclator system rather than `D/0042`.
-    3. **Unrelated false-positive keyword/number collisions:** PR `#75` / issue `#63` and PR `#2047` (unrelated 1497 and 1522 Spanish letters containing the word `"vituallas"`); issues `#2185` and `#2190` (Chinese four-digit telegraph codebook numbers containing `"2861"`).
-- **Offline Print-Check Caveat:** Live web searches across DARA Aragón (`i=764906`) and Spanish archival indexes returned only the DARA catalogue description (*"Carta cifrada dirigida al rey de España, que se completa con varias líneas en alfabeto latino"*), with no published transcription or decipherment found online. Because unindexed local Spanish archival print editions or unpublished municipal inventories cannot be ruled out solely by web search, we frame this work as a verified independent cryptanalysis and open-access edition rather than an absolute claim of zero offline prior transcription.
+The [20 December 2026 receipt](prior_art_philip2_2861_clean.json) records `BLOCKED_PRIOR_ART`. Historical priority remains unverified. The receipt includes the author’s earlier notice [#2718](https://github.com/dbourdeau/cyphersolver/issues/2718) and Brice Dudout’s work in [issue #779](https://github.com/dbourdeau/cyphersolver/issues/779) and [PR #801](https://github.com/dbourdeau/cyphersolver/pull/801). The offline print check remains outstanding.
 
 ---
 
@@ -34,12 +26,12 @@
 - **PDF Page 3 (`f. 2r`, local export `folio_2.jpg`):** Blank (paper fold, water staining, and faint ink show-through).
 - **PDF Page 4 (`f. 2v`, local export `folio_3.jpg`):** Blank except for the vertical archival/filing docket along the upper-right margin (`[...] a su M.d En Nap[ole]s 14 de abril`, with an underlined archival number above right, reading `184` or `284` [?]).
 
-### 2.2 Historical Significance & Direct Duke of Sessa Attribution
+### 2.2 Historical context and possible authorship
 Addressed to `S. C. R. M.d` (*Sacra Católica Real Magestad*, King Philip II of Spain) from Naples on **14 April 1575**, this retained bifolio draft exposes waste and suspected profiteering in Mediterranean fleet provisioning:
 
 - The cipher block reports that provisions (*vituallas*) currently procured in Naples **through the hand of the Royal Treasurer Alonso Sánchez** (*"por mano del tesorero Alonso Sanchez"* — historically *Tesorero General del Reino de Nápoles* in 1575) are **inferior in quality** to those obtainable elsewhere yet **cost Your Majesty a fourth part more** (*"la quarta parte mas"*) than what basic care and foresight would have secured.
 - Anticipating the King's objection (*"and if it be asked of me why I do not remedy this, since I am here in place of Señor Don Juan [de Austria]"*), he answers *"because I cannot, nor is it in my hands"*, and petitions Philip II to order an inquiry while truthful accounts (*relaciones verdaderas*) are prepared to substantiate his charge.
-- **Sender Attribution Grounded Directly in the f. 1v Text:** Rather than resting on an exterior docket, the attribution to **Gonzalo Fernández de Córdoba, 3rd Duke of Sessa** (Don Juan of Austria's lieutenant in Naples in spring 1575) is grounded directly in the first-person postscript on **PDF p. 2 (f. 1v, lines 4–15)**. Referring to himself in self-deprecating third person, the writer remarks: *"I warrant there will be no lack of someone who laughs that **the Duke of Sessa** should give advice on treasury matters, and will forget that we ruined/indebted men (`los perdydos`) and those of us who lack money know more about it than the well-off (`los sobrados`) who have no need of it..."* — contrasting his notorious personal debts with his clean record managing royal finances without oppressing vassals (*"pues se la acreçente syn desaforar sus vasallos"*, referring to his earlier governorship of Milan). Together with cipher L09 (*"pues estoi aqui en logar del Señor Don Juan"*), this establishes the 3rd Duke of Sessa as the author of this unsigned retained draft.
+- **Probable author.** The letter is unsigned. A first-person passage in the postscript (f. 1v, lines 4–15) suggests Gonzalo Fernández de Córdoba, 3rd Duke of Sessa. The [editorial decision](https://github.com/dbourdeau/cyphersolver/issues/2952#issuecomment-8073563456) treats this attribution as tentative.
 
 ---
 

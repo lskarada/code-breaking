@@ -1,0 +1,50 @@
+{
+  "rank": 30,
+  "contributors": 248,
+  "points": 81847,
+  "entries": [
+    {
+      "slug": "naples1575",
+      "title": "The duke of Sessa (?) to Philip II, Naples, 14 April 1575",
+      "role": "full",
+      "source": "page"
+    },
+    {
+      "slug": "pius1561",
+      "title": "Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy",
+      "role": "full",
+      "source": "page"
+    },
+    {
+      "slug": "garciavigil1920",
+      "title": "Manuel García Vigil to Álvaro Obregón, 9 October 1920",
+      "role": "partial",
+      "source": "page"
+    },
+    {
+      "slug": "mantua1685",
+      "title": "A letter on Mantua and Guastalla, about 1685",
+      "role": "partial",
+      "source": "page"
+    },
+    {
+      "slug": "figaro1882berthe",
+      "title": "Le Figaro heading-5 ('Berthe') personal notices series (1882, 3 notices: cat. 8296, 8297, 8300)",
+      "role": "check",
+      "source": "notes"
+    },
+    {
+      "slug": "figaro1893mi",
+      "title": "Le Figaro MI personal cipher notices (Sept-Oct 1893, 4 notices: cat. 6088, 6112, 8424, 6090)",
+      "role": "check",
+      "source": "notes"
+    },
+    {
+      "slug": "guastalla1683",
+      "title": "Vincenzo Gonzaga to Vespasiano Gonzaga, Guastalla, January and July 1683 (Benasque, Alcort D/0040 and D/0043): key taken from the decipherments of the time",
+      "role": "reuse",
+      "source": "notes"
+    }
+  ],
+  "updated": "2026-12-26"
+}

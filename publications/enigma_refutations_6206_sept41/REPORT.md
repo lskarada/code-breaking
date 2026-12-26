@@ -8,7 +8,7 @@
 
 ## Executive Summary
 
-Three celebrated sets of "unsolved WWII Enigma messages" fail basic machine-randomness invariants when evaluated strictly on their enciphered ciphertext fields and cross-checked against primary archival scans:
+The study covers three groups of documents attributed to wartime Enigma traffic.
 
 1. **Heinrich Himmler's 10 January 1945 "KR-Blitz" (`#6206`, Feldafing `Enigma-Himmler.jpg`):**
    - **Strict Ciphertext-Only Discipline:** Under authentic Wehrmacht Enigma procedure ($H_0$), the 3-letter Grundstellung (`HIQ`) and 5-letter Kenngruppe (`HITLU`) are unenciphered operator fields prone to alphabetical *cillies* and are **strictly excluded** from our primary Enigma null test (matching the same field discipline applied in Study 2).

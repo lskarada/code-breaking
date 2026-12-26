@@ -1,4 +1,29 @@
-# CodeBreaker v2 (`code-breaking`)
+# CodeBreaker · Historical correspondence
+
+**Lance Skarada** · [Credit dashboard](https://lskarada.github.io/code-breaking/credits.html) · [Publication index](publications/README.md) · [CypherSolver profile](https://cyphersolver.com/people/lskarada.html)
+
+<!-- credit-record:start -->
+
+**#30 of 248** on CypherSolver · **81,847 points** · Snapshot 2026-12-26 UTC
+
+**2 full** · **2 partial** · 2 independent checks · 1 reuse credit
+
+| Historical record | Credit |
+| --- | --- |
+| [The duke of Sessa (?) to Philip II, Naples, 14 April 1575](https://cyphersolver.com/naples1575.html) | Full |
+| [Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy](https://cyphersolver.com/pius1561.html) | Full |
+| [Manuel García Vigil to Álvaro Obregón, 9 October 1920](https://cyphersolver.com/garciavigil1920.html) | Partial |
+| [A letter on Mantua and Guastalla, about 1685](https://cyphersolver.com/mantua1685.html) | Partial |
+
+<!-- credit-record:end -->
+
+[![Daily credit check](https://github.com/lskarada/code-breaking/actions/workflows/credits.yml/badge.svg)](https://github.com/lskarada/code-breaking/actions/workflows/credits.yml)
+
+The dashboard tracks public attribution. The [publication index](publications/README.md) distinguishes the archive editions, independent checks and research study. A credited reading does not establish historical priority.
+
+## CodeBreaker v2 · Recorded benchmarks
+
+The following figures describe earlier runs. The daily credit check only verifies the public record.
 
 Zero-dependency **C++20 parallel-tempering cryptanalysis engine** (**42.15M evals/s** on Apple Silicon, `max_err = 6.8e-13`, ASan/UBSan clean, **26/26 stress suite passing with 0% false positives**) + stdlib-only **Python anti-hallucination verification harness** for historical ciphers (Renaissance homophonic, CV-syllabaries, nomenclators with nulls/codewords, Vigenère/Beaufort/Della Porta/Autokey polyalphabetic, columnar transposition, Playfair, WWII *Doppelkasten*, compound super-encipherments, and 29-rune *Gematria Primus*).
 

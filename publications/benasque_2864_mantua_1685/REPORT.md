@@ -1,8 +1,9 @@
 # Cryptanalytic Edition & Decipherment Report: Secret Italian Intelligence Dispatch on Mantua, Guastalla, Milan, and Saxony (c. 1685–1689)
 
 **Archive Shelfmark:** Fundación Hospital de Benasque, Fundación Alcort, `ES/FHB - CD/ALCORT/D/0086` (*Documentos cifrados*, DARA Aragón item `i=764907`)  
-**Catalogue ID:** Cyphersolver Unsolved Catalogue `#2864` (Class B, Priority 4.0)  
-**Certification Status:** **100% 5-Gate Verified `CONFIRMED_CRACK`** (Independent Gate-5 Arbiter `cf5f39b1`: `0 FATAL` flaws)  
+
+**Public credit for #2864.** CypherSolver credits Lance Skarada with a [partial reading](https://cyphersolver.com/mantua1685.html) on [25 December 2026](https://github.com/dbourdeau/cyphersolver/issues/2953). The filed edition counts 294 of 320 words and credits Brice Dudout for additional readings.
+
 **Date of Decipherment:** 2026-12-20 UTC (Wave 6 Autonomous CodeBreaker v2 Campaign)
 
 ---
@@ -28,13 +29,9 @@ The proven syllabary/alphabet and particles (`837 / 861 = 97.21%` of all numeric
 
 ---
 
-## 2. Prior-Art & Novelty Clearance (Gate 0 Receipt)
+## 2. Publication history
 
-- **Receipt:** `results/wave6/preflight/prior_art_benasque_2864_exact.json` (checked `2026-12-20T09:28:40Z`).
-- **Live GitHub `dbourdeau/cyphersolver` Tree:** `1,571` folders (`da943c2f13`), `targets_matches = []` (**zero** existing target directory).
-- **Live Challenge Page:** `https://cyphersolver.com/solve/2864.html` — `page_state = "OPEN_CHALLENGE"`, stating *"Outcome so far: not yet attempted by the project"* and *"Scored from the DARA record and the thumbnail (15 Nov 2026, wave 9); the PDF viewer did not load a larger image."*
-- **Transparent Note on Fail-Closed Receipt Verdict:** The raw script output sets `verdict = "BLOCKED_PRIOR_ART"` solely because the numeric ID `2864` appears in **closed Issue `#779` / PR `#801`**, which explicitly recorded a **negative exclusion** (*"Benasque ALCORT D/0042 key sheet is a c. 1547-1553 imperial cipher; it does not fit catalogue 2860, 2861, 2862 or 2864"*). No solution, transcription, or key for `#2864` exists in `dbourdeau/cyphersolver` or on the live web (verified via targeted web search).
-- **Offline Archive Caveat:** As with all archival ciphers, a contemporary clear copy or secretary's decipherment could survive unindexed in Italian or Spanish state archives (e.g., Archivio di Stato di Milano, Mantova, or Simancas). We also note the `cyphersolver` `COVERAGE.md` pointer for inspecting sibling catalogue `#2862` pairs in future work.
+The [20 December 2026 receipt](prior_art_benasque_2864_exact.json) records `BLOCKED_PRIOR_ART`. Historical priority remains unverified. The record includes Brice Dudout’s earlier work in [issue #779](https://github.com/dbourdeau/cyphersolver/issues/779) and [PR #801](https://github.com/dbourdeau/cyphersolver/pull/801). Other contemporary copies may survive in archives.
 
 ---
 

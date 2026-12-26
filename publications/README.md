@@ -1,20 +1,33 @@
-# Verified Historical Cipher Editions & Decipherments
+# Historical editions and studies
 
-Each subdirectory below is a **self-contained, deterministically reproducible publication bundle** containing the full diplomatic edition (`REPORT.md`), recovered key table, raw transcription, Gate 1–4 statistical proof JSONs (including all `n = 500` matched-parity shuffled null arrays), live Gate-0 prior-art receipts, Zenodo metadata (`zenodo.json`), and a zero-dependency Python 3.9+ verification script (`repro.py`).
+[Lance Skarada’s current credits](https://lskarada.github.io/code-breaking/credits.html) · [CypherSolver profile](https://cyphersolver.com/people/lskarada.html) · [Update history](https://github.com/lskarada/code-breaking/actions/workflows/credits.yml)
 
-Primary archival PDFs/images remain hosted by their respective archives (DARA Aragón / Fundación Hospital de Benasque, UNM Digital Repositories / FAPECFT, BnF Gallica / Didier Müller's *Le Figaro* index, and Bundesarchiv / BGAC) and are linked by official URL and verified SHA-256 hash rather than redistributed.
+This index records the editorial decisions for the editions held here. The dashboard and repository homepage track subsequent changes to the public profile. The dates below refer to the historical documents.
 
-| Tag | Historical Target | Archive Witness | Cipher Family / Study Type | Gate-1 / MC Proof | Standalone Replay |
-|---|---|---|---|---|---|
-| `v2026.12.20-philip2-2861` | **1575 Viceregal Naples Letter to King Philip II (Duke of Sessa)** (`#2861`) | `ES/FHB - CD/ALCORT/D/0056` ([DARA `i=764906`](https://dara.aragon.es/opac/app/item?i=764906)) | First break — 2-axis Spanish syllabary/nomenclator cipher block (`375/379 = 98.94%`, `4` open codes) + 27-line Latin-letter postscript (PDF pp. 1–2) | `500/500`, `Z = +8.5430`, `emp_p = 1/501` | `python3 publications/philip2_2861_naples_1575/repro.py` |
-| `v2026.12.21-benasque-2860-complete` | **Spanish Enciphered Copy of Pope Pius IV's 17 July 1561 Papal Brief (*Ad futuram rei memoriam*) on Navarre** (`#2860`) | `ES/FHB - CD/ALCORT/D/0055` ([DARA `i=764905`](https://dara.aragon.es/opac/app/item?i=764905), [PDF `ba/c9`](https://opacaraimagenes.aragon.es/ba/c9/FHB_CD_ALCORT_D_0055.pdf)) | First decipherment of cipher copy — complete 12-page Latin/Spanish syllabary (`304` lines, `5,348` tokens, `11` liquid clusters, `0` unmapped, `0` holes) | `500/500`, `Z_obj = +31.7915`, `Z_spc = +13.3747` | `python3 publications/benasque_2860_pius4_1561/repro.py` |
-| `v2026.12.20-benasque-2864` | **c. 1685–1689 Secret Italian Intelligence Dispatch on Mantua, Guastalla, Milan & Saxony** (`#2864`) | `ES/FHB - CD/ALCORT/D/0086` ([DARA `i=764907`](https://dara.aragon.es/opac/app/item?i=764907)) | First break (`read in part`) — 104-entry Italian vowel-homophone + `16×5` CV syllabary (`837/861 = 97.21%`, `24` unkeyed codes) | `500/500`, `Z = +30.790`, `emp_p = 1/501` | `python3 publications/benasque_2864_mantua_1685/repro.py` |
-| `v2026.12.20-obregon-5520` | **Gen. Manuel García Vigil → Gen. Álvaro Obregón 9 Oct 1920 `"Indescifrable"` Telegram** (`#5520`) | `UNM FAPECFT id/2768`, ff. 28–29 ([UNM `fapecft/2768`](https://digitalrepository.unm.edu/fapecft/2768/)) | First break — 4-row modular numeric homophonic table `F-G-U-P` (`[5, 6, 20, 15]`, Row 4 `P` new) | `500/500`, `+11.10 SD` over `max_null`, `Z = +13.8012` | `python3 publications/obregon_5520_garcia_vigil_1920/repro.py` |
-| `v2026.12.21-figaro-mi-1893` | **1893 *Le Figaro* `"MI"` Correspondence (4 notices)** (`#6088, #6112, #8424, #6090`) | *Le Figaro* 14 Sept–4 Oct 1893 ([Didier Müller Index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php)) | **Independent blind verification** (prior break: D. Navarro Leiva, 7 Dec 2026; merged `targets/figaro1893mi/`) — reversed-alphabet + reversed-digits (`19/20`, `p <= 5.40e-20`) | `500/500`, `Z = +10.244`, `p_norm = 6.29e-25` | `python3 publications/figaro_mi_1893/repro.py` |
-| `v2026.12.21-figaro-s5-berthe-1882` | **1882 *Le Figaro* Series `"5"` (*"Ma Berthe chérie"*, 3 notices incl. Christmas Eve)** (`#8296, #8297, #8300`) | *Le Figaro* 1 June, 1 July, 24 Dec 1882 ([Didier Müller Index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php)) | **Independent blind verification** + `#8296` `luqh` correction (prior breaks: Reinhard Nov 2026, D. Navarro Leiva 7 Dec 2026; merged `targets/figaro1882berthe/`) | `500/500`, `Z = +16.807`, `p_norm = 1.09e-63`, bidir LOO `+6.03 / +5.87` | `python3 publications/figaro_s5_berthe_1882/repro.py` |
-| `v2026.12.21-enigma-refutations-6206-sept41` | **Three-Study Forensic Enigma Refutation: Himmler (`#6206`), Sept 29–30, 1941 (`#6229–#6231` + `QTXMA`) & Batch C `*3`** | Primary scans linked by SHA-256 (Bundesarchiv / BGAC / *Cipherbrain*) | Forensic statistical & mechanical impossibility study (Enigma I / M3 / M4 / Abwehr G-312) | `0 / 400,000` authentic Enigma MC trials across all 3 studies (`p = 8.0e-7`, `2.4e-10`, `6.5e-13`) | `python3 publications/enigma_refutations_6206_sept41/repro.py` |
+## Archival correspondence
 
-## Verify All Seven Publications in One Command
-```bash
-for s in publications/*/repro.py; do python3 "$s" || exit 1; done
-```
+CypherSolver credited Lance Skarada, with Antigravity (Gemini), on 25 December 2026. The project counts a reading as full when at least 95% of its words make sense in context. The token and character counts in the original editions measure different things.
+
+| Edition | Public credit at filing | Source record | Editorial decision |
+| --- | --- | --- | --- |
+| [Pius IV on Navarre, 1561](benasque_2860_pius4_1561/) | Full · Spanish copy of a papal brief | [Benasque D/0055](https://dara.aragon.es/opac/app/item?i=764905) | [#2958](https://github.com/dbourdeau/cyphersolver/issues/2958#issuecomment-8073565329) |
+| [Naples to Philip II, 1575](philip2_2861_naples_1575/) | Full · 174 of 181 words | [Benasque D/0056](https://dara.aragon.es/opac/app/item?i=764906) | [#2952](https://github.com/dbourdeau/cyphersolver/issues/2952#issuecomment-8073563456) |
+| [Mantua and Guastalla, c. 1685](benasque_2864_mantua_1685/) | Partial · 294 of 320 words | [Benasque D/0086](https://dara.aragon.es/opac/app/item?i=764907) | [#2953](https://github.com/dbourdeau/cyphersolver/issues/2953#issuecomment-8073564354) |
+| [Manuel García Vigil to Álvaro Obregón, 1920](obregon_5520_garcia_vigil_1920/) | Partial · 30 of 36 words | [UNM FAPECFT 2768](https://econtent.unm.edu/digital/collection/fapecft/id/2768) · [pp. 28–29](https://econtent.unm.edu/digital/api/collection/fapecft/id/2768/download#page=28) | [#2951](https://github.com/dbourdeau/cyphersolver/issues/2951#issuecomment-8073562261) |
+
+The Naples letter is unsigned. The Duke of Sessa is the likely author. The Mantua decision also credits Brice Dudout for additional readings. The Guastalla correspondence of 1683 carries a separate reuse credit.
+
+**Historical priority remains unverified.** Each of these four folders preserves its original 20 December receipt with the decision `BLOCKED_PRIOR_ART`. The later credit decisions establish attribution. They do not change those receipts.
+
+## Independent checks
+
+- [Le Figaro, Berthe series, 1882](figaro_s5_berthe_1882/) · Three notices and a correction to catalogue #8296. Earlier readings by Reinhard and Daniel Navarro Leiva. [Credit record #2949](https://github.com/dbourdeau/cyphersolver/issues/2949).
+- [Le Figaro, MI series, 1893](figaro_mi_1893/) · Four notices previously read by Daniel Navarro Leiva. [Credit record #2950](https://github.com/dbourdeau/cyphersolver/issues/2950).
+
+## Research study
+
+[Enigma attribution study](enigma_refutations_6206_sept41/) · A study of three proposed attributions, counted separately from credited readings.
+
+## Which version to cite
+
+Use the current folder and its commit permalink for a dated citation. The [December corrections](https://github.com/lskarada/code-breaking/commit/00dc15f4b2342d0887f1b80bbe0fa28de11a18d8) postdate the Pius IV and Naples release downloads and both Figaro tags. Older downloads also predate the attribution notes above. The metadata files are drafts for citation purposes. No DOI is asserted here.
