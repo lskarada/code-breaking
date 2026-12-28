@@ -25,6 +25,7 @@ The Naples letter is unsigned. The Duke of Sessa is the likely author. The Mantu
 | --- | --- | --- | --- |
 | [Civil Governor of Évora to the Minister of the Interior, 12 August 1927 (#11659)](evora_11659_paias_1927/) | 69 of 70 groups (98.6%; 70/70 with 1-digit slip `23348→24348` *Vida*) | [PT/MPR/AOC/CX081/007 (Record 98876)](https://www.arquivo.museu.presidencia.pt/viewer?id=98876&recordType=Description) | *Diccionario Cryptographico* (Lisbon, 1890), folded pagination |
 | [Lourenço Marques Telegraph Service to Lisbon, 18 January 1917 (#11732)](lm_11732_mocambique_1917/) | 18 of 18 groups (100.0%) across both witnesses | [PT/MPR/AAJA/CX235/0110 (Record 169057)](https://www.arquivo.museu.presidencia.pt/viewer?id=169057&recordType=Description) · [0112 (169059)](https://www.arquivo.museu.presidencia.pt/viewer?id=169059&recordType=Description) | *Diccionario Cryptographico* (Lisbon, 1890), `page = g // 100 - 19` |
+| [Estremoz to Commander of Cavalry 1, Elvas, c. 15 October 1918 (#6185)](estremoz_6185_1918/) | 33 of 34 groups (97.1%; 34/34 with 1-digit slip `81641→81671` *ca* completing *Tarouca*) | [PT/MPR/ASP/CX028/0032 (Record 132464)](https://www.arquivo.museu.presidencia.pt/viewer?id=132464&FileID=207104&recordType=Description) | *Diccionario Cryptographico* (Lisbon, 1890), 5-block Portuguese Army pagination (`21/21` confirmed on MPR `101541`) |
 
 ### Archival clear-draft resolution and key recovery (submitted 28 December 2026)
 

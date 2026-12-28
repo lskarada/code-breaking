@@ -1,0 +1,32 @@
+# Urgent cipher telegram from Estremoz, Sidónio Pais archive (c. October 1918)
+# Archive: Museu da Presidência da República (Lisbon), Arquivo Sidónio Pais, PT/MPR/ASP/CX028/0032
+# MPR Record ID: 132464 | Representation ID: 32665 | File ID: 207104 (mpr_apsp_cx028_doc032_001.tif)
+# Official viewer URL: https://www.arquivo.museu.presidencia.pt/viewer?id=132464&FileID=207104&recordType=Description
+# Direct image URL: https://www.arquivo.museu.presidencia.pt/storageimage/?id=CDE5D1A9E9D52DF5C2BE25326CFBA7B7&proto=vault
+# Primary scan SHA-256 (file_207104.jpg, 2048x2603, 552,322 bytes): 1bf5d01e55e8ff8237d8f17d8bedcd7bb7c4daa7349754397115e1f4d7f6e168
+# Physical audit: 1 of 1 image inspected in full (confirmed sole file in Representation 32665; no verso;
+#                 33 sibling items in PT/MPR/ASP/CX028 inspected via API, no contemporary decipherment found).
+# Printed letterhead: SECRETARIA DA PRESIDENCIA DA REPUBLICA / N.º ...............
+# Handwritten header:
+#   De Extremoz
+#   Com.te Cav.a 1 - Urgentissimo.
+# Notes:
+#   - Transcribed verbatim from the manuscript copy on Secretaria da Presidencia da Republica stationery.
+#   - Group 81641 is preserved verbatim as written (invalid label 164 == 2 mod 6; 1-digit copyist slip for
+#     81671 = p. 34, line 81 "ca (syllaba)", completing "Ta-rou-ca").
+#   - Suffixes attached directly to code groups (13759s, 24331s, 74962s) and trailing periods (56717., 04613.)
+#     are preserved verbatim as written on the manuscript.
+
+Elvas - 52294 - que 72386
+71936 83730 54573
+43346 mas 11358 V. Ex.a
+22082 21199 13759s
+que 24331s 31419 32866
+26350 54174 71437
+56717. Este 46134 é 54961
+dignando-se V. Ex.a responder 24726
+36101 95718 81641 ou
+46132 caso V. Ex.a 04613. 75414
+85443 fica 11034 12147
+se 84596 74962s 15832
+na certeza que 21154 54574

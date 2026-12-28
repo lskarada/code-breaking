@@ -1,0 +1,438 @@
+{
+  "catalogue_id": 6185,
+  "archive_ref": "PT/MPR/ASP/CX028/0032",
+  "mpr_record_id": 132464,
+  "mpr_file_id": 207104,
+  "primary_scan_sha256": "1bf5d01e55e8ff8237d8f17d8bedcd7bb7c4daa7349754397115e1f4d7f6e168",
+  "codebook": "Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890)",
+  "codebook_pdf_sha256": "6a21a488ab27725c1a49a2eebaa9d1a2e7ae639b3878c3aa5dd567910abeb8af",
+  "digit_layout": "L1 P1 P2 P3 L2 (label = d2d3d4, line = d1d5)",
+  "pagination_law": {
+    "description": "Exact 5-block Portuguese Army bijection (content page n in 1..236 -> 3-digit label in 101..699; printed page p = n for n<=214, p = n+2 for geography n>=215)",
+    "blocks": [
+      {
+        "block": 1,
+        "n_min": 1,
+        "n_max": 50,
+        "formula": "2*n + 99",
+        "label_min": 101,
+        "label_max": 199
+      },
+      {
+        "block": 2,
+        "n_min": 51,
+        "n_max": 100,
+        "formula": "3*n + 55",
+        "label_min": 208,
+        "label_max": 355
+      },
+      {
+        "block": 3,
+        "n_min": 101,
+        "n_max": 150,
+        "formula": "2*n + 163",
+        "label_min": 365,
+        "label_max": 463
+      },
+      {
+        "block": 4,
+        "n_min": 151,
+        "n_max": 200,
+        "formula": "3*n + 19",
+        "label_min": 472,
+        "label_max": 619
+      },
+      {
+        "block": 5,
+        "n_min": 201,
+        "n_max": 236,
+        "formula": "2*n + 227",
+        "label_min": 629,
+        "label_max": 699
+      }
+    ]
+  },
+  "independent_control": {
+    "mpr_record_id": 101541,
+    "archive_ref": "PT/MPR/AOC/CX030/040",
+    "date": "1926-06-02",
+    "digit_layout": "P1 L2 L1 P2 P3 (label = d1d4d5, line = d3d2)",
+    "verified_glosses": "21/21 across all 5 blocks"
+  },
+  "entries": [
+    {
+      "group": "04613",
+      "label": 461,
+      "block": 3,
+      "content_n": 149,
+      "page": 149,
+      "line": 3,
+      "entry": "Não",
+      "status": "exact",
+      "note": "followed by period in MS"
+    },
+    {
+      "group": "11034",
+      "label": 103,
+      "block": 1,
+      "content_n": 2,
+      "page": 2,
+      "line": 14,
+      "entry": "Absolutamente",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "11358",
+      "label": 135,
+      "block": 1,
+      "content_n": 18,
+      "page": 18,
+      "line": 18,
+      "entry": "Aqui",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "12147",
+      "label": 214,
+      "block": 2,
+      "content_n": 53,
+      "page": 53,
+      "line": 17,
+      "entry": "Como",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "13759",
+      "label": 375,
+      "block": 3,
+      "content_n": 106,
+      "page": 106,
+      "line": 19,
+      "entry": "Força",
+      "status": "exact",
+      "note": "written 13759s (Forças)"
+    },
+    {
+      "group": "15832",
+      "label": 583,
+      "block": 4,
+      "content_n": 188,
+      "page": 188,
+      "line": 12,
+      "entry": "Se",
+      "status": "exact",
+      "note": "after 74962s -> Passasse"
+    },
+    {
+      "group": "21154",
+      "label": 115,
+      "block": 1,
+      "content_n": 8,
+      "page": 8,
+      "line": 24,
+      "entry": "Aguardar",
+      "status": "exact",
+      "note": "followed by 54574 (mos) -> Aguardamos / Aguardarmos"
+    },
+    {
+      "group": "21199",
+      "label": 119,
+      "block": 1,
+      "content_n": 10,
+      "page": 10,
+      "line": 29,
+      "entry": "Alguns. Algumas",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "22082",
+      "label": 208,
+      "block": 2,
+      "content_n": 51,
+      "page": 51,
+      "line": 22,
+      "entry": "Com",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "24331",
+      "label": 433,
+      "block": 3,
+      "content_n": 135,
+      "page": 135,
+      "line": 21,
+      "entry": "Lido",
+      "status": "exact_with_editorial_note",
+      "note": "written 24331s (Lidos); possible 1-digit slip for 24334 (p. 135.24 Ligado -> ligadas) or 24231 (p. 130.21 Junto -> juntas)"
+    },
+    {
+      "group": "24726",
+      "label": 472,
+      "block": 4,
+      "content_n": 151,
+      "page": 151,
+      "line": 26,
+      "entry": "Nome",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "26350",
+      "label": 635,
+      "block": 5,
+      "content_n": 204,
+      "page": 204,
+      "line": 20,
+      "entry": "Tres",
+      "status": "exact",
+      "note": "after 31419 32866 (as Dez Tres -> às 13 [horas] or às 10 [Cav.] 3)"
+    },
+    {
+      "group": "31419",
+      "label": 141,
+      "block": 1,
+      "content_n": 21,
+      "page": 21,
+      "line": 39,
+      "entry": "as (syllaba)",
+      "status": "exact",
+      "note": "used for preposition/article \"às\""
+    },
+    {
+      "group": "32866",
+      "label": 286,
+      "block": 2,
+      "content_n": 77,
+      "page": 77,
+      "line": 36,
+      "entry": "Dez",
+      "status": "exact",
+      "note": "see 26350 (as Dez Tres)"
+    },
+    {
+      "group": "36101",
+      "label": 610,
+      "block": 4,
+      "content_n": 197,
+      "page": 197,
+      "line": 31,
+      "entry": "ta (syllaba)",
+      "status": "exact",
+      "note": "first syllable of Ta-rou-ca"
+    },
+    {
+      "group": "43346",
+      "label": 334,
+      "block": 2,
+      "content_n": 93,
+      "page": 93,
+      "line": 46,
+      "entry": "Espéra",
+      "status": "exact",
+      "note": "followed by clear \"mas\" (likely copyist reading of cursive \"mos\" -> Esperamos)"
+    },
+    {
+      "group": "46132",
+      "label": 613,
+      "block": 4,
+      "content_n": 198,
+      "page": 198,
+      "line": 42,
+      "entry": "Teixeira",
+      "status": "exact",
+      "note": "surname (\"Tarouca ou Teixeira\")"
+    },
+    {
+      "group": "46134",
+      "label": 613,
+      "block": 4,
+      "content_n": 198,
+      "page": 198,
+      "line": 44,
+      "entry": "Telegramma",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "52294",
+      "label": 229,
+      "block": 2,
+      "content_n": 58,
+      "page": 58,
+      "line": 54,
+      "entry": "Constando",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "54174",
+      "label": 417,
+      "block": 3,
+      "content_n": 127,
+      "page": 127,
+      "line": 54,
+      "entry": "irão (syllaba)",
+      "status": "exact",
+      "note": "used for verb \"irão\" (3rd pl. fut. of ir)"
+    },
+    {
+      "group": "54573",
+      "label": 457,
+      "block": 3,
+      "content_n": 147,
+      "page": 147,
+      "line": 53,
+      "entry": "Morto",
+      "status": "exact",
+      "note": "historical match: Col. Pereira da Silva, cmdr. of Cav. 5 (Évora), killed 15 Oct 1918"
+    },
+    {
+      "group": "54574",
+      "label": 457,
+      "block": 3,
+      "content_n": 147,
+      "page": 147,
+      "line": 54,
+      "entry": "mos (syllaba)",
+      "status": "exact",
+      "note": "after 21154 (Aguardar) -> Aguardamos / Aguardarmos"
+    },
+    {
+      "group": "54961",
+      "label": 496,
+      "block": 4,
+      "content_n": 159,
+      "page": 159,
+      "line": 51,
+      "entry": "Particular",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "56717",
+      "label": 671,
+      "block": 5,
+      "content_n": 222,
+      "page": 224,
+      "line": 57,
+      "entry": "* Evora",
+      "status": "exact",
+      "note": "geography section (p = n + 2); followed by period in MS"
+    },
+    {
+      "group": "71437",
+      "label": 143,
+      "block": 1,
+      "content_n": 22,
+      "page": 22,
+      "line": 77,
+      "entry": "Atacar",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "71936",
+      "label": 193,
+      "block": 1,
+      "content_n": 47,
+      "page": 47,
+      "line": 76,
+      "entry": "Cinco",
+      "status": "exact",
+      "note": "Regimento de Cavalaria n.º 5 (Évora)"
+    },
+    {
+      "group": "72386",
+      "label": 238,
+      "block": 2,
+      "content_n": 61,
+      "page": 61,
+      "line": 76,
+      "entry": "Corpo de cavallaria",
+      "status": "exact",
+      "note": "Regimento de Cavalaria n.º 5 (Évora)"
+    },
+    {
+      "group": "74962",
+      "label": 496,
+      "block": 4,
+      "content_n": 159,
+      "page": 159,
+      "line": 72,
+      "entry": "Passa",
+      "status": "exact",
+      "note": "written 74962s before 15832 (Se) -> Passasse"
+    },
+    {
+      "group": "75414",
+      "label": 541,
+      "block": 4,
+      "content_n": 174,
+      "page": 174,
+      "line": 74,
+      "entry": "quei (syllaba)",
+      "status": "exact",
+      "note": "first syllable of quei-ra (queira)"
+    },
+    {
+      "group": "81641",
+      "label": 164,
+      "block": null,
+      "content_n": null,
+      "page": null,
+      "line": 81,
+      "entry": "[INVALID_LABEL_164]",
+      "status": "copyist_slip",
+      "note": "label 164 == 2 mod 6 (impossible under 5-block law); 1-digit slip (7->4) for 81671 -> p. 34, line 81 \"ca (syllaba)\", completing Ta-rou-ca"
+    },
+    {
+      "group": "83730",
+      "label": 373,
+      "block": 3,
+      "content_n": 105,
+      "page": 105,
+      "line": 80,
+      "entry": "fol (syllaba)",
+      "status": "exact_with_editorial_note",
+      "note": "likely 2-line encoder visual slip on p. 105 for bold 78 \"foi (syllaba)\" (73738), yielding \"[foi] Morto\""
+    },
+    {
+      "group": "84596",
+      "label": 459,
+      "block": 3,
+      "content_n": 148,
+      "page": 148,
+      "line": 86,
+      "entry": "Nada",
+      "status": "exact",
+      "note": ""
+    },
+    {
+      "group": "85443",
+      "label": 544,
+      "block": 4,
+      "content_n": 175,
+      "page": 175,
+      "line": 83,
+      "entry": "ra (syllaba)",
+      "status": "exact",
+      "note": "second syllable of quei-ra (queira)"
+    },
+    {
+      "group": "95718",
+      "label": 571,
+      "block": 4,
+      "content_n": 184,
+      "page": 184,
+      "line": 98,
+      "entry": "rou (syllaba)",
+      "status": "exact",
+      "note": "second syllable of Ta-rou-ca"
+    }
+  ]
+}

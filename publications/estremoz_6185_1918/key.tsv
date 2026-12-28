@@ -1,0 +1,45 @@
+# Page and line in the Diccionario Cryptographico especialmente coordenado para a correspondencia official (Lisbon, 1890)
+# Digit layout for #6185 (5-digit group d1 d2 d3 d4 d5): L1 P1 P2 P3 L2 -> label = int(d2+d3+d4), line = int(d1+d5)
+# Exact 5-block Portuguese Army pagination bijection (content page n in 1..236 -> 3-digit label in 101..699;
+# printed page p = n for words n <= 214, and p = n + 2 for geography n >= 215 skipping unnumbered divider pp. 215-216):
+#   Block 1 (n =   1.. 50): label = 2*n +  99  (101..199, step 2, odd)
+#   Block 2 (n =  51..100): label = 3*n +  55  (208..355, step 3, == 1 mod 3)
+#   Block 3 (n = 101..150): label = 2*n + 163  (365..463, step 2, odd)
+#   Block 4 (n = 151..200): label = 3*n +  19  (472..619, step 3, == 1 mod 3)
+#   Block 5 (n = 201..236): label = 2*n + 227  (629..699, step 2, odd)
+# Every entry eye-verified directly against the digitized 1890 print (Google Books zNuWr_gIfCoC, NYPL copy).
+group	label	block	content_n	page	line	entry	status	note
+04613	461	3	149	149	03	Não	exact	followed by period in MS
+11034	103	1	2	2	14	Absolutamente	exact	
+11358	135	1	18	18	18	Aqui	exact	
+12147	214	2	53	53	17	Como	exact	
+13759	375	3	106	106	19	Força	exact	written 13759s (Forças)
+15832	583	4	188	188	12	Se	exact	after 74962s -> Passasse
+21154	115	1	8	8	24	Aguardar	exact	followed by 54574 (mos) -> Aguardamos / Aguardarmos
+21199	119	1	10	10	29	Alguns. Algumas	exact	
+22082	208	2	51	51	22	Com	exact	
+24331	433	3	135	135	21	Lido	exact_with_editorial_note	written 24331s (Lidos); possible 1-digit slip for 24334 (p. 135.24 Ligado -> ligadas) or 24231 (p. 130.21 Junto -> juntas)
+24726	472	4	151	151	26	Nome	exact	
+26350	635	5	204	204	20	Tres	exact	after 31419 32866 (as Dez Tres -> às 13 [horas] or às 10 [Cav.] 3)
+31419	141	1	21	21	39	as (syllaba)	exact	used for preposition/article "às"
+32866	286	2	77	77	36	Dez	exact	see 26350 (as Dez Tres)
+36101	610	4	197	197	31	ta (syllaba)	exact	first syllable of Ta-rou-ca
+43346	334	2	93	93	46	Espéra	exact	followed by clear "mas" (likely copyist reading of cursive "mos" -> Esperamos)
+46132	613	4	198	198	42	Teixeira	exact	surname ("Tarouca ou Teixeira")
+46134	613	4	198	198	44	Telegramma	exact	
+52294	229	2	58	58	54	Constando	exact	
+54174	417	3	127	127	54	irão (syllaba)	exact	used for verb "irão" (3rd pl. fut. of ir)
+54573	457	3	147	147	53	Morto	exact	historical match: Col. Pereira da Silva, cmdr. of Cav. 5 (Évora), killed 15 Oct 1918
+54574	457	3	147	147	54	mos (syllaba)	exact	after 21154 (Aguardar) -> Aguardamos / Aguardarmos
+54961	496	4	159	159	51	Particular	exact	
+56717	671	5	222	224	57	* Evora	exact	geography section (p = n + 2); followed by period in MS
+71437	143	1	22	22	77	Atacar	exact	
+71936	193	1	47	47	76	Cinco	exact	Regimento de Cavalaria n.º 5 (Évora)
+72386	238	2	61	61	76	Corpo de cavallaria	exact	Regimento de Cavalaria n.º 5 (Évora)
+74962	496	4	159	159	72	Passa	exact	written 74962s before 15832 (Se) -> Passasse
+75414	541	4	174	174	74	quei (syllaba)	exact	first syllable of quei-ra (queira)
+81641	164	-	-	-	81	[INVALID_LABEL_164]	copyist_slip	label 164 == 2 mod 6 (impossible under 5-block law); 1-digit slip (7->4) for 81671 -> p. 34, line 81 "ca (syllaba)", completing Ta-rou-ca
+83730	373	3	105	105	80	fol (syllaba)	exact_with_editorial_note	likely 2-line encoder visual slip on p. 105 for bold 78 "foi (syllaba)" (73738), yielding "[foi] Morto"
+84596	459	3	148	148	86	Nada	exact	
+85443	544	4	175	175	83	ra (syllaba)	exact	second syllable of quei-ra (queira)
+95718	571	4	184	184	98	rou (syllaba)	exact	second syllable of Ta-rou-ca

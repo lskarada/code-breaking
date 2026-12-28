@@ -1,0 +1,118 @@
+{
+  "catalogue_id": 6185,
+  "archive_ref": "PT/MPR/ASP/CX028/0032",
+  "mpr_record_id": 132464,
+  "mpr_file_id": 207104,
+  "primary_scan_sha256": "1bf5d01e55e8ff8237d8f17d8bedcd7bb7c4daa7349754397115e1f4d7f6e168",
+  "codebook_pdf_sha256": "6a21a488ab27725c1a49a2eebaa9d1a2e7ae639b3878c3aa5dd567910abeb8af",
+  "book_entries_parsed_uniform_ocr": 22704,
+  "independent_12_target_anchors_count": 763,
+  "total_code_groups": 34,
+  "unique_code_groups": 34,
+  "valid_under_5block_army_law": 33,
+  "invalid_label_slip_groups": 1,
+  "invalid_label_slip_detail": "81641 (label 164 == 2 mod 6, impossible) -> 1-digit slip for 81671 (p. 34, line 81 = ca [syllaba], completing Ta-rou-ca)",
+  "blocks_covered": {
+    "block_1_n1_50": 7,
+    "block_2_n51_100": 6,
+    "block_3_n101_150": 8,
+    "block_4_n151_200": 10,
+    "block_5_n201_236": 2
+  },
+  "algebraic_sparsity_tests": {
+    "valid_labels_total": 236,
+    "estremoz_6185_valid": "33/34",
+    "estremoz_6185_binom_p_over_1000": 5.3039113582199627e-20,
+    "estremoz_6185_binom_p_over_900": 1.659640942025871e-18,
+    "estremoz_6185_binom_p_conditional_101_699": 9.40146919070041e-13,
+    "control_mpr_101541_valid": "21/21",
+    "control_mpr_101541_binom_p_over_1000": 6.778788162141002e-14,
+    "control_mpr_101541_binom_p_conditional_101_699": 3.2002860039933545e-09
+  },
+  "true_metrics_uniform_ocr": {
+    "valid_groups": 33,
+    "anchor_hits": 11,
+    "suf_ok": 3,
+    "ctrl_101541_gloss_hits": 20,
+    "composite_6185_only": 39.0,
+    "composite_joint": 139.0
+  },
+  "matched_null_500": {
+    "anchor_hits": {
+      "true": 11,
+      "null_mean": 1.048,
+      "null_sd": 1.0008,
+      "null_max": 6,
+      "Z": 9.94,
+      "beat": "500/500",
+      "p_emp": 0.002
+    },
+    "suf_ok": {
+      "true": 3,
+      "null_mean": 1.794,
+      "null_sd": 0.8146,
+      "null_max": 3,
+      "Z": 1.48,
+      "beat": "398/500",
+      "p_emp": 0.20559
+    },
+    "composite_6185_only": {
+      "true": 39.0,
+      "null_mean": 6.732,
+      "null_sd": 3.3806,
+      "null_max": 22.0,
+      "Z": 9.55,
+      "beat": "500/500",
+      "p_emp": 0.002
+    },
+    "ctrl_101541_gloss_hits": {
+      "true": 20,
+      "null_mean": 0.006,
+      "null_sd": 0.0772,
+      "null_max": 1,
+      "Z": 258.9,
+      "beat": "500/500",
+      "p_emp": 0.002
+    },
+    "composite_joint": {
+      "true": 139.0,
+      "null_mean": 6.762,
+      "null_sd": 3.4108,
+      "null_max": 22.0,
+      "Z": 38.77,
+      "beat": "500/500",
+      "p_emp": 0.002
+    }
+  },
+  "split_half_zero_refit": {
+    "h1_groups": 17,
+    "h1_valid": 17,
+    "h1_anchors": 6,
+    "h1_blocks": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "h2_groups": 17,
+    "h2_valid": 16,
+    "h2_anchors": 5,
+    "h2_blocks": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "independent_control_mpr_101541": {
+    "archive_ref": "PT/MPR/AOC/CX030/040",
+    "mpr_record_id": 101541,
+    "date": "1926-06-02",
+    "digit_layout": "P1 L2 L1 P2 P3 (label=d1d4d5, line=d3d2)",
+    "pagination_law": "IDENTICAL 5-block Portuguese Army law (101..699)",
+    "glossed_groups_tested": 21,
+    "valid_labels_hit": 21,
+    "eye_verified_exact_gloss_matches": 21,
+    "uniform_ocr_auto_gloss_matches": 20
+  }
+}

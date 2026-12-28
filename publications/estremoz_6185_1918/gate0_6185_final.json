@@ -1,0 +1,69 @@
+{
+  "checked_at_utc": "2026-12-28T09:36:35Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "6185",
+  "keywords": [
+    "Estremoz",
+    "132464",
+    "CX028/0032"
+  ],
+  "verdict": "BLOCKED_UNVERIFIED_NETWORK",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "205edf8afa66cba1d7f882e8a286c177b8b17fd4",
+  "targets_tree_count": 2586,
+  "targets_matches": [],
+  "pr_matches": [],
+  "issue_matches": [
+    {
+      "number": 4252,
+      "state": "closed",
+      "title": "Word code of the Mexican War Ministry, 1877-79, second part: catalogue 11482 and 11483 (9 April 1878) read but for a few numbers, ten more telegrams, and corrections to #4237",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4252",
+      "matched_term": "6185"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/6185.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 6185: Urgent cipher telegram from Estremoz, Sidónio Pais archive — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-28T09:37:25Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "Estremoz 132464 CX028/0032"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "estremoz 132464 cx028 0032 urgent cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "estremoz 132464 cx028 0032 decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "Urgent cipher telegram from Estremoz, Sidónio Pais archive Estremoz 132464 CX028/0032"
+      }
+    ],
+    "verdict": "INCOMPLETE_CHECK",
+    "elapsed_s": 27.36,
+    "source_budget_s": 35.0,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": [
+      "zenodo[title_combined]: The read operation timed out"
+    ]
+  },
+  "catalogue_audit": null,
+  "errors": [
+    "academic_literature: zenodo[title_combined]: The read operation timed out"
+  ]
+}
