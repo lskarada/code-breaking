@@ -1,0 +1,99 @@
+# Verbatim Diplomatic Transcription — CEHM-Carso Fondo XXI, 090 XXI.27.2889.1 (Record 7413)
+# Sender: Serapio Aguirre (Calle de Hidalgo 111, Piedras Negras, Coah.)
+# Recipient: Venustiano Carranza (Primer Jefe del Ejército Constitucionalista, Veracruz, Ver.)
+# Date: 15 February 1915 (Monday)
+# Pages audited: 2 of 2 (XXI.27.2889.1.0001.jpg, XXI.27.2889.1.0002.jpg; .0003.jpg = HTTP 404; viewer totalPages = 2)
+# Contemporary decipherment / gloss: NONE on either page.
+# Cipher spans enclosed in [[...]] below (3 passages, 62 cipher letters, 12 words):
+#   P1 (not red-underlined; acute accent struck over 's' in Pśhqts): Asylks Pśhqts
+#   P2 (red-underlined on scan): puameqpspka n xersypk s ts wsgsxs wkggsmvka
+#   P3 (red-underlined on scan): ut tkmk Mkhkyut
+
+=== CIPHER PASSAGES (VERBATIM) ===
+P1: Asylks Pśhqts
+P2: puameqpspka n xersypk s ts wsgsxs wkggsmvka
+P3: ut tkmk Mkhkyut
+
+=== PAGE 1 (XXI.27.2889.1.0001.jpg, SHA-256: ab65e19d398d4da299df44078b42454cd0d85eb9ac367a26405eec30a1188b18) ===
+[top-right stamped number: 2889]
+[top-right red pencil secretariat receipt mark: Enterado y [crossed-out archival abbreviation]]
+
+SERAPIO AGUIRRE.
+-----------
+Calle de Hidgo.111.
+-------
+Piedras Negras,Coah.
+-----------
+
+                    febrero 15.de 1915.
+
+Señor Dn.
+ Venustiano Carranza.
+P.Jefe del E.C.y En.del Pod.Ejec.de la Nación.
+                        Veracruz, Ver.
+
+Muy estimado Sr.&.amigo distinguido:
+
+        Confirmo mis dos anteriores de fechas 21 de enero ppdo,y 8.del
+que cursa,así como mismensajes de ésta última y de hoy del que adjunto
+cópia y que dice:"AUN NO RECIBO SU MENSAJE 29.-CONFIRMO MI ANTERIOR 8.
+ACTUAL- TENGO VERDERA ANCIA CONOCER SUS APRECIABLES ORDNES ESTA CLAVE.
+ANTIER NOTICIAS ALARMANTES MONCLOVA,HOY SABESE VILLISTAS RETROCEDIERON
+SUR,DONDE FUERZAS NUESTRAS ATACANLOS,SUPONESE SEAN EULALIO GUIERREZ,QUI-
+EN RUMORASE TAMBIEN ATACA ZACATECAS.-SALUDOLO RESPETUOSAMENTE.-I.de I.
+de C.-S. AGUIRRE."
+
+        Con efecto,el 12.del corriente las avanzadas Villistas se encontra-
+ron con las nuestras que eran al mando del Cornl.[[Asylks Pśhqts]],en un pun-
+to al Sur de Monclova,donde éste y su gente estavan muy [[puameqpspka n
+xersypk s ts wsgsxs wkggsmvka]],así es que cuando acordaron estavan bien
+sitiados y perdidos,unos fueron fusilados,otros se rindieron,y muy pocos
+escaparon,entre éstos [[ut tkmk Mkhkyut]] herido levemente del antebrazo iz-
+quierdo,viniendose hasta aquí a decir al Jefe de las Armas Gral.V.Dávi-
+la,"que se había escapado milagrosamente de entre el enemigo pistola en
+mano y obligado a matar a tres que le perseguían a pie y aprovechando un
+Caballo que encontró a unos 200.pasos de distancia para salvarse",pero pos-
+teriormente se ha averiguado la verdad y es la que queda dicha al princi-
+pio;con tal motivo el Gral.Dávila dicen que sufrió un fuerte coráge a la
+influencia del cual quería disponer su fusilamiento,pues que perdi'o toda
+su gente que serían al derredor de cincuenta hombres. En cuanto a las ver-
+siones de que por la retaguardia están atacando a las Villistas creo sea
+verosímil pues no se explica de otra de manera que hayan retrocedido cuan-
+do venían a recuperar Monclova,ignorandose por supuesto que fuerzas sean
+
+=== PAGE 2 (XXI.27.2889.1.0002.jpg, SHA-256: 5b5b1238241de991fc630a0fadae5c2c35312377c5af52fca4d4a4fad4c1d436) ===
+                    -2-                     [top-right stamped number: 2889]
+
+persistiendo la creencia de que sea una parte de las comanadadas por el
+Gral.Eulalio Gutiérrez,pero sobre éste han sido tan diversas las noticias
+de la Prensa que no hay francamente a que atenerse,pero bien pudiera suce-
+der,así como tambien puede ser cierto el ataque a Zacatecas por el mismo,
+fundando ésta presunción en que la Oficina de la Wester Union en Eagle Pass
+no recibe ya mensajes para aquella plaza como lo estava haciendo todavía
+hasta ayer.
+
+        Hoy supe tambien que el Gral.Maclovio Herrera deberá llegar muy
+en breve a Monclova comandando como tres mil hombres,así es que a pesar
+de no haber podido recuperar por ahora la plaza de Monterrey,siquiera hay
+la gran probabilidad de conservar éstos puntos que son por demás interesan-
+tes como puntos de aprovicíonamiento.
+
+        Yo creo convenientes sus órdenes en el sentido de que debe revolucio-
+narse con verdadera actividad tomando la ofensiva nuestras fuerzas,con lo
+que si no era posible alcanzar victorias,por cualquier circunstancia,al me-
+nos estableceríase una hostilización que siempre tendría preocupado al ene-
+migo,pero estar como están,haciendo retiradas y descuidandose de manera
+tan reprochable,los resultados no hay para que predecirse.
+
+        Nada mas tengo en éstos momentos que me diera el placer de comunicar-
+le,y pendiente de lo que usted se sirva ordenar,me hago el honor de reite-
+rarle mis consideraciones distinguidas y suscribirme como siempre de usted,
+
+        Afectísimo amigo, correligionario y atento seguro servidor.
+
+                                                [signed in ink:] S. Aguirre
+
+[pasted archival summary slip at bottom of page 2:]
+Serapio Aguirre, Piedras Negras.- Confirma cartas
+enviadas con anterioridad y telegrama de fecha 15
+de febrero.

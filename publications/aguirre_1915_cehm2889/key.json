@@ -1,0 +1,37 @@
+{
+  "target": "CEHM-Carso Fondo XXI, 090 XXI.27.2889.1 (Record 7413)",
+  "date": "1915-02-15",
+  "correspondents": "Serapio Aguirre (Piedras Negras, Coah.) -> Venustiano Carranza (Veracruz, Ver.)",
+  "cipher_family": "Constitutionalist 13-pair fixed-point-free reciprocal involution (26-letter alphabet, omitting Ñ)",
+  "lineage_note": "Randomized 13-pair reciprocal alphabet (0 consecutive +1 alphabetical steps in bottom row), matching the exact structural class of Carranza's May-June 1915 'lunes'/'miercoles' tables (CEHM Fondo CDLXXX, targets/carranza1915) rather than the alphabetical-run/keyword-in-middle reciprocal sheets of Narváez 2025 Figs. 1-8. No match to any published Narváez 2025 or carranza1915 key.",
+  "alphabet": "abcdefghijklmnopqrstuvwxyz",
+  "bottom_row": "swmpuzrvqxotcykdigalehbjnf",
+  "mapping": {
+    "a": "s", "b": "w", "c": "m", "d": "p", "e": "u", "f": "z",
+    "g": "r", "h": "v", "i": "q", "j": "x", "k": "o", "l": "t",
+    "m": "c", "n": "y", "o": "k", "p": "d", "q": "i", "r": "g",
+    "s": "a", "t": "l", "u": "e", "v": "h", "w": "b", "x": "j",
+    "y": "n", "z": "f"
+  },
+  "pairs": [
+    {"pair": ["a", "s"], "attestation": "bidirectional_attested", "ct_counts": {"a": 4, "s": 12}},
+    {"pair": ["b", "w"], "attestation": "unidirectional_attested", "ct_counts": {"b": 0, "w": 2}},
+    {"pair": ["c", "m"], "attestation": "unidirectional_attested", "ct_counts": {"c": 0, "m": 4}},
+    {"pair": ["d", "p"], "attestation": "unidirectional_attested", "ct_counts": {"d": 0, "p": 5}},
+    {"pair": ["e", "u"], "attestation": "bidirectional_attested", "ct_counts": {"e": 2, "u": 3}},
+    {"pair": ["f", "z"], "attestation": "inferred_by_closure", "ct_counts": {"f": 0, "z": 0}},
+    {"pair": ["g", "r"], "attestation": "bidirectional_attested", "ct_counts": {"g": 3, "r": 1}},
+    {"pair": ["h", "v"], "attestation": "bidirectional_attested", "ct_counts": {"h": 2, "v": 1}},
+    {"pair": ["i", "q"], "attestation": "unidirectional_attested", "ct_counts": {"i": 0, "q": 2}},
+    {"pair": ["j", "x"], "attestation": "unidirectional_attested", "ct_counts": {"j": 0, "x": 2}},
+    {"pair": ["k", "o"], "attestation": "unidirectional_attested", "ct_counts": {"k": 9, "o": 0}},
+    {"pair": ["l", "t"], "attestation": "bidirectional_attested", "ct_counts": {"l": 1, "t": 5}},
+    {"pair": ["n", "y"], "attestation": "bidirectional_attested", "ct_counts": {"n": 1, "y": 3}}
+  ],
+  "attestation_summary": {
+    "bidirectional_pairs": 6,
+    "unidirectional_pairs_fixed_by_reciprocity": 6,
+    "inferred_by_closure_pairs": 1,
+    "inferred_pair_note": "Neither 'f' nor 'z' occurs in the 62-letter ciphertext; f<->z is forced uniquely as the sole remaining pair under a fixed-point-free 26-letter involution."
+  }
+}

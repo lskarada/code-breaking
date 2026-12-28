@@ -1,0 +1,2339 @@
+{
+  "target_id": 12231,
+  "cipher_name": "Спартак (Spartak) № 20",
+  "system": "Period-2 alternating double-table 10x10 Russian syllabary (even pair index -> T0, odd pair index -> T1; parity resets to T0 at the start of every run after clear punctuation/numbers).",
+  "archival_key_source": {
+    "archive": "CAW-WBH, Warsaw, NDWP Division II",
+    "shelfmark": "I.301.8.631/5, PDF p. 16 (folio 416)",
+    "inscription": "\"Спартак\" № 20 — porucz. Kowalewski dn. 1/I 1920 r.",
+    "url": "https://web.archive.org/web/20200704154922id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_5.pdf#page=16",
+    "pdf_sha256": "62f091e58766f2c13db196ade811df0e3423409fdf12ce16d227f36a48ae9c6a",
+    "page16_jpg_sha256": "24c2c154858f813e0ded67309ed2ed39aa4eb29bbfbb34775fc93d780073aa1a"
+  },
+  "summary": {
+    "total_literal_attested_tokens": 230,
+    "conflicts": 0,
+    "attested_T0_cells": 52,
+    "attested_T1_cells": 50,
+    "dual_parity_distinct_codes": 28,
+    "dual_parity_same_codes": 1,
+    "newly_recovered_opposite_parity_entries": 8
+  },
+  "dual_parity_distinct_proof": [
+    {
+      "code": "02",
+      "T0_even": "ма",
+      "T1_odd": "и"
+    },
+    {
+      "code": "03",
+      "T0_even": "л",
+      "T1_odd": "о"
+    },
+    {
+      "code": "09",
+      "T0_even": "ве",
+      "T1_odd": "та"
+    },
+    {
+      "code": "11",
+      "T0_even": "ь",
+      "T1_odd": "д"
+    },
+    {
+      "code": "14",
+      "T0_even": "по",
+      "T1_odd": "во"
+    },
+    {
+      "code": "15",
+      "T0_even": "ко",
+      "T1_odd": "че"
+    },
+    {
+      "code": "17",
+      "T0_even": "м",
+      "T1_odd": "мы"
+    },
+    {
+      "code": "19",
+      "T0_even": "да",
+      "T1_odd": "е"
+    },
+    {
+      "code": "20",
+      "T0_even": "ч",
+      "T1_odd": "ра"
+    },
+    {
+      "code": "23",
+      "T0_even": "ше",
+      "T1_odd": "ся"
+    },
+    {
+      "code": "24",
+      "T0_even": "те",
+      "T1_odd": "щ"
+    },
+    {
+      "code": "27",
+      "T0_even": "в",
+      "T1_odd": "ме"
+    },
+    {
+      "code": "29",
+      "T0_even": "д",
+      "T1_odd": "не"
+    },
+    {
+      "code": "37",
+      "T0_even": "му",
+      "T1_odd": "до"
+    },
+    {
+      "code": "41",
+      "T0_even": "ре",
+      "T1_odd": "з"
+    },
+    {
+      "code": "55",
+      "T0_even": "к",
+      "T1_odd": "ба"
+    },
+    {
+      "code": "61",
+      "T0_even": "пе",
+      "T1_odd": "п"
+    },
+    {
+      "code": "62",
+      "T0_even": "та",
+      "T1_odd": "ва"
+    },
+    {
+      "code": "65",
+      "T0_even": "ра",
+      "T1_odd": "р"
+    },
+    {
+      "code": "66",
+      "T0_even": "со",
+      "T1_odd": "но"
+    },
+    {
+      "code": "68",
+      "T0_even": "не",
+      "T1_odd": "т"
+    },
+    {
+      "code": "77",
+      "T0_even": "ц",
+      "T1_odd": "ле"
+    },
+    {
+      "code": "78",
+      "T0_even": "я",
+      "T1_odd": "в"
+    },
+    {
+      "code": "80",
+      "T0_even": "им",
+      "T1_odd": "г"
+    },
+    {
+      "code": "84",
+      "T0_even": "с",
+      "T1_odd": "ф"
+    },
+    {
+      "code": "85",
+      "T0_even": "ме",
+      "T1_odd": "а"
+    },
+    {
+      "code": "87",
+      "T0_even": "на",
+      "T1_odd": "с"
+    },
+    {
+      "code": "88",
+      "T0_even": "ла",
+      "T1_odd": "н"
+    }
+  ],
+  "newly_recovered_entries": [
+    {
+      "code": "17",
+      "table": "T1_odd",
+      "value": "мы",
+      "kowalewski_p16": [
+        "м"
+      ],
+      "witnesses": [
+        "59.6b_lit3"
+      ]
+    },
+    {
+      "code": "34",
+      "table": "T1_odd",
+      "value": "ны",
+      "kowalewski_p16": [
+        "но",
+        "т",
+        "ся",
+        "н",
+        "к"
+      ],
+      "witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "37",
+      "table": "T0_even",
+      "value": "му",
+      "kowalewski_p16": [
+        "до"
+      ],
+      "witnesses": [
+        "56.3"
+      ]
+    },
+    {
+      "code": "52",
+      "table": "T1_odd",
+      "value": "ма",
+      "kowalewski_p16": [
+        "за",
+        "х",
+        "ва"
+      ],
+      "witnesses": [
+        "65.8"
+      ]
+    },
+    {
+      "code": "80",
+      "table": "T0_even",
+      "value": "им",
+      "kowalewski_p16": [
+        "г"
+      ],
+      "witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "84",
+      "table": "T1_odd",
+      "value": "ф",
+      "kowalewski_p16": [
+        "с"
+      ],
+      "witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "95",
+      "table": "T1_odd",
+      "value": "от",
+      "kowalewski_p16": [
+        "во",
+        "у",
+        "щ"
+      ],
+      "witnesses": [
+        "65.6",
+        "65.8"
+      ]
+    },
+    {
+      "code": "98",
+      "table": "T1_odd",
+      "value": "х",
+      "kowalewski_p16": [
+        "л"
+      ],
+      "witnesses": [
+        "59.4c_1"
+      ]
+    }
+  ],
+  "T0_even": {
+    "00": "я",
+    "01": "т",
+    "02": "ма",
+    "03": "л",
+    "04": "ф",
+    "05": "и",
+    "06": "н",
+    "07": "тве",
+    "08": "де",
+    "09": "ве",
+    "10": "п",
+    "11": "ь",
+    "12": "то",
+    "13": "ны",
+    "14": "по",
+    "15": "ко",
+    "16": "за",
+    "17": "м",
+    "18": "ва",
+    "19": "да",
+    "20": "ч",
+    "21": "у",
+    "22": "па",
+    "23": "ше",
+    "24": "те",
+    "25": "се",
+    "26": "л",
+    "27": "в",
+    "28": "з",
+    "29": "д",
+    "30": "ки",
+    "31": "ча",
+    "32": "ро",
+    "33": "но",
+    "34": "но",
+    "35": "хо",
+    "36": "ля",
+    "37": "му",
+    "38": "ла",
+    "39": "го",
+    "40": "ма",
+    "41": "ре",
+    "42": "ка",
+    "43": "я",
+    "44": "м",
+    "45": "ро",
+    "46": "ве",
+    "47": "то",
+    "48": "те",
+    "49": "ко",
+    "50": "ни",
+    "51": "н",
+    "52": "за",
+    "53": "и",
+    "54": "бо",
+    "55": "к",
+    "56": "у",
+    "57": "са",
+    "58": "че",
+    "59": "на",
+    "60": "не",
+    "61": "пе",
+    "62": "та",
+    "63": "н",
+    "64": "ра",
+    "65": "ра",
+    "66": "со",
+    "67": "ж",
+    "68": "не",
+    "69": "г",
+    "70": "б",
+    "71": "об",
+    "72": "ма",
+    "73": "ча",
+    "74": "де",
+    "75": "е",
+    "76": "ш",
+    "77": "ц",
+    "78": "я",
+    "79": "вы",
+    "80": "им",
+    "81": "б",
+    "82": "ю",
+    "83": "со",
+    "84": "с",
+    "85": "ме",
+    "86": "не",
+    "87": "на",
+    "88": "ла",
+    "89": "во",
+    "90": "а",
+    "91": "ти",
+    "92": "р",
+    "93": "ка",
+    "94": "о",
+    "95": "во",
+    "96": "ни",
+    "97": "ди",
+    "98": "л",
+    "99": "то"
+  },
+  "T1_odd": {
+    "00": "я",
+    "01": "ж",
+    "02": "и",
+    "03": "о",
+    "04": "ф",
+    "05": "ц",
+    "06": "н",
+    "07": "т",
+    "08": "по",
+    "09": "та",
+    "10": "п",
+    "11": "д",
+    "12": "ре",
+    "13": "ны",
+    "14": "во",
+    "15": "че",
+    "16": "н",
+    "17": "мы",
+    "18": "ше",
+    "19": "е",
+    "20": "ра",
+    "21": "за",
+    "22": "па",
+    "23": "ся",
+    "24": "щ",
+    "25": "ро",
+    "26": "л",
+    "27": "ме",
+    "28": "го",
+    "29": "не",
+    "30": "ви",
+    "31": "ло",
+    "32": "ве",
+    "33": "но",
+    "34": "ны",
+    "35": "ро",
+    "36": "ля",
+    "37": "до",
+    "38": "си",
+    "39": "са",
+    "40": "бе",
+    "41": "з",
+    "42": "ты",
+    "43": "ы",
+    "44": "ы",
+    "45": "ро",
+    "46": "ле",
+    "47": "ти",
+    "48": "а",
+    "49": "ко",
+    "50": "ча",
+    "51": "ты",
+    "52": "ма",
+    "53": "мо",
+    "54": "ш",
+    "55": "ба",
+    "56": "ди",
+    "57": "у",
+    "58": "ы",
+    "59": "на",
+    "60": "ли",
+    "61": "п",
+    "62": "ва",
+    "63": "к",
+    "64": "я",
+    "65": "р",
+    "66": "но",
+    "67": "ж",
+    "68": "т",
+    "69": "щи",
+    "70": "п",
+    "71": "ки",
+    "72": "ба",
+    "73": "ч",
+    "74": "ле",
+    "75": "е",
+    "76": "ре",
+    "77": "ле",
+    "78": "в",
+    "79": "ы",
+    "80": "г",
+    "81": "ти",
+    "82": "м",
+    "83": "ки",
+    "84": "ф",
+    "85": "а",
+    "86": "п",
+    "87": "с",
+    "88": "н",
+    "89": "се",
+    "90": "ь",
+    "91": "ти",
+    "92": "е",
+    "93": "к",
+    "94": "щ",
+    "95": "от",
+    "96": "из",
+    "97": "ди",
+    "98": "х",
+    "99": "вы"
+  },
+  "cells": [
+    {
+      "code": "00",
+      "even_T0": "я",
+      "odd_T1": "я",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "я"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "01",
+      "even_T0": "т",
+      "odd_T1": "ж",
+      "even_count": 5,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "т",
+        "ж"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "65.7",
+        "65.8",
+        "59.2",
+        "59.5_lit5"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "02",
+      "even_T0": "ма",
+      "odd_T1": "и",
+      "even_count": 2,
+      "odd_count": 5,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "и",
+        "ма"
+      ],
+      "even_witnesses": [
+        "65.4",
+        "65.8"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "65.5",
+        "65.6",
+        "65.8"
+      ]
+    },
+    {
+      "code": "03",
+      "even_T0": "л",
+      "odd_T1": "о",
+      "even_count": 1,
+      "odd_count": 5,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "о",
+        "л",
+        "ва"
+      ],
+      "even_witnesses": [
+        "59.6b_lit3"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "56.4",
+        "59.1_lit2"
+      ]
+    },
+    {
+      "code": "04",
+      "even_T0": "ф",
+      "odd_T1": "ф",
+      "even_count": 3,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ф"
+      ],
+      "even_witnesses": [
+        "65.2_date",
+        "65.5",
+        "65.8"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "05",
+      "even_T0": "и",
+      "odd_T1": "ц",
+      "even_count": 4,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "и",
+        "ц"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "65.6",
+        "59.5_lit4"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "06",
+      "even_T0": "н",
+      "odd_T1": "н",
+      "even_count": 13,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "н"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "56.4",
+        "65.4",
+        "65.6",
+        "65.7",
+        "59.4c_1",
+        "59.5_lit1",
+        "59.5_lit3",
+        "59.6b_lit2",
+        "59.6b_lit3"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "07",
+      "even_T0": "тве",
+      "odd_T1": "т",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "тве",
+        "т"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "08",
+      "even_T0": "де",
+      "odd_T1": "по",
+      "even_count": 4,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "по",
+        "де"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "65.6",
+        "65.8",
+        "59.5_lit4"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "09",
+      "even_T0": "ве",
+      "odd_T1": "та",
+      "even_count": 1,
+      "odd_count": 2,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "та",
+        "ве"
+      ],
+      "even_witnesses": [
+        "65.4"
+      ],
+      "odd_witnesses": [
+        "65.5",
+        "65.8"
+      ]
+    },
+    {
+      "code": "10",
+      "even_T0": "п",
+      "odd_T1": "п",
+      "even_count": 2,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "п"
+      ],
+      "even_witnesses": [
+        "65.4",
+        "59.4c_2"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "11",
+      "even_T0": "ь",
+      "odd_T1": "д",
+      "even_count": 1,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "д",
+        "ь",
+        "на"
+      ],
+      "even_witnesses": [
+        "65.6"
+      ],
+      "odd_witnesses": [
+        "65.8"
+      ]
+    },
+    {
+      "code": "12",
+      "even_T0": "то",
+      "odd_T1": "ре",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "то",
+        "ре"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "13",
+      "even_T0": "ны",
+      "odd_T1": "ны",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ны"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "14",
+      "even_T0": "по",
+      "odd_T1": "во",
+      "even_count": 3,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "во",
+        "в",
+        "по"
+      ],
+      "even_witnesses": [
+        "56.3",
+        "65.3_lit1",
+        "65.6"
+      ],
+      "odd_witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "15",
+      "even_T0": "ко",
+      "odd_T1": "че",
+      "even_count": 1,
+      "odd_count": 3,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ко",
+        "че"
+      ],
+      "even_witnesses": [
+        "59.5_lit1"
+      ],
+      "odd_witnesses": [
+        "56.3",
+        "65.6",
+        "59.4c_1"
+      ]
+    },
+    {
+      "code": "16",
+      "even_T0": "за",
+      "odd_T1": "н",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "за",
+        "н"
+      ],
+      "even_witnesses": [
+        "59.4c_1"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "17",
+      "even_T0": "м",
+      "odd_T1": "мы",
+      "even_count": 2,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "newly_recovered_opposite_parity",
+      "kowalewski_p16": [
+        "м"
+      ],
+      "even_witnesses": [
+        "56.4",
+        "59.6b_lit3"
+      ],
+      "odd_witnesses": [
+        "59.6b_lit3"
+      ]
+    },
+    {
+      "code": "18",
+      "even_T0": "ва",
+      "odd_T1": "ше",
+      "even_count": 4,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ва",
+        "ш",
+        "ше"
+      ],
+      "even_witnesses": [
+        "56.3",
+        "65.2_date",
+        "65.6",
+        "59.4c_1"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "19",
+      "even_T0": "да",
+      "odd_T1": "е",
+      "even_count": 1,
+      "odd_count": 5,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "м",
+        "е",
+        "да"
+      ],
+      "even_witnesses": [
+        "59.5_lit1"
+      ],
+      "odd_witnesses": [
+        "56.3",
+        "56.4",
+        "65.2_date",
+        "65.6",
+        "59.6b_lit3"
+      ]
+    },
+    {
+      "code": "20",
+      "even_T0": "ч",
+      "odd_T1": "ра",
+      "even_count": 1,
+      "odd_count": 4,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ра",
+        "ч",
+        "ви"
+      ],
+      "even_witnesses": [
+        "56.1"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "56.4",
+        "65.2_date",
+        "59.1_lit2"
+      ]
+    },
+    {
+      "code": "21",
+      "even_T0": "у",
+      "odd_T1": "за",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "у",
+        "за"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.3_lit2"
+      ]
+    },
+    {
+      "code": "22",
+      "even_T0": "па",
+      "odd_T1": "па",
+      "even_count": 1,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "р",
+        "пи",
+        "па"
+      ],
+      "even_witnesses": [
+        "56.4"
+      ],
+      "odd_witnesses": [
+        "65.5"
+      ]
+    },
+    {
+      "code": "23",
+      "even_T0": "ше",
+      "odd_T1": "ся",
+      "even_count": 1,
+      "odd_count": 2,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ся",
+        "с",
+        "ше"
+      ],
+      "even_witnesses": [
+        "65.7"
+      ],
+      "odd_witnesses": [
+        "65.6",
+        "59.5_lit5"
+      ]
+    },
+    {
+      "code": "24",
+      "even_T0": "те",
+      "odd_T1": "щ",
+      "even_count": 1,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "щ",
+        "на",
+        "те",
+        "е"
+      ],
+      "even_witnesses": [
+        "56.1"
+      ],
+      "odd_witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "25",
+      "even_T0": "се",
+      "odd_T1": "ро",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "се",
+        "ро"
+      ],
+      "even_witnesses": [
+        "56.2"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "26",
+      "even_T0": "л",
+      "odd_T1": "л",
+      "even_count": 0,
+      "odd_count": 2,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "го",
+        "л",
+        "н",
+        "от"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "56.4",
+        "65.6"
+      ]
+    },
+    {
+      "code": "27",
+      "even_T0": "в",
+      "odd_T1": "ме",
+      "even_count": 3,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "в",
+        "ме"
+      ],
+      "even_witnesses": [
+        "65.2_date",
+        "65.8"
+      ],
+      "odd_witnesses": [
+        "56.1"
+      ]
+    },
+    {
+      "code": "28",
+      "even_T0": "з",
+      "odd_T1": "го",
+      "even_count": 0,
+      "odd_count": 3,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "з",
+        "го"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.2_date",
+        "65.6",
+        "59.5_lit2"
+      ]
+    },
+    {
+      "code": "29",
+      "even_T0": "д",
+      "odd_T1": "не",
+      "even_count": 3,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "не",
+        "д",
+        "до",
+        "де"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "56.2"
+      ],
+      "odd_witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "30",
+      "even_T0": "ки",
+      "odd_T1": "ви",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ки",
+        "ви"
+      ],
+      "even_witnesses": [
+        "56.4"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "31",
+      "even_T0": "ча",
+      "odd_T1": "ло",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ча",
+        "ло"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "32",
+      "even_T0": "ро",
+      "odd_T1": "ве",
+      "even_count": 2,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "в",
+        "ве",
+        "ро"
+      ],
+      "even_witnesses": [
+        "59.1_lit1",
+        "59.2"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "33",
+      "even_T0": "но",
+      "odd_T1": "но",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "но"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "34",
+      "even_T0": "но",
+      "odd_T1": "ны",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "newly_recovered_opposite_parity",
+      "kowalewski_p16": [
+        "но",
+        "т",
+        "ся",
+        "н",
+        "к"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "35",
+      "even_T0": "хо",
+      "odd_T1": "ро",
+      "even_count": 0,
+      "odd_count": 4,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ро",
+        "р",
+        "хо"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.4",
+        "65.8",
+        "59.4c_2"
+      ]
+    },
+    {
+      "code": "36",
+      "even_T0": "ля",
+      "odd_T1": "ля",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ля"
+      ],
+      "even_witnesses": [
+        "65.2_date"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "37",
+      "even_T0": "му",
+      "odd_T1": "до",
+      "even_count": 1,
+      "odd_count": 1,
+      "even_status": "newly_recovered_opposite_parity",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "до"
+      ],
+      "even_witnesses": [
+        "56.3"
+      ],
+      "odd_witnesses": [
+        "59.1_lit1"
+      ]
+    },
+    {
+      "code": "38",
+      "even_T0": "ла",
+      "odd_T1": "си",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ла",
+        "си"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "59.1_lit1"
+      ]
+    },
+    {
+      "code": "39",
+      "even_T0": "го",
+      "odd_T1": "са",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "го",
+        "е",
+        "са"
+      ],
+      "even_witnesses": [
+        "56.3"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "40",
+      "even_T0": "ма",
+      "odd_T1": "бе",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ма",
+        "бе",
+        "я"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "41",
+      "even_T0": "ре",
+      "odd_T1": "з",
+      "even_count": 2,
+      "odd_count": 2,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ре",
+        "з"
+      ],
+      "even_witnesses": [
+        "65.6",
+        "65.7"
+      ],
+      "odd_witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "42",
+      "even_T0": "ка",
+      "odd_T1": "ты",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "на",
+        "ка",
+        "к",
+        "ты"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.7"
+      ]
+    },
+    {
+      "code": "43",
+      "even_T0": "я",
+      "odd_T1": "ы",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "я",
+        "ы",
+        "ги",
+        "чи"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "44",
+      "even_T0": "м",
+      "odd_T1": "ы",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "м",
+        "ы"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "45",
+      "even_T0": "ро",
+      "odd_T1": "ро",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ро"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "46",
+      "even_T0": "ве",
+      "odd_T1": "ле",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ве",
+        "ле"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "47",
+      "even_T0": "то",
+      "odd_T1": "ти",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "то",
+        "ти",
+        "ни",
+        "пи"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "48",
+      "even_T0": "те",
+      "odd_T1": "а",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "те",
+        "а"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "49",
+      "even_T0": "ко",
+      "odd_T1": "ко",
+      "even_count": 0,
+      "odd_count": 4,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ко"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "56.2",
+        "56.4",
+        "65.4",
+        "59.6b_lit3"
+      ]
+    },
+    {
+      "code": "50",
+      "even_T0": "ни",
+      "odd_T1": "ча",
+      "even_count": 4,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ни",
+        "ча"
+      ],
+      "even_witnesses": [
+        "65.3_lit2",
+        "65.6",
+        "65.8",
+        "59.4c_2"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "51",
+      "even_T0": "н",
+      "odd_T1": "ты",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "н",
+        "к",
+        "ты",
+        "ть"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "52",
+      "even_T0": "за",
+      "odd_T1": "ма",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "newly_recovered_opposite_parity",
+      "kowalewski_p16": [
+        "за",
+        "х",
+        "ва"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.8"
+      ]
+    },
+    {
+      "code": "53",
+      "even_T0": "и",
+      "odd_T1": "мо",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "и",
+        "мо",
+        "ли",
+        "н",
+        "к"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "54",
+      "even_T0": "бо",
+      "odd_T1": "ш",
+      "even_count": 0,
+      "odd_count": 2,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "бо",
+        "о",
+        "ш",
+        "п"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.4",
+        "65.6"
+      ]
+    },
+    {
+      "code": "55",
+      "even_T0": "к",
+      "odd_T1": "ба",
+      "even_count": 1,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "к",
+        "н",
+        "ба"
+      ],
+      "even_witnesses": [
+        "65.5"
+      ],
+      "odd_witnesses": [
+        "65.4"
+      ]
+    },
+    {
+      "code": "56",
+      "even_T0": "у",
+      "odd_T1": "ди",
+      "even_count": 0,
+      "odd_count": 5,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "у",
+        "ди",
+        "дн"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "56.2",
+        "56.4",
+        "65.8",
+        "59.5_lit5",
+        "59.6b_lit2"
+      ]
+    },
+    {
+      "code": "57",
+      "even_T0": "са",
+      "odd_T1": "у",
+      "even_count": 0,
+      "odd_count": 2,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "са",
+        "у"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "56.3",
+        "65.4"
+      ]
+    },
+    {
+      "code": "58",
+      "even_T0": "че",
+      "odd_T1": "ы",
+      "even_count": 2,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "че",
+        "ы"
+      ],
+      "even_witnesses": [
+        "65.7",
+        "59.5_lit1"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "59",
+      "even_T0": "на",
+      "odd_T1": "на",
+      "even_count": 0,
+      "odd_count": 2,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "на",
+        "ча"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "56.1",
+        "59.5_lit4"
+      ]
+    },
+    {
+      "code": "60",
+      "even_T0": "не",
+      "odd_T1": "ли",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "не",
+        "ке",
+        "ли",
+        "ди"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "61",
+      "even_T0": "пе",
+      "odd_T1": "п",
+      "even_count": 1,
+      "odd_count": 2,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "п",
+        "пе",
+        "с"
+      ],
+      "even_witnesses": [
+        "65.2_date"
+      ],
+      "odd_witnesses": [
+        "65.3_lit1",
+        "65.6"
+      ]
+    },
+    {
+      "code": "62",
+      "even_T0": "та",
+      "odd_T1": "ва",
+      "even_count": 2,
+      "odd_count": 3,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "та",
+        "ва",
+        "то"
+      ],
+      "even_witnesses": [
+        "65.4",
+        "65.6"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "56.2",
+        "65.6"
+      ]
+    },
+    {
+      "code": "63",
+      "even_T0": "н",
+      "odd_T1": "к",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "н",
+        "к",
+        "ж",
+        "бе",
+        "г",
+        "га"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "64",
+      "even_T0": "ра",
+      "odd_T1": "я",
+      "even_count": 0,
+      "odd_count": 2,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "я",
+        "р",
+        "ра",
+        "ко",
+        "ше"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.8",
+        "59.5_lit1"
+      ]
+    },
+    {
+      "code": "65",
+      "even_T0": "ра",
+      "odd_T1": "р",
+      "even_count": 1,
+      "odd_count": 6,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ра",
+        "р",
+        "ри"
+      ],
+      "even_witnesses": [
+        "56.2"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "65.2_date",
+        "65.4",
+        "65.5",
+        "65.6",
+        "65.7"
+      ]
+    },
+    {
+      "code": "66",
+      "even_T0": "со",
+      "odd_T1": "но",
+      "even_count": 1,
+      "odd_count": 3,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "со",
+        "но",
+        "о",
+        "я"
+      ],
+      "even_witnesses": [
+        "56.1"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "65.6",
+        "59.4c_1"
+      ]
+    },
+    {
+      "code": "67",
+      "even_T0": "ж",
+      "odd_T1": "ж",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ж"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "68",
+      "even_T0": "не",
+      "odd_T1": "т",
+      "even_count": 3,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "т",
+        "не"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "56.3",
+        "59.1_lit1"
+      ],
+      "odd_witnesses": [
+        "56.3"
+      ]
+    },
+    {
+      "code": "69",
+      "even_T0": "г",
+      "odd_T1": "щи",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "г",
+        "щи",
+        "ки",
+        "та"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "56.1"
+      ]
+    },
+    {
+      "code": "70",
+      "even_T0": "б",
+      "odd_T1": "п",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "б",
+        "п",
+        "ти",
+        "ми"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "71",
+      "even_T0": "об",
+      "odd_T1": "ки",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ки",
+        "об"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "59.6b_lit3"
+      ]
+    },
+    {
+      "code": "72",
+      "even_T0": "ма",
+      "odd_T1": "ба",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ма",
+        "ба",
+        "ри"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "73",
+      "even_T0": "ча",
+      "odd_T1": "ч",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ча",
+        "ч",
+        "чи",
+        "ги"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.8"
+      ]
+    },
+    {
+      "code": "74",
+      "even_T0": "де",
+      "odd_T1": "ле",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "де",
+        "ле"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "75",
+      "even_T0": "е",
+      "odd_T1": "е",
+      "even_count": 2,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ты",
+        "е"
+      ],
+      "even_witnesses": [
+        "65.6"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "76",
+      "even_T0": "ш",
+      "odd_T1": "ре",
+      "even_count": 5,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ре",
+        "ш"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "65.4",
+        "65.5",
+        "65.8"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "77",
+      "even_T0": "ц",
+      "odd_T1": "ле",
+      "even_count": 1,
+      "odd_count": 2,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "на",
+        "ц",
+        "щ",
+        "ле"
+      ],
+      "even_witnesses": [
+        "65.8"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "65.8"
+      ]
+    },
+    {
+      "code": "78",
+      "even_T0": "я",
+      "odd_T1": "в",
+      "even_count": 1,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "в",
+        "ла",
+        "я"
+      ],
+      "even_witnesses": [
+        "65.6"
+      ],
+      "odd_witnesses": [
+        "59.4c_2"
+      ]
+    },
+    {
+      "code": "79",
+      "even_T0": "вы",
+      "odd_T1": "ы",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "вы",
+        "ы"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "80",
+      "even_T0": "им",
+      "odd_T1": "г",
+      "even_count": 1,
+      "odd_count": 3,
+      "even_status": "newly_recovered_opposite_parity",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "г"
+      ],
+      "even_witnesses": [
+        "65.6"
+      ],
+      "odd_witnesses": [
+        "56.1",
+        "59.5_lit1",
+        "59.5_lit4"
+      ]
+    },
+    {
+      "code": "81",
+      "even_T0": "б",
+      "odd_T1": "ти",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ти",
+        "к",
+        "б"
+      ],
+      "even_witnesses": [
+        "56.1"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "82",
+      "even_T0": "ю",
+      "odd_T1": "м",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ю",
+        "ф",
+        "м",
+        "и"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "56.2"
+      ]
+    },
+    {
+      "code": "83",
+      "even_T0": "со",
+      "odd_T1": "ки",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "со",
+        "ки",
+        "чи"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "84",
+      "even_T0": "с",
+      "odd_T1": "ф",
+      "even_count": 2,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "newly_recovered_opposite_parity",
+      "kowalewski_p16": [
+        "с"
+      ],
+      "even_witnesses": [
+        "65.5",
+        "65.6"
+      ],
+      "odd_witnesses": [
+        "65.6"
+      ]
+    },
+    {
+      "code": "85",
+      "even_T0": "ме",
+      "odd_T1": "а",
+      "even_count": 1,
+      "odd_count": 1,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ме",
+        "а",
+        "л"
+      ],
+      "even_witnesses": [
+        "65.6"
+      ],
+      "odd_witnesses": [
+        "65.8"
+      ]
+    },
+    {
+      "code": "86",
+      "even_T0": "не",
+      "odd_T1": "п",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "не",
+        "пе",
+        "п"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "87",
+      "even_T0": "на",
+      "odd_T1": "с",
+      "even_count": 3,
+      "odd_count": 6,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "на",
+        "с"
+      ],
+      "even_witnesses": [
+        "65.6",
+        "65.8"
+      ],
+      "odd_witnesses": [
+        "56.3",
+        "65.6",
+        "65.7",
+        "59.2",
+        "59.5_lit1"
+      ]
+    },
+    {
+      "code": "88",
+      "even_T0": "ла",
+      "odd_T1": "н",
+      "even_count": 1,
+      "odd_count": 3,
+      "even_status": "attested_kowalewski",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "н",
+        "к",
+        "де",
+        "ла"
+      ],
+      "even_witnesses": [
+        "59.5_lit1"
+      ],
+      "odd_witnesses": [
+        "56.4",
+        "65.6"
+      ]
+    },
+    {
+      "code": "89",
+      "even_T0": "во",
+      "odd_T1": "се",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "во",
+        "се"
+      ],
+      "even_witnesses": [
+        "56.4"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "90",
+      "even_T0": "а",
+      "odd_T1": "ь",
+      "even_count": 0,
+      "odd_count": 3,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "attested_kowalewski",
+      "kowalewski_p16": [
+        "ь",
+        "б",
+        "а",
+        "мо"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.7",
+        "65.8",
+        "59.2"
+      ]
+    },
+    {
+      "code": "91",
+      "even_T0": "ти",
+      "odd_T1": "ти",
+      "even_count": 1,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ти"
+      ],
+      "even_witnesses": [
+        "59.4c_2"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "92",
+      "even_T0": "р",
+      "odd_T1": "е",
+      "even_count": 6,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "р",
+        "е",
+        "да"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "65.5",
+        "65.6",
+        "65.8",
+        "59.1_lit2",
+        "59.5_lit2"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "93",
+      "even_T0": "ка",
+      "odd_T1": "к",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ка",
+        "к"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "94",
+      "even_T0": "о",
+      "odd_T1": "щ",
+      "even_count": 7,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "о",
+        "щ"
+      ],
+      "even_witnesses": [
+        "56.2",
+        "56.4",
+        "65.6",
+        "65.8",
+        "59.6b_lit2"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "95",
+      "even_T0": "во",
+      "odd_T1": "от",
+      "even_count": 0,
+      "odd_count": 2,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "newly_recovered_opposite_parity",
+      "kowalewski_p16": [
+        "во",
+        "у",
+        "щ"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "65.6",
+        "65.8"
+      ]
+    },
+    {
+      "code": "96",
+      "even_T0": "ни",
+      "odd_T1": "из",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ни",
+        "щ",
+        "из"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    },
+    {
+      "code": "97",
+      "even_T0": "ди",
+      "odd_T1": "ди",
+      "even_count": 5,
+      "odd_count": 0,
+      "even_status": "attested_kowalewski",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "ди"
+      ],
+      "even_witnesses": [
+        "56.1",
+        "56.4",
+        "59.1_lit2",
+        "59.6b_lit1"
+      ],
+      "odd_witnesses": []
+    },
+    {
+      "code": "98",
+      "even_T0": "л",
+      "odd_T1": "х",
+      "even_count": 0,
+      "odd_count": 1,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "newly_recovered_opposite_parity",
+      "kowalewski_p16": [
+        "л"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": [
+        "59.4c_1"
+      ]
+    },
+    {
+      "code": "99",
+      "even_T0": "то",
+      "odd_T1": "вы",
+      "even_count": 0,
+      "odd_count": 0,
+      "even_status": "kowalewski_unattested",
+      "odd_status": "kowalewski_unattested",
+      "kowalewski_p16": [
+        "то",
+        "вы"
+      ],
+      "even_witnesses": [],
+      "odd_witnesses": []
+    }
+  ]
+}

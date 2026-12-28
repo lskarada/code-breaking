@@ -1,0 +1,83 @@
+{
+  "catalogue_id": 6278,
+  "width": 29,
+  "rows": 30,
+  "length": 870,
+  "key_name": "ROSSIA W29 (key no. 4 mod 20)",
+  "key_origin": "Pre-existing frozen ROSSIA W29 readout order shared with catalogue #6277, #6607, #9477, #9488, #9496, #9497, #9502, and #9505 (dbourdeau/cyphersolver targets/rossia1920/keys.json); 0 key parameters fitted to #6278.",
+  "verified_anchor_phrases": 44,
+  "controls_strict_masked_728": {
+    "known_cells": 728,
+    "total_cells": 870,
+    "valid_4grams": 395,
+    "true_avg": -3.33122,
+    "true_gain": 639.42,
+    "rival_K29_avg": -5.25534,
+    "rival_K29_gain": -134.35,
+    "margin_over_rival_K29_avg": 1.92413,
+    "margin_over_rival_K29_gain": 773.77,
+    "random_keys_2000": {
+      "avg_mean": -5.03423,
+      "avg_sd": 0.16592,
+      "avg_max": -4.33054,
+      "z_avg": 10.26,
+      "exc_avg": 0,
+      "gain_mean": -35.7,
+      "gain_sd": 69.78,
+      "z_gain": 9.67,
+      "exc_gain": 0
+    },
+    "shuffled_ct_500": {
+      "avg_mean": -5.10592,
+      "avg_sd": 0.16854,
+      "avg_max": -4.60235,
+      "z_avg": 10.53,
+      "exc_avg": 0,
+      "z_gain": 10.53,
+      "exc_gain": 0
+    },
+    "single_swaps_27_nonempty_351": {
+      "beating_avg": 4,
+      "margin_avg": -0.19035,
+      "beating_gain": 1,
+      "margin_gain": -10.81
+    }
+  },
+  "controls_edition_786": {
+    "known_cells": 786,
+    "total_cells": 870,
+    "valid_4grams": 549,
+    "true_avg": -3.4795,
+    "true_gain": 807.31,
+    "rival_K29_avg": -5.0543,
+    "rival_K29_gain": -57.88,
+    "margin_over_rival_K29_avg": 1.5748,
+    "margin_over_rival_K29_gain": 865.19,
+    "random_keys_2000": {
+      "avg_mean": -5.05703,
+      "avg_sd": 0.13549,
+      "avg_max": -4.58125,
+      "z_avg": 11.64,
+      "exc_avg": 0,
+      "gain_mean": -60.92,
+      "gain_sd": 76.98,
+      "z_gain": 11.28,
+      "exc_gain": 0
+    },
+    "shuffled_ct_500": {
+      "avg_mean": -5.12483,
+      "avg_sd": 0.1279,
+      "avg_max": -4.7947,
+      "z_avg": 12.86,
+      "exc_avg": 0,
+      "z_gain": 12.86,
+      "exc_gain": 0
+    },
+    "single_swaps_27_nonempty_351": {
+      "beating_avg": 0,
+      "margin_avg": 0.00483,
+      "beating_gain": 1,
+      "margin_gain": -2.3
+    }
+  }
+}

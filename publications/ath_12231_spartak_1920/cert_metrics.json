@@ -1,0 +1,162 @@
+{
+  "target_id": 12231,
+  "cipher": "Spartak No. 20 (period-2 double-table syllabary)",
+  "suites": {
+    "suite_a_fixed_key_permutation_n500": {
+      "msg56_full_62p": {
+        "n_pairs": 62,
+        "ru4gram_logprob": {
+          "real": -3.145177,
+          "null_mean": -4.430156,
+          "null_std": 0.349007,
+          "null_max": -3.54258,
+          "z_score": 3.682,
+          "wins": 500,
+          "n_nulls": 500,
+          "emp_p": 0.001996
+        },
+        "wiki_word_coverage": {
+          "real": 0.55914,
+          "null_mean": 0.317498,
+          "null_std": 0.072664,
+          "null_max": 0.596154,
+          "z_score": 3.325,
+          "wins": 499,
+          "n_nulls": 500,
+          "emp_p": 0.003992
+        }
+      },
+      "msg65_clean_101p": {
+        "n_pairs": 101,
+        "ru4gram_logprob": {
+          "real": -2.865949,
+          "null_mean": -4.413593,
+          "null_std": 0.266237,
+          "null_max": -3.598748,
+          "z_score": 5.813,
+          "wins": 500,
+          "n_nulls": 500,
+          "emp_p": 0.001996
+        },
+        "wiki_word_coverage": {
+          "real": 0.41958,
+          "null_mean": 0.324116,
+          "null_std": 0.061632,
+          "null_max": 0.508671,
+          "z_score": 1.549,
+          "wins": 470,
+          "n_nulls": 500,
+          "emp_p": 0.061876
+        }
+      },
+      "gold_clean_163p": {
+        "n_pairs": 163,
+        "ru4gram_logprob": {
+          "real": -2.975984,
+          "null_mean": -4.417344,
+          "null_std": 0.225615,
+          "null_max": -3.711335,
+          "z_score": 6.389,
+          "wins": 500,
+          "n_nulls": 500,
+          "emp_p": 0.001996
+        },
+        "wiki_word_coverage": {
+          "real": 0.474576,
+          "null_mean": 0.321822,
+          "null_std": 0.051206,
+          "null_max": 0.485714,
+          "z_score": 2.983,
+          "wins": 499,
+          "n_nulls": 500,
+          "emp_p": 0.003992
+        }
+      },
+      "all_3_messages_verbatim_320p": {
+        "n_pairs": 322,
+        "ru4gram_logprob": {
+          "real": -3.364875,
+          "null_mean": -4.388126,
+          "null_std": 0.167971,
+          "null_max": -3.849638,
+          "z_score": 6.092,
+          "wins": 500,
+          "n_nulls": 500,
+          "emp_p": 0.001996
+        },
+        "wiki_word_coverage": {
+          "real": 0.407407,
+          "null_mean": 0.319244,
+          "null_std": 0.038646,
+          "null_max": 0.460227,
+          "z_score": 2.281,
+          "wins": 493,
+          "n_nulls": 500,
+          "emp_p": 0.015968
+        }
+      }
+    },
+    "suite_b_period2_alternation_proof_n500": {
+      "corpus": "gold_clean_163p",
+      "strict_alternating_T0_T1": {
+        "lp": -2.975984,
+        "word_cov": 0.474576
+      },
+      "reversed_phase_T1_T0": {
+        "lp": -4.620704,
+        "word_cov": 0.299611
+      },
+      "T0_only_monophonic": {
+        "lp": -4.091591,
+        "word_cov": 0.316406
+      },
+      "T1_only_monophonic": {
+        "lp": -4.541818,
+        "word_cov": 0.227848
+      },
+      "vs_random_binary_parity_lp": {
+        "real": -2.975984,
+        "null_mean": -4.111121,
+        "null_std": 0.166054,
+        "null_max": -3.684355,
+        "z_score": 6.836,
+        "wins": 500,
+        "n_nulls": 500,
+        "emp_p": 0.001996
+      },
+      "vs_random_binary_parity_wc": {
+        "real": 0.474576,
+        "null_mean": 0.306456,
+        "null_std": 0.027652,
+        "null_max": 0.393574,
+        "z_score": 6.08,
+        "wins": 500,
+        "n_nulls": 500,
+        "emp_p": 0.001996
+      }
+    },
+    "suite_c_raw_kowalewski_grid_selection_n200": {
+      "gold_clean_163p": {
+        "real": -2.634344,
+        "null_mean": -3.061186,
+        "null_std": 0.11725,
+        "null_max": -2.795038,
+        "z_score": 3.64,
+        "wins": 200,
+        "n_nulls": 200,
+        "emp_p": 0.004975
+      },
+      "all_3_messages_verbatim_320p": {
+        "real": -2.826628,
+        "null_mean": -3.099968,
+        "null_std": 0.092511,
+        "null_max": -2.897438,
+        "z_score": 2.955,
+        "wins": 200,
+        "n_nulls": 200,
+        "emp_p": 0.004975
+      }
+    }
+  },
+  "elapsed_sec": 19.6
+}

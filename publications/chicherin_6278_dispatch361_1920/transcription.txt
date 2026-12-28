@@ -1,0 +1,47 @@
+# Catalogue #6278 — Verbatim Transcription
+# Source: Central Military Archive (CAW-WBH), Warsaw, NDWP Division II, I.301.8.653, part 3, PDF p. 8 (leaf 267 / 232)
+# URL: https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=8
+# Primary PDF SHA-256: a17bd547eab5dddae05aac83a47bad403acb7459282e5e8332fd6a8a73152062 (130,685,604 bytes)
+# Intercept stamp: Stacya radiotelegraficzna "KRAKÓW" | No. Opr 134 | przyjęto dnia 22/II o godz. 2105 | od Oxe do Msk | przez Borysławskiego
+# Marginal marks: green crayon "E 5", top-right "267", bottom-right "232"
+#
+# Clear preamble:
+#   No 205 le 22/II = Representative of Russian soviet government Litvinoff Copenhagen
+#   extremely urgent number? two hundred forty seven stop [crossed out: 4 osem] Rosiia
+#   tchetyre 4 osem siem nol
+#
+# Clear closing:
+#   tchetyre, vosem, siem, nol, stop february twenty 1920 nr 361 = Tchitch =
+#   [clerk initials below:] St / M. G.
+#
+# Notes on verbatim tokens (165 whitespace-delimited tokens across 20 manuscript lines):
+# - Clerk Borysławski wrote '?' above/after doubtful groups ('ruim?', 'onn?', 'ksms?', 'siano?').
+#   In 'siano?' (token 151, col 8 rows 20-24), all 5 letters s-i-a-n-o are verified by Russian words
+#   ('stop', 'tormozit', 'pomeshali', 'sohranilis', 'gromadnaia'), showing the trailing '?' is an editorial mark.
+# - Token 3 is preceded by a mid-line ink dot ('• psa', recorded as '?psa').
+# - Token 6 ('vcenoto') appears on the scan as 'vcen oto' followed by a 5-dash fadeout '-----' (token 7) and 'dan' (token 8).
+# - Token 26 ('anmup') is hyphenated across the line 3-4 break ('an=' / 'mup').
+# - Token 42 ('mthtm') was verified directly on the 220-DPI scan (round-arch 'h' matching 'hsen'/'hullh'/'thypo').
+# - Token 124 ('--ici') has two leading dashes on the scan.
+# - Token 110 ('cecca') is an extra 5-letter group after 'rdgis' (token 109, col 5 rows 25-29, which recovers 'golovy' in row 27).
+
+L01: aavv ouvin mtsio ?psa many doraoox vcenoto ----- dan
+L02: utvse esyoe aoott oivty tieak kvtory svypt avmei guine
+L03: cossr asooe fmkie sesas mcngk otero ttlim anvlx anmup
+L04: cieil nuzlne posid nvngx urrzv aelso sarau skevo
+L05: eodal arops kouid asror ittal aktmr nrpi mthtm
+L06: mygyr samev poliv oupz ysav aloer soeve thypo vlaed
+L07: liaam vidit abep hsen ruim? hullh aiiaa lviab otila
+L08: hyyoi osmme thela auemo kinia iuupo cqvvz oigi-
+L09: vtvdo sortv setsi lapis ycrea ixabe oiuji sngsm ceabt
+L10: iosrg doodl ntnnr sadse onnur bikrt vcosn eylso
+L11: otoni yrmoe cbiau iaola pdsau onn?? omton eueot
+L12: oilng kdeso ouyei voctg bleei soedm srvya stgte ioost
+L13: huejt itmaa bkhrn cetyi sdipt omehp rdgis cecca tgrar
+L14: terav vavmn lxiyv glela zpkax stvsa opott diepr pdtuu
+L15: lnvn gusid glavyi --ici onopi gxpav eisri kijnt
+L16: kpssi ievup pnire iseig nonal iuysa ranni audet
+L17: vsnru dptri vloan sndna znaay mnecd aneks uasov
+L18: rrira vitvx eosie grovo eaous ksms? siano yoom uterp
+L19: nanas voovd civur ursap natll tknoe lzpiv dtstc
+L20: eizco izhar etlla

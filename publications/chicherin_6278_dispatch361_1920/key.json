@@ -1,0 +1,55 @@
+{
+  "catalogue_id": 6278,
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 361 (20 February 1920, ROSSIA 4870)",
+  "source": {
+    "archive": "Central Military Archive (CAW-WBH), Warsaw, NDWP Division II, I.301.8.653, part 3, PDF p. 8 (leaf 267 / 232)",
+    "url": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=8",
+    "pdf_sha256": "a17bd547eab5dddae05aac83a47bad403acb7459282e5e8332fd6a8a73152062",
+    "pdf_bytes": 130685604,
+    "station": "Stacya radiotelegraficzna \"KRAKÓW\", Opr 134, 22 Feb 1920 21:05, operator Borysławski",
+    "copenhagen_series": 247,
+    "dispatch_number": 361,
+    "indicator_spoken": "Rosiia tchetyre 4 osem siem nol (4870)"
+  },
+  "system": "ROSSIA single columnar transposition (complete rectangle)",
+  "key_name": "ROSSIA W29 (key no. 4 mod 20)",
+  "key_origin": "Pre-existing frozen ROSSIA W29 readout order shared with catalogue #6277, #6607, #9477, #9488, #9496, #9497, #9502, and #9505 (dbourdeau/cyphersolver targets/rossia1920/keys.json); 0 key parameters fitted to #6278.",
+  "width": 29,
+  "rows": 30,
+  "length": 870,
+  "readout_order_zero_based": [16, 17, 24, 28, 9, 11, 14, 19, 21, 0, 4, 10, 20, 2, 6, 12, 26, 1, 3, 5, 13, 25, 22, 18, 23, 15, 8, 27, 7],
+  "column_key_ranks_one_based": [10, 18, 14, 19, 11, 20, 15, 29, 27, 5, 12, 6, 16, 21, 7, 26, 1, 2, 24, 8, 13, 9, 23, 25, 3, 22, 17, 28, 4],
+  "alignment": {
+    "raw_tokens": 165,
+    "grid_groups": 174,
+    "fadeout_columns_masked": [
+      {"sent_k": 1, "grid_col": 17, "note": "Line 1 fadeout around tokens 6-7 ('vcen oto -----'); 6 five-letter slots masked"},
+      {"sent_k": 10, "grid_col": 4, "note": "Line 7 fadeout around token 55 ('hsen'); 6 five-letter slots masked"}
+    ],
+    "missing_single_group_slots": [
+      {"sent_k": 5, "grid_col": 11, "block": 1, "rows": "5-9", "note": "1 missing 5-letter group between token 26 ('anmup') and token 27 ('cieil')"}
+    ],
+    "dropped_extra_tokens": [
+      {"token_index": 6, "raw": "vcenoto", "note": "Fragment inside Line 1 fadeout column k=1 (masked)"},
+      {"token_index": 7, "raw": "-----", "note": "Fadeout dashes inside column k=1 (masked)"},
+      {"token_index": 55, "raw": "hsen", "note": "4-letter fragment inside Line 7 fadeout column k=10 (masked)"},
+      {"token_index": 110, "raw": "cecca", "note": "Extra 5-letter group after token 109 ('rdgis') at end of sent column k=19 (col 5); 'rdgis' recovers 'golovy' in row 27"}
+    ],
+    "edition_malformed_group_layouts": {
+      "0": {"raw": "aavv", "slot": "aavv?", "note": "4-char group in k=0 b=0; r01..03 match kominterna/v/nezavisimym"},
+      "3": {"raw": "?psa", "slot": "?psa?", "note": "4-char dotted group in k=0 b=3"},
+      "4": {"raw": "many", "slot": "many?", "note": "4-char group in k=0 b=4; r20/22 match v germ[a]nii / soedin[e]niu"},
+      "5": {"raw": "doraoox", "slot": "raoox", "note": "7-char group in k=0 b=5; trailing 5 chars recover vypria[m]ut, koto[r]yh, s[o]b[s]tvennaia, and row-29 padding 'x'"},
+      "8": {"raw": "dan", "slot": "??dan", "note": "3-char tail after Line 1 fadeout in k=2 b=0"},
+      "14": {"raw": "kvtory", "slot": "kvtor", "note": "6-char group in k=3 b=0 (col 28); first 5 chars complete line-wrap words k|omitet, otv|et, nas[t]ro|enie"},
+      "28": {"raw": "nuzlne", "slot": "nuzne", "note": "6-char group in k=5 b=3 (col 11); 'l' extra"},
+      "41": {"raw": "nrpi", "slot": "?nrpi", "note": "4-char group in k=7 b=4 (col 19); completes 'apparat' (r23) and 'polovina' (r24)"},
+      "46": {"raw": "oupz", "slot": "o?upz", "note": "4-char group in k=8 b=3 (col 21); completes 'razvitu' (r19)"},
+      "47": {"raw": "ysav", "slot": "ys?av", "note": "4-char group in k=8 b=4 (col 21); completes 'apparat' (r23) and 'polovina' (r24)"},
+      "54": {"raw": "abep", "slot": "abep?", "note": "4-char group in k=9 b=5 (col 0); aligns pr|avyh (r25), ra|boch (r26), ch|erez (r27)"},
+      "121": {"raw": "lnvn", "slot": "lnvn?", "note": "4-char group in k=21 b=4 (col 25)"},
+      "123": {"raw": "glavyi", "slot": "glavi", "note": "6-char group in k=22 b=0 (col 22); 'y' extra, completes 'posyla[e]t' (r01)"},
+      "152": {"raw": "yoom", "slot": "yoom?", "note": "4-char group in k=26 b=5 (col 8); r27 'o' hits 'golovy'"}
+    }
+  }
+}

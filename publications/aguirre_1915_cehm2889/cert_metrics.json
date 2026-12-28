@@ -1,0 +1,360 @@
+{
+  "target": "CEHM XXI.27.2889.1 (Record 7413)",
+  "date": "1915-02-15",
+  "correspondents": "Serapio Aguirre (Piedras Negras, Coah.) -> Venustiano Carranza (Veracruz, Ver.)",
+  "transcription_summary": {
+    "cipher_letters": 62,
+    "distinct_cipher_types": 18,
+    "cipher_words": 12,
+    "passages": [
+      {
+        "id": "p1",
+        "raw_ct": "Asylks Pśhqts",
+        "raw_pt": "Santoa Dávila",
+        "red_underlined": false
+      },
+      {
+        "id": "p2",
+        "raw_ct": "puameqpspka n xersypk s ts wsgsxs wkggsmvka",
+        "raw_pt": "descuidados y jugando a la baraja borrachos",
+        "red_underlined": true
+      },
+      {
+        "id": "p3",
+        "raw_ct": "ut tkmk Mkhkyut",
+        "raw_pt": "el loco Covonel",
+        "red_underlined": true
+      }
+    ],
+    "raw_verbatim_ct": "Asylks Pśhqts puameqpspka n xersypk s ts wsgsxs wkggsmvka ut tkmk Mkhkyut",
+    "raw_verbatim_pt": "Santoa Dávila descuidados y jugando a la baraja borrachos el loco Covonel",
+    "editorial_pt": "Santos Dávila / descuidados y jugando a la baraja borrachos / el loco Coronel",
+    "exact_letter_matches_raw": 60,
+    "exact_letter_rate_raw": 0.967742,
+    "raw_lexicon_word_matches": 10,
+    "raw_lexicon_word_rate": 0.833333,
+    "strict_gutenberg_word_matches_excl_proper_name": 9,
+    "strict_gutenberg_word_rate": 0.75,
+    "typist_slips": [
+      {
+        "passage": "p1",
+        "word_index": 0,
+        "cipher_word": "Asylks",
+        "raw_decrypt": "Santoa",
+        "intended_plaintext": "Santos",
+        "expected_cipher": "Asylka",
+        "diagnosis": "Self-reciprocal encipherment slip: typist left final plaintext 's' unenciphered instead of swapping s->a."
+      },
+      {
+        "passage": "p3",
+        "word_index": 11,
+        "cipher_word": "Mkhkyut",
+        "raw_decrypt": "Covonel",
+        "intended_plaintext": "Coronel",
+        "expected_cipher": "Mkgkyut",
+        "diagnosis": "QWERTY-adjacent typewriter slip: typist struck 'h' instead of adjacent 'g' (r<->g) on F-G-H-J home row."
+      }
+    ],
+    "paleographic_confirmation": "In Pśhqts (Passage 1), the typewriter acute accent is struck directly over cipher letter 's', matching plaintext 'á' in 'Dávila' under a<->s."
+  },
+  "key_audit": {
+    "type": "13-pair fixed-point-free reciprocal involution (26-letter alphabet, omitting Ñ)",
+    "bottom_row_A_to_Z": "SWMPUZRVQXOTCYKDIGALEHBJNF",
+    "pairs_attested_bidirectional": 6,
+    "pairs_attested_unidirectional": 6,
+    "pairs_inferred_by_closure": 1,
+    "pair_attestation": {
+      "a<->s": {
+        "ct_count_a": 4,
+        "ct_count_b": 12,
+        "status": "bidirectional_attested"
+      },
+      "b<->w": {
+        "ct_count_a": 0,
+        "ct_count_b": 2,
+        "status": "unidirectional_attested"
+      },
+      "c<->m": {
+        "ct_count_a": 0,
+        "ct_count_b": 4,
+        "status": "unidirectional_attested"
+      },
+      "d<->p": {
+        "ct_count_a": 0,
+        "ct_count_b": 5,
+        "status": "unidirectional_attested"
+      },
+      "e<->u": {
+        "ct_count_a": 2,
+        "ct_count_b": 3,
+        "status": "bidirectional_attested"
+      },
+      "f<->z": {
+        "ct_count_a": 0,
+        "ct_count_b": 0,
+        "status": "inferred_by_closure"
+      },
+      "g<->r": {
+        "ct_count_a": 3,
+        "ct_count_b": 1,
+        "status": "bidirectional_attested"
+      },
+      "h<->v": {
+        "ct_count_a": 2,
+        "ct_count_b": 1,
+        "status": "bidirectional_attested"
+      },
+      "i<->q": {
+        "ct_count_a": 0,
+        "ct_count_b": 2,
+        "status": "unidirectional_attested"
+      },
+      "j<->x": {
+        "ct_count_a": 0,
+        "ct_count_b": 2,
+        "status": "unidirectional_attested"
+      },
+      "k<->o": {
+        "ct_count_a": 9,
+        "ct_count_b": 0,
+        "status": "unidirectional_attested"
+      },
+      "l<->t": {
+        "ct_count_a": 1,
+        "ct_count_b": 5,
+        "status": "bidirectional_attested"
+      },
+      "n<->y": {
+        "ct_count_a": 1,
+        "ct_count_b": 3,
+        "status": "bidirectional_attested"
+      }
+    },
+    "known_constitutionalist_key_overlaps": {
+      "Narvaez2025_Fig1_HiginioAguilar": {
+        "direct_matches_of_26": 0,
+        "max_shifted_matches_of_26": 3
+      },
+      "Narvaez2025_Fig2_IsmaelAguado": {
+        "direct_matches_of_26": 2,
+        "max_shifted_matches_of_26": 4
+      },
+      "Narvaez2025_Fig2_bleed": {
+        "direct_matches_of_26": 0,
+        "max_shifted_matches_of_26": 5
+      },
+      "Narvaez2025_Fig3_CastillaBrito": {
+        "direct_matches_of_26": 0,
+        "max_shifted_matches_of_26": 3
+      },
+      "Narvaez2025_Fig3_bleed": {
+        "direct_matches_of_26": 1,
+        "max_shifted_matches_of_26": 4
+      },
+      "Narvaez2025_Fig4_PedroChapa": {
+        "direct_matches_of_26": 2,
+        "max_shifted_matches_of_26": 3
+      },
+      "Narvaez2025_Fig5_HammekenChina": {
+        "direct_matches_of_26": 6,
+        "max_shifted_matches_of_26": 6
+      },
+      "Narvaez2025_Fig6_CandidoAguilar": {
+        "direct_matches_of_26": 0,
+        "max_shifted_matches_of_26": 3
+      },
+      "Narvaez2025_Fig7_PardioCamara": {
+        "direct_matches_of_26": 2,
+        "max_shifted_matches_of_26": 3
+      },
+      "Narvaez2025_Fig8_JIAguado": {
+        "direct_matches_of_26": 2,
+        "max_shifted_matches_of_26": 4
+      },
+      "Narvaez2025_Fig11_Hardweck": {
+        "direct_matches_of_26": 2,
+        "max_shifted_matches_of_26": 3
+      },
+      "carranza1915_lunes": {
+        "direct_matches_of_26": 2,
+        "max_shifted_matches_of_26": 3
+      },
+      "carranza1915_miercoles": {
+        "direct_matches_of_26": 0,
+        "max_shifted_matches_of_26": 3
+      }
+    },
+    "structural_diagnosis": "Arbitrary 13-pair reciprocal table (Constitutionalist family documented in Narváez 2025 Figs. 1-3 and carranza1915 lunes/miércoles); no match to any published Narváez 2025 or carranza1915 table (max 3-4/26 random overlaps); 11/13 pairs cross the A-M / N-Z midpoint while c<->m and n<->y stay within halves."
+  },
+  "scoring_es_26_ngm": {
+    "model": "models/es_26.ngm",
+    "corpus_mean_lp": -1.87556,
+    "observed_raw62_lp": -2.27202,
+    "observed_p2_37_lp": -2.09941,
+    "null_1a_500_random_involutions": {
+      "n": 500,
+      "seed": 20261228,
+      "null_mean": -7.94174,
+      "null_sd": 0.88594,
+      "z_score": 6.4,
+      "wins": "500/500",
+      "word_rate_obs": 0.8333,
+      "word_rate_null_mean": 0.1185,
+      "word_rate_null_sd": 0.0721,
+      "word_rate_z": 9.909,
+      "word_rate_wins": "500/500"
+    },
+    "null_1b_500_random_permutations": {
+      "n": 500,
+      "seed": 20261228,
+      "null_mean": -8.07322,
+      "null_sd": 0.86757,
+      "z_score": 6.687,
+      "wins": "500/500",
+      "word_rate_obs": 0.8333,
+      "word_rate_null_mean": 0.1083,
+      "word_rate_null_sd": 0.0707,
+      "word_rate_z": 10.257,
+      "word_rate_wins": "500/500"
+    },
+    "null_1c_500_shuffled_ciphertext_under_K": {
+      "n": 500,
+      "seed": 20261228,
+      "null_mean": -5.06601,
+      "null_sd": 0.36383,
+      "z_score": 7.679,
+      "wins": "500/500"
+    },
+    "null_1d_50_equal_budget_blind_SA": {
+      "n": 50,
+      "seed": 19150215,
+      "restarts": 16,
+      "steps": 2500,
+      "null_mean": -3.54438,
+      "null_sd": 0.19544,
+      "observed_key_z": 6.51,
+      "observed_key_wins": "50/50",
+      "blind_sa_real_lp": -2.27202,
+      "blind_sa_real_z": 6.51,
+      "blind_sa_real_wins": "50/50",
+      "blind_sa_real_plaintext": "santoadaviladescuidadosyjugandoalabarajaborrachosellococovonel"
+    }
+  },
+  "six_language_control": {
+    "raw62_ranked": [
+      {
+        "lang": "es",
+        "lp_per_char": -2.27202
+      },
+      {
+        "lang": "it",
+        "lp_per_char": -2.99139
+      },
+      {
+        "lang": "en",
+        "lp_per_char": -3.20001
+      },
+      {
+        "lang": "fr",
+        "lp_per_char": -3.2219
+      },
+      {
+        "lang": "la",
+        "lp_per_char": -3.37912
+      },
+      {
+        "lang": "de",
+        "lp_per_char": -4.04912
+      }
+    ],
+    "p2_37_scores": {
+      "es": -2.09941,
+      "it": -3.50105,
+      "fr": -3.09718,
+      "en": -3.25222,
+      "de": -4.04861,
+      "la": -3.6736
+    },
+    "spanish_rank_raw62": 1
+  },
+  "analytical_combinatorics": {
+    "total_26_letter_involutions_25_double_factorial": 7905853580625,
+    "p_random_involution_exact_match": 1.264885555749117e-13,
+    "p_random_bijection_18_observed_types": 9.997732133322383e-23,
+    "p_6_reverse_pairs_reciprocal_given_forward": 3.583304666895998e-08
+  },
+  "word_checks": [
+    {
+      "ct": "asylks",
+      "raw_pt": "santoa",
+      "in_gutenberg_lex": false,
+      "in_lex_with_proper_name": false
+    },
+    {
+      "ct": "pshqts",
+      "raw_pt": "davila",
+      "in_gutenberg_lex": false,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "puameqpspka",
+      "raw_pt": "descuidados",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "n",
+      "raw_pt": "y",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "xersypk",
+      "raw_pt": "jugando",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "s",
+      "raw_pt": "a",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "ts",
+      "raw_pt": "la",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "wsgsxs",
+      "raw_pt": "baraja",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "wkggsmvka",
+      "raw_pt": "borrachos",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "ut",
+      "raw_pt": "el",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "tkmk",
+      "raw_pt": "loco",
+      "in_gutenberg_lex": true,
+      "in_lex_with_proper_name": true
+    },
+    {
+      "ct": "mkhkyut",
+      "raw_pt": "covonel",
+      "in_gutenberg_lex": false,
+      "in_lex_with_proper_name": false
+    }
+  ]
+}

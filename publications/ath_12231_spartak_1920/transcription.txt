@@ -1,0 +1,124 @@
+# Verbatim Diplomatic Transcription — Catalogue #12231 (ATH -> 3IR & 4CO, 27 Jan – 1 Feb 1920)
+# Archive: Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (CAW-WBH), Warsaw
+# Fonds: NDWP Division II, I.301.8.654, part 4, PDF pp. 36 and 63
+# Key Book: CAW-WBH, NDWP Division II, I.301.8.631, part 5, PDF p. 16 (folio 416, "Спартак" № 20, porucz. Kowalewski dn. 1/I 1920 r.)
+#
+# Primary Sources & Verified SHA-256 Checksums:
+#   I_301_8_654_4.pdf (127,061,647 bytes)
+#     URL: https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf
+#     SHA-256: 5ebffe39b1811058e4bc91ac062e17f5614f579702e90674b56abfd61223ee4d
+#   p036_native.jpg (PDF p. 36, 2564x3354, 730,762 bytes)
+#     URL: https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf#page=36
+#     SHA-256: 53a09e48ccec3becc08c88aa9ab02f51981f4c06f06295640d47ecba40756ef9
+#   p063_native.jpg (PDF p. 63, 2692x3746, 1,017,293 bytes)
+#     URL: https://web.archive.org/web/20200703134450id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_654_4.pdf#page=63
+#     SHA-256: 2cf43d3e13d34ab5f4d2debe5aaf87f5c178c49ee3cb4e6d57f4c8396887ddc8
+#   I_301_8_631_5.pdf (96,554,477 bytes)
+#     URL: https://web.archive.org/web/20200704154922id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_5.pdf#page=16
+#     SHA-256: 62f091e58766f2c13db196ade811df0e3423409fdf12ce16d227f36a48ae9c6a
+#   p016.jpg (I.301.8.631/5 PDF p. 16, folio 416, 2530x4074, 939,021 bytes)
+#     SHA-256: 24c2c154858f813e0ded67309ed2ed39aa4eb29bbfbb34775fc93d780073aa1a
+#
+# Conventions:
+#   - Clear Polish-transliterated Russian words (naöradio, toöka, zapätaä, kawyöki, nr, eqe) are preserved verbatim.
+#   - In Polish radio transliteration of Russian Morse: ö = ч (ch), ä = я (ya), x = ь/ъ.
+#   - Wavy underlines on p. 36 mark uncertain/garbled groups; dots (...) and broken groups on p. 63 mark reception loss.
+#   - Five-figure runs are zero-padded on the right to a multiple of 5 digits.
+
+========================================================================
+MESSAGE 1 — MSG 56 (PDF p. 63, Lwów Station Report 90, 27 January 1920)
+========================================================================
+[Header, typescript:]
+3 ir iz ath nr 56, 17, 36 gr, 27 mmm 1, 12,50 -
+
+[Cipher runs (62 digit pairs, 100% clean, zero garbles):]
+RUN 56.1 (opening, before "kawyöki"):
+01650 50292 59202 09703 68272 97706 66660 38169 24800 86276
+[clear: kawyöki]
+RUN 56.2 (between "kawyöki" and "kawyöki"):
+29622 58265 56944 92900
+[clear: kawyöki -]
+RUN 56.3 (after "kawyöki", before "nr 67"):
+14153 71939 57188 76868
+[clear: nr 67,]
+RUN 56.4 (after "nr 67", before "eqe"):
+89190 64917 20970 39456 06039 78822 26308 80000
+[clear: eqe]
+
+Note: On p. 63, in 56.1 group 5 (`68272`), the middle `2` is written cleanly above a struck digit.
+
+========================================================================
+MESSAGE 2 — MSG 65 (PDF p. 36, Field Station / Warsaw 7, 1 February 1920)
+========================================================================
+[Form header, ink & purple stamp:]
+Radio-Telegram. Otrzymano dn. 1/2 godz. 12 min. 30. Stamp: 1. 2. 20 / Warszawa 7 / ...
+Tekst: 4co izx ath = nr. 65 = 13 = 1/2 = 66 gr = 1/2 r =
+
+[Cipher runs:]
+RUN 65.1 (before "naöradio 3ir ="):
+03000
+[clear: - naöradio 3ir =]
+RUN 65.2 (after "naöradio 3ir =", before "toöka"):
+90770 12095 88096 16518 28041 92720 36300
+[clear: - toöka -]
+RUN 65.3 (after "toöka", before wavy-underlined "1879"; 15 digits = 7 pairs + truncated "3"):
+14618 20343 21503
+[garbled, wavy underline: 1879]
+RUN 65.4 (after wavy "1879", before wavy-underlined "7"; 25 digits = 12 pairs + trailing "0"):
+06490 25462 55103 57657 09650
+[garbled, wavy underline: 7]
+RUN 65.5 (after wavy "7", before "toöka"):
+76020 46584 22920 95500
+[clear: - toöka -]
+RUN 65.6 (after "toöka", before "toöka"):
+94418 71506 34055 40584 92958 52906 87082 36228 75881 86578 02142 61141 94625 01980 14846 14124 75660
+[clear: - toöka -]
+RUN 65.7 (after "toöka", before "toöka"):
+06652 38701 90584 24100
+[clear: - toöka -]
+RUN 65.8 (after "toöka", before wavy-underlined "0818"):
+87737 60204 35279 50877 50647 60992 52945 68711 77850 19002 02943 52700
+[garbled, wavy underline: 0818 ~ Dwie grupy niejasne.]
+
+========================================================================
+MESSAGE 3 — MSG 59 (PDF p. 63, Lwów Station Report 90, 29 January 1920)
+========================================================================
+[Header, typescript — explicit tuning / interference warning:]
+[pencil top: Wysłano Hughesem, fol. 238 / 476]
+3 ir ä ath - 35 nastrojte izmenite smenxchite umenchite wolxnu - 18
+18 nr 59 - 3 ir ä ath 3 ir ä ath .........
+
+[Cipher runs (heavy reception interference, missing/truncated groups noted in source):]
+RUN 59.1 (after ".........", before "r 153.4"; opening lost -> 1-digit offset):
+33237 68383 42097 03926
+[clear/damaged: r 153.4,]
+RUN 59.2 (after "153.4", before "zapätaä"):
+32870 1900
+[clear: zapätaä]
+RUN 59.3 (after "zapätaä", before "zapätaä"):
+67876 27805 88402 99453 39020 38848 06920 68742 28842 51600
+[clear/damaged: zapätaä 6... 2-3 grup brak ..]
+RUN 59.4a (after "2-3 grup brak ..", before "0519."; 45 digits = 22 pairs + truncated "4"):
+74742 21501 31784 90967 40250 94272 40502 14414 31564
+[damaged: 0519.,]
+RUN 59.4b (between "0519." and "504.0"):
+70383 09065
+[damaged: 504.0,]
+RUN 59.4c (after "504.0", before "toöka"):
+16981 81506 66061 03591 78509 20000
+[clear: toöka]
+RUN 59.5 (after "toöka", before "nr 563"):
+15801 98706 64888 75855 97289 23206 83058 00859 15560 12319 87333 98776 16640
+[clear: nr 563,]
+RUN 59.6a (after "nr 563", before "8962, 6940."):
+16650 53116
+[damaged: 8962, 6940.,]
+RUN 59.6b (after "6940.", before "eqe eqe"):
+97819 45606 64535 75430 20151 90649 17170 37106
+[clear: - eqe eqe -]
+
+[Page 63 footer:]
+[Followed by Bureau-glossed 4-digit dispatches nr 57 (28 Jan, 12:00, 46 gr) and nr 58 (28 Jan, 12:00, 41 gr),
+and cross-reference: "poslednää - 3ir iz ath nr 59, 53 gr [45] 18, 17, 17, 50, 50, 13,25 (już odebrana poprzednio)".
+Signed: Nr 90 Dow st Lwów, stop 29 stop 0550 [crossing 06,30] stop kapr Markowski.
+Stamp: Stała Stacja RADIOTELEGRAFICZNA "LWÓW".]

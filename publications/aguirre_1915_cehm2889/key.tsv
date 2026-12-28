@@ -1,0 +1,30 @@
+# CEHM XXI.27.2889.1 (Serapio Aguirre -> Venustiano Carranza, 15 Feb 1915)
+# 13-pair reciprocal involution (26-letter alphabet, omitting Ñ)
+# 6 pairs attested bidirectionally, 6 unidirectionally (fixed by reciprocity), 1 (f<->z) inferred by closure
+cipher	plain	pair	attestation	ct_count
+a	s	a-s	bidirectional_attested	4
+b	w	b-w	unidirectional_attested	0
+c	m	c-m	unidirectional_attested	0
+d	p	d-p	unidirectional_attested	0
+e	u	e-u	bidirectional_attested	2
+f	z	f-z	inferred_by_closure	0
+g	r	g-r	bidirectional_attested	3
+h	v	h-v	bidirectional_attested	2
+i	q	i-q	unidirectional_attested	0
+j	x	j-x	unidirectional_attested	0
+k	o	k-o	unidirectional_attested	9
+l	t	l-t	bidirectional_attested	1
+m	c	c-m	unidirectional_attested	4
+n	y	n-y	bidirectional_attested	1
+o	k	k-o	unidirectional_attested	0
+p	d	d-p	unidirectional_attested	5
+q	i	i-q	unidirectional_attested	2
+r	g	g-r	bidirectional_attested	1
+s	a	a-s	bidirectional_attested	12
+t	l	l-t	bidirectional_attested	5
+u	e	e-u	bidirectional_attested	3
+v	h	h-v	bidirectional_attested	1
+w	b	b-w	unidirectional_attested	2
+x	j	j-x	unidirectional_attested	2
+y	n	n-y	bidirectional_attested	3
+z	f	f-z	inferred_by_closure	0
