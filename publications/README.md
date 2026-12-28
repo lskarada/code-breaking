@@ -33,6 +33,12 @@ The Naples letter is unsigned. The Duke of Sessa is the likely author. The Mantu
 | --- | --- | --- | --- |
 | [Gen. José Ceballos to Minister of War Ignacio Mejía, 9 April 1876 (#11478)](ceballos_11478_tepic_1876/) | 29 of 29 numeric tokens (100.0%) + 6 of 6 cover words | [AHSEDENA XI/481.4/10846 pp. 37–39](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=37) · [XI/481.4/10831 p. 1042](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf#page=1042) | Archival clear-draft alignment (crediting `hunt_2026-12-23`) + 13-letter numeric key recovery (`p = 1.54 × 10⁻¹⁷`) |
 
+### Blind Russian revolutionary cipher edition (submitted 28 December 2026)
+
+| Edition | Coverage as sent | Source records | Method |
+| --- | --- | --- | --- |
+| [Socialist Revolutionary Party Finland Garrison Roster, 15 December 1907 (#11850)](sr_finland_11850_1907/) | 402 of 402 legible fractions (100.0%, 0 unmapped) | [IISG ARCH01038 inv. 743, images 111–113](https://hdl.handle.net/10622/ARCH01038.743) | Ciphertext-only recovery of 9-row non-wrapping Vigenère fraction table (`ЕЛИЗАВЕТА`, 28-letter Russian alphabet, `Z = +12.99σ / +16.03σ`) |
+
 ## Independent checks
 
 - [Le Figaro, Berthe series, 1882](figaro_s5_berthe_1882/) · Three notices and a correction to catalogue #8296. Earlier readings by Reinhard and Daniel Navarro Leiva. [Credit record #2949](https://github.com/dbourdeau/cyphersolver/issues/2949).

@@ -1,0 +1,99 @@
+{
+  "catalogue_id": 11850,
+  "total_tokens": 402,
+  "distinct_tokens": 127,
+  "unmapped_tokens": 0,
+  "out_of_bounds_wraps": 0,
+  "exact_row_ceiling_hits": 5,
+  "exact_row_ceiling_rows": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "zero_leakage_lm_score_per_char": -3.3863,
+  "null_random_keywords_n200": {
+    "n": 200,
+    "real_score": -3.3863,
+    "null_mean": -6.9667,
+    "null_sd": 0.2756,
+    "null_max": -6.1813,
+    "z_score": 12.99,
+    "nulls_beating_real": 0,
+    "p_empirical": "< 0.0050"
+  },
+  "null_random_alphabet_perms_n200": {
+    "n": 200,
+    "real_score": -3.3863,
+    "null_mean": -6.4781,
+    "null_sd": 0.1929,
+    "null_max": -5.8559,
+    "z_score": 16.03,
+    "nulls_beating_real": 0,
+    "p_empirical": "< 0.0050"
+  },
+  "alphabet_ablation": [
+    {
+      "variant": "28_exact_no_j_hs_ss_e",
+      "len": 28,
+      "lm_score_per_char": -3.3863,
+      "wraps": 0,
+      "exact_row_ceiling_hits": 5
+    },
+    {
+      "variant": "29_with_ss",
+      "len": 29,
+      "lm_score_per_char": -3.4295,
+      "wraps": 0,
+      "exact_row_ceiling_hits": 0
+    },
+    {
+      "variant": "30_with_ss_e",
+      "len": 30,
+      "lm_score_per_char": -3.5458,
+      "wraps": 0,
+      "exact_row_ceiling_hits": 0
+    },
+    {
+      "variant": "31_with_hs_ss_e",
+      "len": 31,
+      "lm_score_per_char": -3.4861,
+      "wraps": 0,
+      "exact_row_ceiling_hits": 0
+    },
+    {
+      "variant": "32_modern_ru",
+      "len": 32,
+      "lm_score_per_char": -5.6548,
+      "wraps": 0,
+      "exact_row_ceiling_hits": 0
+    }
+  ],
+  "primary_scans": {
+    "image_111": {
+      "local_filename": "img_111.jpg",
+      "bytes": 299360,
+      "sha256": "b1561ff17ae9960d43b118e76b3c287011d2ac2dc916d0011f9560aa21a9a2da",
+      "iiif_url": "https://access.iisg.amsterdam/iiif/image/53FAD58D-B24E-4A78-AD83-066A326290B8/full/full/0/default.jpg",
+      "handle_url": "https://hdl.handle.net/10622/ARCH01038.743",
+      "role": "recto"
+    },
+    "image_112": {
+      "local_filename": "img_112.jpg",
+      "bytes": 311377,
+      "sha256": "711bb21bf5dd4a482f54a3d0a0d90b9a94f8032144ad64b3526321315e08e35c",
+      "iiif_url": "https://access.iisg.amsterdam/iiif/image/BBC136F3-C2BD-40C2-9FED-60FF1E91E809/full/full/0/default.jpg",
+      "handle_url": "https://hdl.handle.net/10622/ARCH01038.743",
+      "role": "rotated duplicate of image 111"
+    },
+    "image_113": {
+      "local_filename": "img_113.jpg",
+      "bytes": 339964,
+      "sha256": "461ff328289ce7792945f72a0d51e55f8528c77ec888d71cb25bceac0aa8acb9",
+      "iiif_url": "https://access.iisg.amsterdam/iiif/image/1CC4A181-910C-475A-8F94-C06D76E29511/full/full/0/default.jpg",
+      "handle_url": "https://hdl.handle.net/10622/ARCH01038.743",
+      "role": "verso"
+    }
+  }
+}
