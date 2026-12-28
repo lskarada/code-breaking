@@ -1,0 +1,54 @@
+# Catalogue #6281 — Verbatim Transcription
+# Source: CAW-WBH, Division II NDWP, I.301.8.653, part 3, PDF pp. 22-23 (leaves 281-282 / 246-247)
+# Official scan URL: https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=22
+# PDF SHA-256: a17bd547eab5dddae05aac83a47bad403acb7459282e5e8332fd6a8a73152062 (130,685,604 bytes)
+# Intercepting station: Polowa Stacja Radiotelegraficzna No. 6 (tel. kapral Oksza, 25 Feb 1920, 17:00)
+
+[HEADER p. 22]
+Warszawa Sztab Generalny, oddział III/a, Szef Radiotelegrafji W.P. =
+oxe de msk = ____________ litwinoff representant sovietiste
+russe copenhague = numero deux cent soixansept rossia sem dwa de wiat
+wosem nol =
+
+[CIPHER BODY — 197 typed boxes verbatim, row by row]
+# Page 22 (133 boxes: row 1 has 7 boxes, rows 2-15 have 9 boxes each)
+R01: prepo itotl ehacn ezumi ioeoi jcopo opumo
+R02: hslun pnayi rusik naano tdutz toird yopts looev lzlri
+R03: nneev sitii ibrtt isdis kmkta nempl acari ecaa nbvip
+R04: utpt oeanq dknag jdosi zotze heoys vansi ssev pmaie
+R05: orevou euita qioer vtrtn iezey aidia iikrs neosk dndpn
+R06: nanim eiiid ruovi ohnhs aaoot melmc esvoa tltre nsioe
+R07: ennne tiiesb ioyt rtirg egdlr kotco ieyir revbnt reuri
+R08: barjou rivri batrt cnrtj oorog nhell inlua mmahi cador
+R09: igngd eises eises nmesi irzao aadpg aepei ikndv dlilu
+R10: nikro lvuen adesa eayov nuaoo ysogg lnooy iohiq prxov
+R11: pcoda ytrea etone tsetb rlkvu unaae aehmt hieoe sissd
+R12: emaio uvdtm nshv rinmg apntl aodii izevp sviea vglim
+R13: de--c vmzite ioeri suven rnevo noevs zozao oanvh rniap
+R14: prdei hivzt ptpor mvmyt agerd smelr aitgr bizoz ieudj
+R15: psaia gsosn elouz oaian ivoej eisto regap taisp nrbtp
+
+# Page 23 (64 boxes: rows 16-19 have 9, row 20 has 8 with 3 fused boxes, rows 21-22 have 9, row 23 has 2)
+R16: ehmio eicol sopnl irkla aseee ortle rhnka dipsa hsase
+R17: isrgi ioxpe neaut psrgo vangv migiy ospdn rpela icoro
+R18: oomvl aysai eiksy eiauz ueyso oolml eoskl eacca davpe
+R19: odnih aooca cpeov pngrd ircia sihdr ivtve milmp iyoii
+R20: oecov ozneo ncaoh olmmnea oegyizrm odvgaant iomdv pesvi
+R21: livai ibkpe iapil chevn injnh soaol vraco doeea ateen
+R22: -n-re ensuh uooia eeeiq rydsn iaode oarry enoco ileay
+R23: aieee sisao
+
+[FOOTER p. 23]
+= sem dwa de wiat wosem nol. = 25. fevrier 1920 = numero
+405 = tschitscherin = stop dobrze słychac stop 220 grup , nie wiadomo, ile
+brakuje stop Nr.6 stop 25./2. stop 17,00 = tel.kapral Oksza stop
+
+[ORTHOGRAPHIC NOTES ON RAW SCAN]
+- Box 1 ('itotl'): Polish 'ł' printed on typewriter for 'l' (transcribed 'l').
+- Box 14 ('looev'): 'ö' printed on typewriter in 5-letter box 'löoev' (transcribed 'o').
+- Box 106 ('de--c') and Box 186 ('-n-re'): operator typed '-' for missed letters.
+- Box 71-72 ('eises eises'): exact duplicate group.
+- Boxes 59-64 ('revbnt reuri barjou rivri batrt cnrtj'): radio retransmission/false starts of the last 3 groups of sent column k=8 (dropping 59 'revbnt', 61 'barjou', 62 'rivri' leaves the exact 7 groups of k=8).
+- Boxes 172-174 ('olmmnea' [7], 'oegyizrm' [8], 'odvgaant' [8]): 23 letters spanning 5 five-letter slots (25 cells) in sent column k=24, with 2 dropped letters between 'oegyizrm' and 'odvgaant'.
+- Sent column k=0 has 6 received boxes (0..5) and 1 missing five-letter group inserted after Box 0 ('prepo').
+- Total aligned stream: 28 columns x 35 rows = 980 cells, matching indicator ROSSIA 72980 (last 3 digits = 980).

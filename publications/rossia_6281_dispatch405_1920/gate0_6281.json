@@ -1,0 +1,1225 @@
+{
+  "checked_at_utc": "2026-12-28T12:36:27Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "6281",
+  "keywords": [
+    "Litvinov",
+    "405",
+    "277",
+    "ROSSIA"
+  ],
+  "verdict": "BLOCKED_UNVERIFIED_NETWORK",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "3903a8386e6a41758713f5f354c4739471065ff5",
+  "targets_tree_count": 2590,
+  "targets_matches": [
+    "kopp1921no277",
+    "litvinov1921no172",
+    "litvinov1921no182",
+    "litvinov1921no273",
+    "litvinov1921no282",
+    "litvinov1921no300",
+    "litvinov1921no312",
+    "litvinov1921no421",
+    "rossia1920",
+    "rossia1920no367",
+    "wissbier1405"
+  ],
+  "pr_matches": [
+    {
+      "number": 112,
+      "state": "closed",
+      "title": "eckert1862: ledger mssEC 19 pp. 1-7 (catalogue 648) decoded with Cipher Book No. 9 (mssEC 67), 11 of 14 telegrams read, 9 printed in the Official Records (contributed by WAINUT)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/112",
+      "matched_term": "405"
+    },
+    {
+      "number": 170,
+      "state": "closed",
+      "title": "orvilliers1759 (catalogue 543): d'Orvilliers, Cayenne, 10 June 1761, 'entièrement chiffrée et non traduite', read; Guiana code key (contributed by Brice Dudout)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/170",
+      "matched_term": "405"
+    },
+    {
+      "number": 277,
+      "state": "closed",
+      "title": "ariosto1559 (catalogue 2159): Ercole II d'Este to Claudio Ariosto, Ferrara, 23 Apr 1559 (Estense, Campori E, cc. 39-41), key validated by our protocol, read in part (88.8%)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/277",
+      "matched_term": "277"
+    },
+    {
+      "number": 398,
+      "state": "closed",
+      "title": "New target king1797: Rufus King's State Department code (the = 769), rebuilt from the Department's interlinear decipherments and tested on a held-out despatch; No. 29 of 13 Apr 1797 (Sweden) read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/398",
+      "matched_term": "405"
+    },
+    {
+      "number": 403,
+      "state": "closed",
+      "title": "ridolfi1646 (new, catalogue 748): Ludovico Ridolfi to Arcos, Rome 8 May 1646 (AHNOB OSUNA,C.3456,D.107); key proposed by Fable 5.2, validated on held-out p. 5 (0.817 vs 0.487/0.600); read in part 94.0%",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/403",
+      "matched_term": "405"
+    },
+    {
+      "number": 445,
+      "state": "closed",
+      "title": "muzio1550: Girolamo Muzio to Ferrante Gonzaga, Rome, 11 Jan 1550 (catalogue 1564, one letter of the five), with full texts",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/445",
+      "matched_term": "405"
+    },
+    {
+      "number": 545,
+      "state": "closed",
+      "title": "pentz1644: Pentz letters 1644-45 (Glückstadt), key v3 from the contemporary gloss; held-out PASS; 1644 read, 1645 read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/545",
+      "matched_term": "405"
+    },
+    {
+      "number": 549,
+      "state": "closed",
+      "title": "camerarius1630 (new, catalogue 2313): code lists from the contemporary glosses; 442 read via its glossed original 438-440",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/549",
+      "matched_term": "277"
+    },
+    {
+      "number": 567,
+      "state": "closed",
+      "title": "research/dudout_dorffler1773: Dörffler numeric table and three failed measures (issue #493)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/567",
+      "matched_term": "277"
+    },
+    {
+      "number": 759,
+      "state": "closed",
+      "title": "duben1764 (catalogue 1616): Chiffer n:o 1 letter 90R-93L read in part with key_c01 (no period decipherment); 87-89 is not system A",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/759",
+      "matched_term": "405"
+    },
+    {
+      "number": 899,
+      "state": "closed",
+      "title": "graham1806: the 2 Jan 1806 sibling reads in Weber's WE023; the [22 Nov] extract does not",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/899",
+      "matched_term": "405"
+    },
+    {
+      "number": 1045,
+      "state": "closed",
+      "title": "cardona1478 (new, catalogue 2855): Cardona to John II, Trapani, 16 Jul 1478, read in part with a key rebuilt from the glosses of the time; held-out test stamped before it was run, passed",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1045",
+      "matched_term": "405"
+    },
+    {
+      "number": 1171,
+      "state": "closed",
+      "title": "fourquevaux1568 + chauni1567 (new, read in part): two ciphered pieces of the Château de Pau, 1567-1568 — Charles IX's key validated (0.874 vs 0.309); a slow-poisoning plot overheard at Chauny",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1171",
+      "matched_term": "277"
+    },
+    {
+      "number": 1238,
+      "state": "closed",
+      "title": "jablonowski1791 (catalogue 430): key recovered from the Warsaw decipherments of the time; blind pairs No 5 72.5%, No 7 68.5%, No 8 68.4%, No 9 63.9% (under 65%), No 10 70.3%; pooled 69.8%",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1238",
+      "matched_term": "277"
+    },
+    {
+      "number": 1264,
+      "state": "closed",
+      "title": "menzel1633 (catalogue 2191): Menzel to Maximilian I, Hamburg, 23/13 Sept 1633 (BayHStA, Kurbayern Äußeres Archiv 2451, ff. 83-84) — key recovered, pre-registered validation failed, 92.5% of the cipher words sure",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1264",
+      "matched_term": "405"
+    },
+    {
+      "number": 1273,
+      "state": "closed",
+      "title": "sforza1454 (new, catalogue 2945): 75-sign Sforza key, partial reading (442/547 = 80.8%), and c. 201r-v/1454 corrections",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1273",
+      "matched_term": "405"
+    },
+    {
+      "number": 1304,
+      "state": "closed",
+      "title": "Round 12: held PRs merged with notes (#1185, #1171, #1173, #1007) and the arabe2562 write-up",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1304",
+      "matched_term": "277"
+    },
+    {
+      "number": 1310,
+      "state": "closed",
+      "title": "Write-ups: chauni1567 and fourquevaux1568, ibarra1560 portrait note",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1310",
+      "matched_term": "277"
+    },
+    {
+      "number": 1433,
+      "state": "closed",
+      "title": "klingenberg1675: copybook letters of 30 March and 10 April 1675, blind decode with map v4 unchanged (30 March read in part, 170 of 202 words)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1433",
+      "matched_term": "405"
+    },
+    {
+      "number": 1538,
+      "state": "closed",
+      "title": "iskra1901_1903 (leads 4571-4574): Iskra letters 1901-1903, Perepiska docs 266, 449, 517, 1319: Lepeshinskii's final cipher block read with Martov's Gimn key (Lenin's London address); three letters left unread with key constraints",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1538",
+      "matched_term": "277"
+    },
+    {
+      "number": 1541,
+      "state": "closed",
+      "title": "vanhaeften1798: transcription corrections from blind review plate 0812 (12 signs, fraction_read 0.516 → 0.519)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1541",
+      "matched_term": "277"
+    },
+    {
+      "number": 1561,
+      "state": "closed",
+      "title": "dorffler1682p303: one more page of Dörffler's despatch of 6 Dec 1682, read with the original key (catalogue 1772)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1561",
+      "matched_term": "277"
+    },
+    {
+      "number": 1610,
+      "state": "closed",
+      "title": "Contributor follow-up files for #1375, #1376, #1558, #1559, #1567, #1568, #1569",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1610",
+      "matched_term": "405"
+    },
+    {
+      "number": 1637,
+      "state": "closed",
+      "title": "silva1759: settle pba-614_0065/0066 removal-slip foliation, test Maim Reverso & Vide Literam rules, and remove bijective top-K restriction (#2261)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1637",
+      "matched_term": "405"
+    },
+    {
+      "number": 1864,
+      "state": "closed",
+      "title": "Seven Soviet foreign commissariat telegrams from Polish intercepts, 1920",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1864",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 1875,
+      "state": "closed",
+      "title": "Identify the published June 1551 Florence–Ferrara marriage memorandum and covering letter (2328)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1875",
+      "matched_term": "277"
+    },
+    {
+      "number": 1880,
+      "state": "closed",
+      "title": "Identify the published Daily Herald passage in Chicherin’s telegram 279 (6243)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1880",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 1890,
+      "state": "closed",
+      "title": "Regrouped: 1920 Soviet intercepts by key (ROSSIA, SALAMBO, VIOLET, NATISK), superseding #1864, #1868, #1879, #1880",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1890",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 1969,
+      "state": "closed",
+      "title": "Review round 11 Dec 2026: write-ups of the merged targets (29 pages)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1969",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 1976,
+      "state": "closed",
+      "title": "rossia1920: twelve more Moscow–Copenhagen telegrams, February–May 1920",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1976",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 1981,
+      "state": "closed",
+      "title": "perekop1921: Joffe to Chicherin, Riga, 4 Feb 1921 (6784), PEREKOP columnar transposition, read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1981",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 2005,
+      "state": "closed",
+      "title": "Chicherin to Litvinov, dispatch 1586 (December 1919), read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2005",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 2006,
+      "state": "closed",
+      "title": "Chicherin to Litvinov, dispatch 1499 (December 1919), read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2006",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 2012,
+      "state": "closed",
+      "title": "Chicherin to Litvinov, dispatch 53 (January 1920), read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2012",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 2072,
+      "state": "closed",
+      "title": "Chicherin to Litvinov, dispatch 1576 of 15 December 1919, read in part (6239)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2072",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 2079,
+      "state": "closed",
+      "title": "Chicherin to Litvinov, Copenhagen series 82, 17 December 1919, read in part (6241)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2079",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 2115,
+      "state": "closed",
+      "title": "Recover a partial reading of Chicherin’s telegram 278 to Litvinov, 14 February 1920 (6216)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2115",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 2153,
+      "state": "closed",
+      "title": "ROSSIA 1920 · Fourteen partial readings, Moscow to Copenhagen (catalogue 6609, 9472, 9473, 9477, 9485, 9488, 9493, 9496, 9497, 9498, 9502, 9504, 9505, 10618)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2153",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 2154,
+      "state": "closed",
+      "title": "Clarify NATISK, Ibn Saud and Chav sources and align the radio fragment of 6241",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2154",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 2157,
+      "state": "closed",
+      "title": "Add a partial Swedish reading of Riksarkivet image 53 (2246)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2157",
+      "matched_term": "405"
+    },
+    {
+      "number": 2211,
+      "state": "closed",
+      "title": "Dispatch 1577 to Litvinov, 15 December 1919 (9475), read in part with the key from 1499",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2211",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 2311,
+      "state": "closed",
+      "title": "luzhengxiang1907 (new): Lu Zhengxiang, The Hague, 15 Nov 1909, read in the Hong book (catalogue 8572)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2311",
+      "matched_term": "277"
+    },
+    {
+      "number": 2438,
+      "state": "closed",
+      "title": "ANCHAR 1921: key recovered, ten Soviet diplomatic radiograms read (catalogue 669)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2438",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 2454,
+      "state": "closed",
+      "title": "SIRIUS · Chicherin to Kerzhentsev, two Soviet radiograms read in part, March 1921 (7098 and 669)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2454",
+      "matched_term": "277"
+    },
+    {
+      "number": 2562,
+      "state": "closed",
+      "title": "kerlerec1759: transcriptions of four more glossed despatches of 1761 (nos. 247, 256, 263, 277; ANOM COL C13A 42), AI readings",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2562",
+      "matched_term": "277"
+    },
+    {
+      "number": 2586,
+      "state": "closed",
+      "title": "kerlerec1759: transcriptions of four more glossed despatches of 1762 (nos. 279, 284, 308, 332; ANOM COL C13A 43), AI readings",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2586",
+      "matched_term": "277"
+    },
+    {
+      "number": 2657,
+      "state": "closed",
+      "title": "swet1921: add catalogue 11197, 11213, 11202 and 11214 (Kopp nos. 621, 619, 676, 322, 1921), four documents read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2657",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 2885,
+      "state": "closed",
+      "title": "Read in part delahaye1665: four letters of La Haye-Vantelet, Constantinople, Dec 1665 and May-June 1666, in one key (BnF Mélanges de Colbert 134bis and 138), name codes recovered from context",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2885",
+      "matched_term": "405"
+    },
+    {
+      "number": 3010,
+      "state": "closed",
+      "title": "montcalm1757w, dresdenj345 · Class corrections after a record check against the read bar",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3010",
+      "matched_term": "405"
+    },
+    {
+      "number": 3049,
+      "state": "closed",
+      "title": "Add kopp1921no617: catalogue 11195, transcribed, not solved",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3049",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 3052,
+      "state": "closed",
+      "title": "vibejuel1649: Peder Vibe's own key located in the Danish chancery's key register (reading unchanged)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3052",
+      "matched_term": "277"
+    },
+    {
+      "number": 3092,
+      "state": "closed",
+      "title": "litvinov1921no273 (cat. 9031): SWET Nr 273 (17 June 1921, Order 091) read with frozen swet1921 key",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3092",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 3129,
+      "state": "closed",
+      "title": "vandermeer1710 (new): partial key of the number code of Vander Meer, Dutch envoy in Savoy, 1708 and 1710",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3129",
+      "matched_term": "405"
+    },
+    {
+      "number": 3143,
+      "state": "closed",
+      "title": "SWET 1921 (14 dispatches: cat. 9043-9067, 11259-11260): 11 Russian + 3 German/Latin wires",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3143",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 3146,
+      "state": "closed",
+      "title": "SWET 1921 (11 dispatches: cat. 6335, 6343, 8996-9003, 9150-9199): new Orders 078 & 073a + bilingual #6343",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3146",
+      "matched_term": "277"
+    },
+    {
+      "number": 3186,
+      "state": "closed",
+      "title": "burja1921docket917 (cat. 9605): Burja 1921 Soviet naval specialist demobilization deferral order (15 Jan 1921)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3186",
+      "matched_term": "277"
+    },
+    {
+      "number": 3195,
+      "state": "closed",
+      "title": "conklin1925: structural analysis, HD transcription, and controls (cat. 850)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3195",
+      "matched_term": "277"
+    },
+    {
+      "number": 3217,
+      "state": "closed",
+      "title": "eckert1862: Union Cipher No. 10 rebuilt and tested, U3 read, 14 words of 1862 closed",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3217",
+      "matched_term": "277"
+    },
+    {
+      "number": 3238,
+      "state": "closed",
+      "title": "chateauneuf1699 (second reading): the two letters of June 1693, and three code numbers that cancel the group before them",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3238",
+      "matched_term": "405"
+    },
+    {
+      "number": 3302,
+      "state": "closed",
+      "title": "eckertsent1864: fifty-nine War Department telegrams of 1864-65 read (Ford's manager, Booth's papers, Dr. Mudd, Keith of Halifax)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3302",
+      "matched_term": "277"
+    },
+    {
+      "number": 3334,
+      "state": "closed",
+      "title": "ROSSIA / MIR 1919-1920 (6 dispatches: cat. 6212, 6279, 9500, 9506, 9507, 10634): ciphertext-only columnar transposition breaks",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3334",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 3351,
+      "state": "closed",
+      "title": "Chicherin to Litvinov, March 1920 (2 dispatches: cat. 10632 & 10633): ciphertext-only columnar transposition breaks",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3351",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 3365,
+      "state": "closed",
+      "title": "fuentes1605: key v4 passes a fourth held-out test (letter of 8 April 1604) after three failures, already known in clear; key v5 proposed with four more letters (BNE Mss/8695)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3365",
+      "matched_term": "277"
+    },
+    {
+      "number": 3461,
+      "state": "closed",
+      "title": "vandermeer1710: the Turin letter of 24 May 1710 completed from the large scans (306 to 361 groups), key tested on the new passages; already known in clear",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3461",
+      "matched_term": "405"
+    },
+    {
+      "number": 3586,
+      "state": "closed",
+      "title": "rossia1920no367 (new): dispatch 367 to Litvinov, 20 February 1920 (catalogue 12227), column order recovered from the ciphertext alone, read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3586",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 3709,
+      "state": "closed",
+      "title": "hopken1735 / hopken1739: the 1739 table reads the 1736 and 1738 letters, so the two volumes share one first code",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3709",
+      "matched_term": "277"
+    },
+    {
+      "number": 3796,
+      "state": "closed",
+      "title": "dorffler1682oct04 (cat. 1772): Simon Dorffler dispatch of 4 Oct 1682 (R0003594_00276R-00277L)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3796",
+      "matched_term": "277"
+    },
+    {
+      "number": 3816,
+      "state": "closed",
+      "title": "marta1920no765 (cat. 12105): first break of Soviet 1920 MARTA system (Chicherin to Litvinov, 29 May 1920)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3816",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 3942,
+      "state": "closed",
+      "title": "abel1797, normann1801: Abel's second system of 1798 runs on 18 alphabets, and the Batz table fits a report of August 1802, both already known in clear",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3942",
+      "matched_term": "405"
+    },
+    {
+      "number": 3982,
+      "state": "closed",
+      "title": "brito1807, ega1805, saldanha1815 (new): three Portuguese diplomatic ciphers, 1805-1815, already deciphered at the time",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3982",
+      "matched_term": "405"
+    },
+    {
+      "number": 4033,
+      "state": "closed",
+      "title": "moermann1726e (new folder): Bavarian letters from Vienna, May 1726; a rescript with its values written above the numbers confirms the key of moermann1726c on 67 of 68 places; one draft read, three read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4033",
+      "matched_term": "405"
+    },
+    {
+      "number": 4070,
+      "state": "closed",
+      "title": "moermann1724 (new folder): the Cifuentes affair in Vienna, June to December 1724 (Wien 147): four whole Bavarian drafts read in part with the key of mirandola1723",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4070",
+      "matched_term": "277"
+    },
+    {
+      "number": 4140,
+      "state": "closed",
+      "title": "moskva1920 (cat. 12220): upgrade not read -> read in part (279/403 exact, replay & translation)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4140",
+      "matched_term": "277"
+    },
+    {
+      "number": 4144,
+      "state": "closed",
+      "title": "rossia1920no367 (cat. 12227): scan collation on CAW-WBH p. 10 (57/147 -> 72/148 sure, 0 unresolved)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4144",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 4148,
+      "state": "closed",
+      "title": "condestable1675: codes 108 (S. M.) and 109 (S. M. Cesárea) corrected, key v9a; the 1672 letter read, 114 of 120 words",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4148",
+      "matched_term": "277"
+    },
+    {
+      "number": 4188,
+      "state": "closed",
+      "title": "moermann1726c: rest of Wien 159 searched, key checked on 217 words of the time; read in part with a known key",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4188",
+      "matched_term": "405"
+    },
+    {
+      "number": 4351,
+      "state": "closed",
+      "title": "eck1532mar: two name signs settled from the key letter (676 of 711 words)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4351",
+      "matched_term": "405"
+    },
+    {
+      "number": 4371,
+      "state": "closed",
+      "title": "rech1913: Tarruck Wheeler's separate reading compared, 405 of 423 words",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4371",
+      "matched_term": "405"
+    },
+    {
+      "number": 4378,
+      "state": "closed",
+      "title": "stade1710: seven key values confirmed by period decipherments, eight words taken out",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4378",
+      "matched_term": "277"
+    },
+    {
+      "number": 4412,
+      "state": "closed",
+      "title": "swet1921no433 (cat. 12687): SWET-RU radiogram 433 (26 May 1921, Novel Order 046, w=26, 85/85 words, 100% ciphertext-only)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4412",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4475,
+      "state": "closed",
+      "title": "reyes1886: seven 1885 cipher/translation pairs, 14 more groups of the key (addition to reyes1886)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4475",
+      "matched_term": "405"
+    },
+    {
+      "number": 4487,
+      "state": "closed",
+      "title": "Add targets/swet1921no614: Blind confirmation of Novel SWET Order 014 (Nr. 614, 7 Jul 1921, #9176)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4487",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4494,
+      "state": "closed",
+      "title": "Add targets/swet1921no193: SWET-Latin Nr. 193 (5 Apr 1921, Order 071, #11199) + blind N419 & #12696",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4494",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4495,
+      "state": "closed",
+      "title": "Add targets/swet1921no344: Novel 20-col SWET Order 066 ciphertext-only break (Nr. 344, 15 Jul 1921, #6252)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4495",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4504,
+      "state": "open",
+      "title": "Mörmann code: one page and one results record for the whole code; 72 and 558 counted again in all folders",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4504",
+      "matched_term": "277"
+    },
+    {
+      "number": 4519,
+      "state": "closed",
+      "title": "Add targets/swet1921no687: Unpublished 22-col SWET Order 087 scan-direct read (Nr. 687, 21 Jul 1921, #9167)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4519",
+      "matched_term": "405"
+    },
+    {
+      "number": 4521,
+      "state": "closed",
+      "title": "Add targets/swet1921no659: Unpublished 24-col SWET Order 052 bilingual RU->DE read (Nr. 659, 16 Jul 1921, #6339)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4521",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4532,
+      "state": "closed",
+      "title": "aragon1676: fuller reading of Carlos Ortega's papers 5 and 6 (ff. 72-73, f. 660r) from a second copy of the signs, 1277/1427 -> 1298/1426 words, still read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4532",
+      "matched_term": "277"
+    },
+    {
+      "number": 4535,
+      "state": "closed",
+      "title": "Add targets/swet1921latin_no381: First-ever break of SWET-Latin Nr. 381 (Zinoviev/Radek to KPD, Order 011, #11247)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4535",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4542,
+      "state": "closed",
+      "title": "Add targets/swet1921no180a: Unpublished 29-col SWET Order 020 read (Relay 180, 16 Jun 1921, #6672)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4542",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4612,
+      "state": "open",
+      "title": "rossia1920: add 9491 (Chicherin to Litvinov, 25 February 1920), second copies for 6217 and 9477",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4612",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4613,
+      "state": "open",
+      "title": "Add targets/chicherin1919no43: Petrograd to Litvinov, 9 December 1919 (12151), read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4613",
+      "matched_term": "Litvinov"
+    }
+  ],
+  "issue_matches": [
+    {
+      "number": 44,
+      "state": "closed",
+      "title": "BnF fr. 15573 ff. 379-381 (Matignon Cipher-3, 1586): first reading of the     whole despatch published (work in progress)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/44",
+      "matched_term": "277"
+    },
+    {
+      "number": 122,
+      "state": "closed",
+      "title": "Catalogue 649 (Delacroix → Létombe, 25 Messidor an V): full transcription, King had no decipherment, context from Létombe's reply",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/122",
+      "matched_term": "405"
+    },
+    {
+      "number": 367,
+      "state": "closed",
+      "title": "Pointers to sources, 9 Nov (4) (Brice Dudout)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/367",
+      "matched_term": "277"
+    },
+    {
+      "number": 405,
+      "state": "closed",
+      "title": "Solution: row 1564, Girolamo Muzio to Ferrante Gonzaga, Rome 11 Jan 1550 (Estense, Campori, Muzio c.3r)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/405",
+      "matched_term": "405"
+    },
+    {
+      "number": 424,
+      "state": "closed",
+      "title": "Read in part, 75.6% strict on a held-out letter: Biermann's outgoing copybook 1675, letters to Klingenberg (Rigsarkivet TKUA; row 465)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/424",
+      "matched_term": "405"
+    },
+    {
+      "number": 493,
+      "state": "closed",
+      "title": "Catalogue 1773 (Dörffler 1686-89): contemporary interlinear decipherment present; numeric syllabary key, not yet validated",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/493",
+      "matched_term": "277"
+    },
+    {
+      "number": 540,
+      "state": "closed",
+      "title": "Catalogue 2569 (Grubbe 1632) printed in clear; 2565 Pentz: untranscribed verso, failed measure, glossed 1644-45 pages",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/540",
+      "matched_term": "405"
+    },
+    {
+      "number": 696,
+      "state": "closed",
+      "title": "Catalogue 1773 (Dörffler): character-level test on fresh pages, TABLE-C04 holds up",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/696",
+      "matched_term": "277"
+    },
+    {
+      "number": 803,
+      "state": "closed",
+      "title": "Solution: catalogue 756",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/803",
+      "matched_term": "405"
+    },
+    {
+      "number": 810,
+      "state": "closed",
+      "title": "Partial decipherment of Trémais’s 6 November 1759 letter (catalogue 1392)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/810",
+      "matched_term": "405"
+    },
+    {
+      "number": 1161,
+      "state": "closed",
+      "title": "Catalogue 654 · Three Stockholm 1918 telegrams match published code 97/9700 records (indicator 1219)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1161",
+      "matched_term": "405"
+    },
+    {
+      "number": 1206,
+      "state": "closed",
+      "title": "Van Beuningen to Johan de Witt, 2 December 1653 — cipher reading (Nationaal Archief 3.01.17, inv. 2011)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1206",
+      "matched_term": "277"
+    },
+    {
+      "number": 1313,
+      "state": "closed",
+      "title": "New cipher with solution: Riksarkivet K 259 (A0073297) — King Frederick II of Prussia's Personal Cipher to Queen Lovisa Ulrika (1764–1765) and Misfiled Letter 00059R–00060R",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1313",
+      "matched_term": "405"
+    },
+    {
+      "number": 1375,
+      "state": "closed",
+      "title": "Solution: lead 2259 — Lars Cantersten's 1648 Warsaw dispatches (SE/RA/2115/I/5/17, R0003211)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1375",
+      "matched_term": "405"
+    },
+    {
+      "number": 1458,
+      "state": "closed",
+      "title": "Solution: catalogue 3246 (existing decipherment found, with a fuller reading)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1458",
+      "matched_term": "277"
+    },
+    {
+      "number": 1594,
+      "state": "closed",
+      "title": "Solution: catalogue 1616 — C. W. von Düben to Queen Lovisa Ulrika / Gyldenstolpe, bare French letter 90R–93L (28 March 1765, K 259)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1594",
+      "matched_term": "405"
+    },
+    {
+      "number": 1609,
+      "state": "closed",
+      "title": "Solution: catalogue #4936 (Class C, bare Latin secret treaty draft) & Chancery duplicates for #4236 and #4237 (Jessen, Cracow, Aug 1704)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1609",
+      "matched_term": "405"
+    },
+    {
+      "number": 1911,
+      "state": "closed",
+      "title": "Verification: laigue1649 (the prince de Conti's mémoire for Laigue, Paris, 5 March 1649)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1911",
+      "matched_term": "277"
+    },
+    {
+      "number": 2176,
+      "state": "closed",
+      "title": "Fuller reading: rongmi1916 & gongmi1916 (JACAR scan promotions of N02 to 97.8% read, N12 & N08 to 100%, 2-sheet N07 recovery, and 41 restorations)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2176",
+      "matched_term": "405"
+    },
+    {
+      "number": 2361,
+      "state": "closed",
+      "title": "Verification: humphreys1799 (David Humphreys to Timothy Pickering, Madrid, 1799, NARA M31 roll 5 frames 0294 and 0364)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2361",
+      "matched_term": "405"
+    },
+    {
+      "number": 2403,
+      "state": "closed",
+      "title": "Working on: catalogue 657",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2403",
+      "matched_term": "277"
+    },
+    {
+      "number": 2510,
+      "state": "closed",
+      "title": "stade1710: update to our reading, strict recount 277/303 -> 279/303 (+2 -1)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2510",
+      "matched_term": "277"
+    },
+    {
+      "number": 2526,
+      "state": "closed",
+      "title": "Solution: catalogue 5489 — Slovak instructions to Bern and Stockholm, 10–11 September 1944",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2526",
+      "matched_term": "405"
+    },
+    {
+      "number": 2596,
+      "state": "closed",
+      "title": "Fuller reading: targets/luzhengxiang1907 (Catalogue #8567–#8574) — 6 new Hong parallel texts (+91 Grade-C codes, 0 conflicts), #8571 Words:67/65 shift-fix, & untouched Dec 7 double-blind holdout (p = 0.0001)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2596",
+      "matched_term": "6281"
+    },
+    {
+      "number": 2628,
+      "state": "closed",
+      "title": "Catalogue 2530 (Simon de Petkum, 1665): reconstructed A1 key from glossed leaves & first reading of unglossed Image 573 (left page)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2628",
+      "matched_term": "277"
+    },
+    {
+      "number": 2671,
+      "state": "closed",
+      "title": "Catalogue 4703, 4704 (Digby 1645): transcription of Rothwell's partial key (HMC Portland III, 1894) and measured coverage. No new reading",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2671",
+      "matched_term": "405"
+    },
+    {
+      "number": 2819,
+      "state": "closed",
+      "title": "Attempt notes: catalogue 540 (Vallière to Praslin, Algiers, 30 Dec 1767, AN AE/B/I/133 f. 119r-135r): read in part (49% sure), same code as targets/sartine1775",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2819",
+      "matched_term": "405"
+    },
+    {
+      "number": 3005,
+      "state": "closed",
+      "title": "Solution: catalogue 6254",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3005",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 3202,
+      "state": "closed",
+      "title": "New letters read with the fersen1677 key, and key corrections: Fabian von Fersen (Malmö) to Karl XI, July 1676, R0003389",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3202",
+      "matched_term": "277"
+    },
+    {
+      "number": 3445,
+      "state": "closed",
+      "title": "Solution: catalogue 11441, 11442, 11443",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3445",
+      "matched_term": "277"
+    },
+    {
+      "number": 3466,
+      "state": "closed",
+      "title": "Working on: catalogue 11853",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3466",
+      "matched_term": "277"
+    },
+    {
+      "number": 3481,
+      "state": "open",
+      "title": "Solution: catalogue 11853, first two letters (images 66-72 and 121-122)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3481",
+      "matched_term": "277"
+    },
+    {
+      "number": 3539,
+      "state": "closed",
+      "title": "Solution (read in part): 11837, Van Haersolte to Heinsius, Warsaw 1703 (his key survives in The Hague)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3539",
+      "matched_term": "405"
+    },
+    {
+      "number": 3551,
+      "state": "closed",
+      "title": "New witnesses in CAW-WBH I.301.8.653: second reception of dispatch 278, uncatalogued no. 1577",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3551",
+      "matched_term": "ROSSIA"
+    },
+    {
+      "number": 3569,
+      "state": "closed",
+      "title": "Solution (read in part): 12208, Sir Edward Nicholas to the Marquess of Ormond, Antwerp, 22 September 1651 (Lady Ormonde's key of 1649 opens it, 28 of 31 cipher words)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3569",
+      "matched_term": "277"
+    },
+    {
+      "number": 3652,
+      "state": "closed",
+      "title": "New cipher with solution: Kassel, 4° Ms. chem. 96, pp. 274, 276 and 277 (alchemical recipes with the ingredients in cipher, around 1600)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3652",
+      "matched_term": "277"
+    },
+    {
+      "number": 3666,
+      "state": "closed",
+      "title": "Solution: catalogue 226 (spaen1808)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3666",
+      "matched_term": "405"
+    },
+    {
+      "number": 3672,
+      "state": "closed",
+      "title": "Solution: catalogue 12105, MARTA radiogram 765, Chicherin to Litvinov, 29 May 1920 (read in full from the cipher alone)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3672",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 3683,
+      "state": "closed",
+      "title": "Solution: #12194 — Four 1922 Ottoman Turkish Diplomatic Radiograms from Moscow to Angora (NARA M316 Roll 171, Aziz Bey)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3683",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 3689,
+      "state": "closed",
+      "title": "Fuller reading: torstenson1645, the French–Transylvanian treaty of 1645 read to the end (R0001382, images 36 and 38–41)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3689",
+      "matched_term": "277"
+    },
+    {
+      "number": 3738,
+      "state": "closed",
+      "title": "New cipher with solution: Gronovius at Karlsruhe, No 26 (29 Dec 1807) and No 3 (18 Jan 1808), NA 2.01.08/272",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3738",
+      "matched_term": "405"
+    },
+    {
+      "number": 3748,
+      "state": "closed",
+      "title": "New cipher with solution: Charles I to Sir Edward Nicholas, Newark, 16 October 1645, on the Duke of York (150 bare numbers); and two lines of August 1645 whose solution Nicholas struck out",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3748",
+      "matched_term": "277"
+    },
+    {
+      "number": 3785,
+      "state": "closed",
+      "title": "Verification, 2026-12-24: paets1673_1674",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3785",
+      "matched_term": "405"
+    },
+    {
+      "number": 3815,
+      "state": "closed",
+      "title": "New cipher with solution: Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1712, images 55 and 56, two private cipher telegrams of Princess Hohenlohe to her husband, the Bavarian prime minister, Vienna, February 1870",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3815",
+      "matched_term": "405"
+    },
+    {
+      "number": 3821,
+      "state": "open",
+      "title": "Verification, 2026-12-25: delagardie1632, manderstrom1768, likala1789",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3821",
+      "matched_term": "277"
+    },
+    {
+      "number": 3825,
+      "state": "closed",
+      "title": "Further reading: Archbishop Laud to Wentworth, 1635-39 (Works VII): 169 is the Bishop of Derry, \"make all sure for himself\", and the large round numbers are blanks",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3825",
+      "matched_term": "277"
+    },
+    {
+      "number": 3852,
+      "state": "closed",
+      "title": "Fuller reading: the 25 later telegrams of diaz1886, Porfirio Díaz to Bernardo Reyes 1889-1909, 961 of 996 words",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3852",
+      "matched_term": "6281"
+    },
+    {
+      "number": 4005,
+      "state": "closed",
+      "title": "Solution: Sir Edward Nicholas to Charles I from besieged Oxford, 13 May 1646 (BL Add MS 72438 f. 10, DECODE R8624): Fairfax's summons, his siege works, and Prince Rupert's \"flessh wound\"",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4005",
+      "matched_term": "405"
+    },
+    {
+      "number": 4011,
+      "state": "closed",
+      "title": "Fuller reading: sp106r924, Lord Jermyn to Charles I, Paris, 26 January 1646: 8 open numbers left instead of 58 (the fleet, the match with Orange, 5 or 6 thousand men by April)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4011",
+      "matched_term": "405"
+    },
+    {
+      "number": 4032,
+      "state": "closed",
+      "title": "Solution: Two coded despatches of William Vans Murray, The Hague, to Secretary of State Pickering, 28 May 1798 (No. 44) and 1 October 1799 (No. 97), M42 rolls 4 and 5, in the code of `targets/murray1801`: read, but for a few words",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4032",
+      "matched_term": "405"
+    },
+    {
+      "number": 4040,
+      "state": "closed",
+      "title": "Solution: Coded passages in a letter of Thomas Sumter Jr., Rio de Janeiro, to Joel R. Poinsett, Buenos Aires, 15 April 1811 (M121 roll 2), in Code No. 14 of `targets/jefferson1793`: read, but for four numbers and one cut at the page edge",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4040",
+      "matched_term": "405"
+    },
+    {
+      "number": 4080,
+      "state": "closed",
+      "title": "Verification: haersolte1703.html (the 21 cipher numbers of the 11 August letter against the print, and the key entries for them on scans 0102 and 0107)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4080",
+      "matched_term": "405"
+    },
+    {
+      "number": 4109,
+      "state": "closed",
+      "title": "New cipher with solution: Nationaal Archief, The Hague, 1.02.20, inv. 885 (The Hague to Van Dedem, Constantinople, 1798-1802): five coded items, two without a decipherment, all read",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4109",
+      "matched_term": "277"
+    },
+    {
+      "number": 4126,
+      "state": "closed",
+      "title": "New cipher with solution: Gilbert, Affairs in Ireland, vol. II (1880), Appendix III, pp. 204–208 (Relation from Ireland, 13 Apr 1649, Clarendon Papers): \"Coll. Trafford's relation\" (not \"coppy\"), nulls, p. 207",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4126",
+      "matched_term": "277"
+    },
+    {
+      "number": 4163,
+      "state": "open",
+      "title": "seriesg1922 (CAW-WBH 6959, 6960, 6962, 6963): Per-document directed error-channel recovery, primary collation fixes, and N=5,000 null-control validation (41.4% -> 67.2%)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4163",
+      "matched_term": "277"
+    },
+    {
+      "number": 4182,
+      "state": "closed",
+      "title": "Catalogue #12238 (CAW-WBH I.301.8.632/3, pp. 54-72): S_9 Superencipherment Broken Across 5 Telegrams, p. 57 ('16 do 18.') Identified & Errata",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4182",
+      "matched_term": "405"
+    },
+    {
+      "number": 4237,
+      "state": "closed",
+      "title": "The word code of the Mexican War Ministry, 1877-78: one alphabetical list in seven numberings. 11498 and 11497 read with probable words marked; 11484 (p. 36) and 11483 (10 April 1878) in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4237",
+      "matched_term": "6281"
+    },
+    {
+      "number": 4238,
+      "state": "closed",
+      "title": "New cipher with solution: AHSEDENA XI/481.4/11685 and 9920: Naranjo, 5 November 1877, and Treviño, 29 November 1877 (Tamaulipas rising, strangers at Brownsville with Escobedo), and Escudero, 2 April 1878",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4238",
+      "matched_term": "277"
+    },
+    {
+      "number": 4250,
+      "state": "closed",
+      "title": "New cipher with solution: CEHM-Carso CDLIV.2a.1903.11 (Creel & de la Garza to Limantour, Jan 1903): Código X with a private Z-word key, 32 cables read from their contemporary translations",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4250",
+      "matched_term": "277"
+    },
+    {
+      "number": 4252,
+      "state": "closed",
+      "title": "Word code of the Mexican War Ministry, 1877-79, second part: catalogue 11482 and 11483 (9 April 1878) read but for a few numbers, ten more telegrams, and corrections to #4237",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4252",
+      "matched_term": "6281"
+    },
+    {
+      "number": 4285,
+      "state": "closed",
+      "title": "Solution: catalogue 11659 — Complete reading of Civil Governor of Evora Jose Paias 12 August 1927 cipher telegram on the Golpe dos Fifis assassination attempt (PT/MPR/AOC/CX081/007)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4285",
+      "matched_term": "405"
+    },
+    {
+      "number": 4288,
+      "state": "closed",
+      "title": "Solution: Catalogue #12166 (Spring 1920, Moscow NKID to Tashkent TCHK — 750-Group 5-Figure Foreign Policy Dispatch Decoded via Parity-Aligned 98-Entry Homophonic Table)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4288",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4376,
+      "state": "closed",
+      "title": "Catalogue 11503 (Tolentino, 3 June 1879) read in part: the generals of 1879 share the codebook of `plata1879`, each with a fixed shift of the numbers",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4376",
+      "matched_term": "277"
+    },
+    {
+      "number": 4392,
+      "state": "closed",
+      "title": "New cipher with solution: BNE Mss/2043, ff. 72r-73v (Count of Medellín to Cardinal Pascual de Aragón, clear copy on f. 75r), f. 660r in part, and image 496 again (aragon1676)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4392",
+      "matched_term": "277"
+    },
+    {
+      "number": 4417,
+      "state": "closed",
+      "title": "larrey1748: all 266 cipher numbers of the 4 and 5 March 1750 letter typed blind, and the code book inv. 1241 typed in full before any file of yours was opened; everything on the page agrees, and two omissions in the book's own index are new",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4417",
+      "matched_term": "405"
+    },
+    {
+      "number": 4481,
+      "state": "closed",
+      "title": "New cipher with solution: CAW-WBH I.301.8.664 part 4, PDF pp. 123 and 124: Fort Aleksandrovskij to Orenburg, radio no. 303 of 1 March 1922 (key \"Krasnyj\"), about forming special units: pair table found in part, text decoded, read only in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4481",
+      "matched_term": "277"
+    },
+    {
+      "number": 4533,
+      "state": "open",
+      "title": "Solution: catalogue 12042",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4533",
+      "matched_term": "277"
+    },
+    {
+      "number": 4572,
+      "state": "closed",
+      "title": "Solution: Catalogue #9162 — SWET Radiogram 616 (7 July 1921, Viktor Kopp to Chicherin, Order `028`: SS *Transbalt*, Reichstag POW Ratification & Destroyer Escort)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4572",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4604,
+      "state": "open",
+      "title": "Solution: catalogue 9490 (Chicherin to Litvinov, 23 February 1920): the English text of Lenin's answers to Karl von Wiegand",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4604",
+      "matched_term": "Litvinov"
+    },
+    {
+      "number": 4609,
+      "state": "open",
+      "title": "vanhaeften1798 inv. 250 No 10: all 1,017 cipher groups of the 18 February 1809 letter typed as a second reading; 1,002 agree, two of my three differences are my own misreadings, and at L28.12 my second look favours 601+ over 607+",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4609",
+      "matched_term": "405"
+    },
+    {
+      "number": 4620,
+      "state": "open",
+      "title": "Solution: catalogue 11478 — Gen. José Ceballos (Guadalajara) to Minister of War Ignacio Mejía, 9 April 1876 (archival clear-draft resolution AHSEDENA XI/481.4/10831 p. 1042 & 13-letter numeric key recovery)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4620",
+      "matched_term": "277"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/6281.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 6281: Chicherin to Litvinov in Copenhagen, cipher dispatch no. 405 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-28T12:37:34Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "Litvinov 405 277 ROSSIA"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "litvinov 405 277 rossia chicherin cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "litvinov 405 277 rossia decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 405 Litvinov 405 277 ROSSIA"
+      }
+    ],
+    "verdict": "INCOMPLETE_CHECK",
+    "elapsed_s": 35.6,
+    "source_budget_s": 35.0,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": [
+      "crossref[decipherment_focus]: api.crossref.org: retry backoff exceeds remaining source budget",
+      "crossref[title_combined]: source wall-clock budget exceeded (35.0s)",
+      "zenodo[primary]: The read operation timed out",
+      "zenodo[cipher_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+      "zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+    ]
+  },
+  "catalogue_audit": null,
+  "errors": [
+    "academic_literature: crossref[decipherment_focus]: api.crossref.org: retry backoff exceeds remaining source budget",
+    "academic_literature: crossref[title_combined]: source wall-clock budget exceeded (35.0s)",
+    "academic_literature: zenodo[primary]: The read operation timed out",
+    "academic_literature: zenodo[cipher_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+    "academic_literature: zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+  ]
+}

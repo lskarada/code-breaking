@@ -1,0 +1,26 @@
+{
+  "catalogue_id": 6281,
+  "title": "Chicherin to Litvinov in Copenhagen, cipher dispatch no. 405 (25 February 1920)",
+  "system": "ROSSIA single columnar transposition, complete rectangle",
+  "indicator": "ROSSIA 72980",
+  "width": 28,
+  "rows": 35,
+  "length": 980,
+  "key_origin": "Pre-existing frozen ROSSIA K28 order shared with catalogues #6276, #6603, and #9498 (targets/rossia1920/keys.json, 0 key parameters fitted to #6281; also independently recovered 28/28 blind at cyclic shift 0 from #6281 ciphertext alone)",
+  "readout_order_zero_based": [2, 18, 23, 27, 25, 10, 7, 11, 21, 3, 4, 14, 19, 1, 8, 15, 16, 5, 20, 6, 13, 24, 26, 0, 12, 9, 22, 17],
+  "key_numbers_left_to_right_one_based": [24, 14, 1, 10, 11, 18, 20, 7, 15, 26, 6, 8, 25, 21, 12, 16, 17, 28, 2, 13, 19, 9, 27, 3, 22, 5, 23, 4],
+  "alignment": {
+    "raw_boxes": 197,
+    "inserted_missing_5cell_groups_before_raw_index": [1],
+    "dropped_retransmitted_or_duplicate_box_indices": [59, 61, 62, 72],
+    "fused_boxes_172_173_174_cells": 25,
+    "fused_boxes_edition_layout": "olmmneaoegyizrm??odvgaant",
+    "malformed_4_or_6_char_box_indices_masked_in_strict": [23, 25, 32, 34, 53, 54, 99, 107]
+  },
+  "provenance": {
+    "archive": "CAW-WBH, Division II NDWP, I.301.8.653, part 3, PDF pp. 22-23 (leaves 281-282 / 246-247)",
+    "scan_url": "https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=22",
+    "pdf_bytes": 130685604,
+    "pdf_sha256": "a17bd547eab5dddae05aac83a47bad403acb7459282e5e8332fd6a8a73152062"
+  }
+}

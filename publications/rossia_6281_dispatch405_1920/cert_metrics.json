@@ -1,0 +1,59 @@
+{
+  "catalogue_id": 6281,
+  "width": 28,
+  "rows": 35,
+  "length": 980,
+  "key_origin": "Pre-existing frozen ROSSIA K28 order shared with catalogues #6276, #6603, and #9498 (targets/rossia1920/keys.json, 0 key parameters fitted to #6281; also independently recovered 28/28 blind at cyclic shift 0 from #6281 ciphertext alone)",
+  "lexical_words_total": 146,
+  "lexical_words_exact_raw_edition": 80,
+  "lexical_words_exact_raw_strict": 66,
+  "raw_char_agreement_edition": "889/929 (95.69%)",
+  "controls_strict_masked_906": {
+    "known_cells": 906,
+    "total_cells": 980,
+    "true_score": -2.75668,
+    "random_keys_2000": {
+      "mean": -4.95696,
+      "sd": 0.12464,
+      "max": -4.51378,
+      "z": 17.65,
+      "exceedances": 0
+    },
+    "shuffled_ct_500": {
+      "mean": -4.99301,
+      "sd": 0.10942,
+      "max": -4.63852,
+      "z": 20.44,
+      "exceedances": 0
+    },
+    "single_swaps_378": {
+      "best_swap": -2.79073,
+      "margin": 0.03405,
+      "beating": 0
+    }
+  },
+  "controls_edition_929": {
+    "known_cells": 929,
+    "total_cells": 980,
+    "true_score": -2.73535,
+    "random_keys_2000": {
+      "mean": -4.948,
+      "sd": 0.11789,
+      "max": -4.54253,
+      "z": 18.77,
+      "exceedances": 0
+    },
+    "shuffled_ct_500": {
+      "mean": -5.00626,
+      "sd": 0.09938,
+      "max": -4.70439,
+      "z": 22.85,
+      "exceedances": 0
+    },
+    "single_swaps_378": {
+      "best_swap": -2.89988,
+      "margin": 0.16453,
+      "beating": 0
+    }
+  }
+}
