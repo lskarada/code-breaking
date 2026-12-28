@@ -1,0 +1,332 @@
+{
+  "checked_at_utc": "2026-12-28T12:08:57Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "8529",
+  "keywords": [
+    "Krassin",
+    "1545",
+    "11441",
+    "awnet"
+  ],
+  "verdict": "BLOCKED_UNVERIFIED_NETWORK",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "3903a8386e6a41758713f5f354c4739471065ff5",
+  "targets_tree_count": 2590,
+  "targets_matches": [
+    "capilupi1545",
+    "krassin1921"
+  ],
+  "pr_matches": [
+    {
+      "number": 226,
+      "state": "closed",
+      "title": "capilupi1545 and vittoria1686: Camillo Capilupi 1545 (catalogue 1565) and Vittoria Gonzaga 1686-91 (catalogue 1570), both read in part, cc. 48 and 49r not read (contributed by WAINUT)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/226",
+      "matched_term": "1545"
+    },
+    {
+      "number": 497,
+      "state": "closed",
+      "title": "capilupi1546: catalogue 1555 (Ippolito Capilupi 1546), system Y read, key measured on a held-out folio",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/497",
+      "matched_term": "1545"
+    },
+    {
+      "number": 621,
+      "state": "closed",
+      "title": "figueroa1534 (catalogue 744): key validated on a held-out page (0.873); five 1553 letters transcribed and decoded, 60-75% of words read, not yet read",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/621",
+      "matched_term": "1545"
+    },
+    {
+      "number": 673,
+      "state": "closed",
+      "title": "figueroa1534: shape sheet 312e and ARB8e recount of the five 1553 letters",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/673",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1553,
+      "state": "closed",
+      "title": "Round 27: hill1893, santacruz1632/1634, borch1777 written up; contributor filings",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1553",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1728,
+      "state": "closed",
+      "title": "Castillo #4375: second causa, landing-day sign test and frozen recto-to-verso result",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1728",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1823,
+      "state": "closed",
+      "title": "Castillo #4375: check the freight wording, the 520/530 discrepancy and the town passage",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1823",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1986,
+      "state": "closed",
+      "title": "Castillo #4375 · Check the price and capacity from repeated signs alone",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1986",
+      "matched_term": "1545"
+    },
+    {
+      "number": 2275,
+      "state": "closed",
+      "title": "MIR 95420 · Radio 159 for Krasin via Reval, 10 December 1919, decoded, not read (9561)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2275",
+      "matched_term": "8529"
+    },
+    {
+      "number": 3921,
+      "state": "closed",
+      "title": "Add 4 May–Jun 1742 Höpken Code 3 pages (R0003637_00231–00244) to targets/hopken1740_code3/",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3921",
+      "matched_term": "1545"
+    }
+  ],
+  "issue_matches": [
+    {
+      "number": 178,
+      "state": "closed",
+      "title": "Catalogue 502 (Niccolò Secco → Ferdinand I, Adrianople, 10 Nov 1545): deciphered between the lines and edited in Austro-Turcica (1995)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/178",
+      "matched_term": "1545"
+    },
+    {
+      "number": 370,
+      "state": "closed",
+      "title": "Solution: catalogue 669, two figure radiograms read (Krassin Nr 451, Lutowinoff Nr 523; M316 roll 43 frames 0427-0428, 0432)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/370",
+      "matched_term": "Krassin"
+    },
+    {
+      "number": 618,
+      "state": "closed",
+      "title": "Imperial Cipher of 1544–1554 (gonzaga1549, vargas1552, ferrante1549) and the period table AGS D/00203 no. 243 of 1545",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/618",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1125,
+      "state": "closed",
+      "title": "Lead 1564 (Gosellini → Ferrante Gonzaga): the cipher is in cc. 11-14 (8 May 1555), not cc. 7-10",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1125",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1469,
+      "state": "closed",
+      "title": "Fuller reading: oxenstierna1633 (R4339) is printed, fully deciphered, in AOSB II:14 (2012); the key is DECODE R4126",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1469",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1519,
+      "state": "closed",
+      "title": "Leads: 13 cipher items from our visual sweep (TAMIS), 2-8 Dec 2026 (BnF, Nationaal Archief, BL, Beinecke, NARA, PARES, a sale catalogue)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1519",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1545,
+      "state": "closed",
+      "title": "Solution: catalogue 4395 — Philip IV to Santa Cruz, 24 June 1632 (read in part)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1545",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1650,
+      "state": "closed",
+      "title": "R5640 (Francia 346 f. 237v): partial reading + proposed values; R73 766^/866^ pinned from R72",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1650",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1884,
+      "state": "closed",
+      "title": "Leads 1557, 1558 and 2163: status of three Autografoteca Campori items (Lodovico Media Library)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1884",
+      "matched_term": "1545"
+    },
+    {
+      "number": 1919,
+      "state": "closed",
+      "title": "Verification: krassin1921 (Krassin's Nr 451 and Lutovinov's Nr 523, Berlin to Moscow, 1921): image check of the transcription",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1919",
+      "matched_term": "Krassin"
+    },
+    {
+      "number": 2238,
+      "state": "closed",
+      "title": "Verification: reyes1886 (Bernardo Reyes to Ignacio Revueltas, Monterrey, 1 April 1886, CEHM DLI.4.634.1)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2238",
+      "matched_term": "1545"
+    },
+    {
+      "number": 2347,
+      "state": "closed",
+      "title": "Verification: r4817 (Cipher flyleaf note, ZB Zürich SCH R 201, book dated 1618)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2347",
+      "matched_term": "1545"
+    },
+    {
+      "number": 2361,
+      "state": "closed",
+      "title": "Verification: humphreys1799 (David Humphreys to Timothy Pickering, Madrid, 1799, NARA M31 roll 5 frames 0294 and 0364)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2361",
+      "matched_term": "1545"
+    },
+    {
+      "number": 2377,
+      "state": "closed",
+      "title": "Verification: portstemarie1729 (British agent at Port Sainte-Marie to the Duke of Newcastle, c. July 1729, Huntington mssBLA 191 p. 5, catalogue 826)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2377",
+      "matched_term": "1545"
+    },
+    {
+      "number": 3388,
+      "state": "open",
+      "title": "Catalogue: 72 entries to take off the open list (already read, duplicates, not ciphers); a status note or counted: false does not close them",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3388",
+      "matched_term": "1545"
+    },
+    {
+      "number": 3432,
+      "state": "closed",
+      "title": "Verification: kassel1594.html (catalogue 11858), an independent reading with one correction",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3432",
+      "matched_term": "1545"
+    },
+    {
+      "number": 3445,
+      "state": "closed",
+      "title": "Solution: catalogue 11441, 11442, 11443",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3445",
+      "matched_term": "11441"
+    },
+    {
+      "number": 3786,
+      "state": "closed",
+      "title": "Solution: #1555 (capilupi1546, System X) — Ippolito Capilupi to Ferrante Gonzaga, 1546 (03r & 09r: XY4-/XY5- syllabary + 18-letter key, M=0.7934)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3786",
+      "matched_term": "1545"
+    },
+    {
+      "number": 3814,
+      "state": "closed",
+      "title": "Solution: bavariatelegraph1863, the legation's own code book of 1827 found and every open piece read",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3814",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4040,
+      "state": "closed",
+      "title": "Solution: Coded passages in a letter of Thomas Sumter Jr., Rio de Janeiro, to Joel R. Poinsett, Buenos Aires, 15 April 1811 (M121 roll 2), in Code No. 14 of `targets/jefferson1793`: read, but for four numbers and one cut at the page edge",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4040",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4095,
+      "state": "closed",
+      "title": "New cipher with solution: US National Archives, M34 roll 9, frame 0053: Timothy Pickering to Oliver Ellsworth, private, 6 January 1800, read in full, with a rebuilt key for the code (910 = the, Weber's WE026)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4095",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4108,
+      "state": "closed",
+      "title": "New cipher with solution: Nationaal Archief, The Hague, 2.01.08, inv. 395 (Van Reede to Griesheim, 1791-1794): number groups for show, text in lemon ink",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4108",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4129,
+      "state": "closed",
+      "title": "Verification: hopken1740_code3.html (80 cipher groups of R0003637 images 00371 and 00372, bare pages added on 25 December, decoded with a key committed on 7 December)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4129",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4235,
+      "state": "closed",
+      "title": "Fuller reading: pinckney1793 (State Department Code No. 16): 74 values, 45 of them with a word written at the time, and corrections; Pinckney, 28 August 1793, from 29 to 35 of 40 whole words",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4235",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4244,
+      "state": "closed",
+      "title": "Verification: hard1678.html (Karl XI to Carl Hård, Ljungby, 22 April 1678, A0040371 image 269: all 212 groups typed blind by another model family; the 12 places your review left unchecked, looked at on the image)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4244",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4252,
+      "state": "closed",
+      "title": "Word code of the Mexican War Ministry, 1877-79, second part: catalogue 11482 and 11483 (9 April 1878) read but for a few numbers, ten more telegrams, and corrections to #4237",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4252",
+      "matched_term": "1545"
+    },
+    {
+      "number": 4268,
+      "state": "closed",
+      "title": "sperling1678: two key values to change, 27 = st and 121 = p, from Bonde's key where the chancery wrote the words (Christianstadh, knapt); and all 302 cipher numbers of 17 July and 12, 14 and 21 August 1678 typed blind, 293 of 302 the same as yours",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4268",
+      "matched_term": "1545"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/8529.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 8529: Dispatch 1545 to Krassin at the Russian delegation, series 25 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-28T12:10:02Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "Krassin 1545 11441 awnet"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "krassin 1545 11441 awnet delegation cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "krassin 1545 11441 awnet decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "Dispatch 1545 to Krassin at the Russian delegation, series 25 Krassin 1545 11441 awnet"
+      }
+    ],
+    "verdict": "INCOMPLETE_CHECK",
+    "elapsed_s": 35.62,
+    "source_budget_s": 35.0,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": [
+      "crossref[title_combined]: api.crossref.org: retry backoff exceeds remaining source budget",
+      "zenodo[primary]: The read operation timed out",
+      "zenodo[cipher_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+      "zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+    ]
+  },
+  "catalogue_audit": null,
+  "errors": [
+    "academic_literature: crossref[title_combined]: api.crossref.org: retry backoff exceeds remaining source budget",
+    "academic_literature: zenodo[primary]: The read operation timed out",
+    "academic_literature: zenodo[cipher_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+    "academic_literature: zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+  ]
+}

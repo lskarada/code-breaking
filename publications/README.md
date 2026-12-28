@@ -39,6 +39,7 @@ The Naples letter is unsigned. The Duke of Sessa is the likely author. The Mantu
 | --- | --- | --- | --- |
 | [Socialist Revolutionary Party Finland Garrison Roster, 15 December 1907 (#11850)](sr_finland_11850_1907/) | 402 of 402 legible fractions (100.0%, 0 unmapped) | [IISG ARCH01038 inv. 743, images 111–113](https://hdl.handle.net/10622/ARCH01038.743) | Ciphertext-only recovery of 9-row non-wrapping Vigenère fraction table (`ЕЛИЗАВЕТА`, 28-letter Russian alphabet, `Z = +12.99σ / +16.03σ`) |
 | [Dispatch 1540, Nowoświęciany Relay 1135, 11 December 1919 (#8528)](caw_8528_dispatch1540_1919/) | 64 of 64 content words (418 cells = 22 × 19, 0 unmapped columns) | [CAW–WBH I.301.8.665 part 1, PDF p. 94](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94) | Single columnar transposition (`chicherin1919no1499` 22-col order, zero refit, exact 418-cell tape alignment, `Z = +9.79σ / +10.10σ`, `0/231` swaps) |
+| [Dispatch 1545 to Krassin at Tartu, MIR 11441, 12 December 1919 (#8529)](krassin_8529_dispatch1545_1919/) | 63 of 63 content words (441 cells = 21 × 21, 0 unmapped columns) | [CAW–WBH I.301.8.665 part 1, PDF pp. 99–100](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=99) | Ciphertext-only blind recovery of new 21-col `MIR` key #11 (`Z = +13.81σ / +15.01σ`, `0/210` swaps) |
 
 ## Independent checks
 

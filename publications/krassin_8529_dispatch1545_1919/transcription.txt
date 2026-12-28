@@ -1,0 +1,30 @@
+# Dispatch 1545 to Krassin at the Russian Delegation (Yourieff/Tartu), Series 25 (12 December 1919)
+# Catalogue ID: #8529
+# Archive: Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (CAW-WBH), Warsaw,
+#          Division II NDWP, I.301.8.665, part 1, PDF pp. 99-100 (stamped pencil folios 98/82 and 99).
+# Source URL: https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=99
+# PDF SHA-256: 1a5716a58375c0caf4affcdcf9cd2338f7b1a047c5d8b38ae01c7682195d4afb
+#
+# Header (p. 99, clear Hughes tape):
+#   minska bezno 14/12=
+#   =" eln " de ptg "= ss = no 183 w 109 12/12 23 r 10= reval pour
+#   yourieff delegation russe krassine = numero vingth cinq stop mir
+#   1141
+#
+# Verbatim cipher body tokens (p. 99 L3-L10 and p. 100 L1, between 1141 and 11441 mirstop):
+awnet aluee epiri nolto tnoco ankdc nohca eszur eseac iauev
+vnhao cvvos peipa eirgv osoda ikion inlrs yiemr icemo piisa
+vfsuh ldrtv xtooo icmhz kskxm iraam eaarah ouehi ioman nshis
+ncidb peits roaet nonxo dkaoi dhvsr aeoai aazoi xerso tixit epgin
+ohatae otten cdxen hvkas isuam antpr ivii rerli aocce nnozo
+rocer bpiit svkam edkoa tusmr vndpn sthoi divvn ovtp ipoel iaeei
+iilex nekoc ikoo tisst vuniv pevfy sneoc igsei mrxox niddo pihoi
+rimoi ztapt svsov theav ahaso adtly iitce inuor pslr hcist
+# --- PDF p. 100 ---
+anica troih xeiia rynra baeaa ex
+#
+# Footer (p. 100, clear Hughes tape):
+#   11441 mirstop nr 1545 12
+#   decembrf 19 r uwaga slychac zle w dalszym odbior
+#   przeszkodzila stacia " wil " odbior dobry stop no 1 stop
+#   13/12 12 15 kpl bukrant

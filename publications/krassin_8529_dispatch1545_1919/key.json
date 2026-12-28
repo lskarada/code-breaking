@@ -1,0 +1,83 @@
+{
+  "catalogue_id": 8529,
+  "title": "Dispatch 1545 to Krassin at the Russian delegation (Yourieff/Tartu), series 25, 12 December 1919",
+  "cipher_family": "Soviet December 1919 MIR single columnar transposition (brand-new 21-column key #11, 21x21 exact square)",
+  "cipher": "MIR",
+  "key_number": "11",
+  "indicator": "MIR 11441",
+  "opening_indicator_printed": "mir 1141",
+  "closing_indicator_printed": "11441 mirstop",
+  "length": 441,
+  "width": 21,
+  "rows": 21,
+  "order": [
+    18,
+    2,
+    7,
+    11,
+    4,
+    8,
+    13,
+    15,
+    19,
+    5,
+    16,
+    6,
+    10,
+    0,
+    9,
+    20,
+    14,
+    17,
+    3,
+    12,
+    1
+  ],
+  "order_source": "Blind ciphertext-only recovery via simulated annealing over 21-column permutations (novel MIR key #11, distinct from 1499/1576/1586/1673/ROSSIA)",
+  "order_convention": "Write plaintext row-by-row across 21 columns (21 rows = 441 cells). Transmit columns top-to-bottom in sequence order[k] (0-based).",
+  "alignment_convention": "Zero-based token indices on verbatim transcription.txt (ignoring comment lines) before edits; apply in descending index order.",
+  "alignment": {
+    "26": {
+      "before": "eaarah",
+      "after": ["earah"],
+      "note": "6-letter group on p. 99 L5; duplicated 'a' dropped"
+    },
+    "41": {
+      "before": "ohatae",
+      "after": ["oatae"],
+      "note": "6-letter group on p. 99 L7; intrusive 'h' dropped"
+    },
+    "47": {
+      "before": "ivii",
+      "after": ["ivii?"],
+      "note": "4-letter group followed by blank gap on p. 99 L7"
+    },
+    "59": {
+      "before": "ovtp",
+      "after": ["ovtp?"],
+      "note": "4-letter group on p. 99 L8"
+    },
+    "64": {
+      "before": "ikoo",
+      "after": ["ik?oo"],
+      "note": "4-letter group on p. 99 L9; 1 missing letter before 'oo'"
+    },
+    "81": {
+      "before": "pslr",
+      "after": ["ps?lr"],
+      "note": "4-letter group followed by blank gap on p. 99 L10; 1 missing letter before 'lr'"
+    },
+    "88": {
+      "before": "ex",
+      "after": ["e"],
+      "note": "Final cell 441 ('e' at R20C01); trailing 'x' is the 1-letter end-of-body trailer before closing '11441 mirstop'"
+    }
+  },
+  "primary_source": {
+    "archive": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (CAW-WBH), Warsaw",
+    "shelfmark": "Division II NDWP, I.301.8.665, part 1, PDF pp. 99-100",
+    "url": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=99",
+    "pdf_bytes": 137177515,
+    "pdf_sha256": "1a5716a58375c0caf4affcdcf9cd2338f7b1a047c5d8b38ae01c7682195d4afb"
+  }
+}
