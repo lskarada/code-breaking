@@ -85,6 +85,49 @@ class TestCreditParser(unittest.TestCase):
             with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
                 parse_profile(build_profile(**kwargs), "Sample Author")
 
+    def test_redesigned_pg_person_profile_format(self):
+        html = (
+            '<!doctype html><html><body>'
+            '<section class="hero phero"><h1>Sample Author</h1>'
+            '<p class="rkline"><b>#31</b> of 269 by points &middot; 100,796 points &middot; '
+            '<a href="people/sample.html#points">How points work</a></p>'
+            '<ul class="ribbon">'
+            '<li><a href="#work"><b>4</b><span>targets</span></a></li>'
+            '<li><a href="#work"><b>1</b><span>full solves</span></a></li>'
+            '<li><a href="#work"><b>2</b><span>solutions</span></a></li>'
+            '<li><a href="#work"><b>1</b><span>checks</span></a></li>'
+            '</ul></section><main><ul class="wlist">'
+            '<li data-r="solution"><details><summary>'
+            '<span class="wl-y">1927</span>'
+            '<span class="wl-t"><a href="item1.html">Alpha &amp; Beta</a><small>solution</small></span>'
+            '<span class="wl-m">external key</span><span class="wl-e">complete</span>'
+            '</summary><div class="wl-d"><p><a href="item1.html">Write-up</a></p></div></details></li>'
+            '<li data-r="solution"><details><summary>'
+            '<span class="wl-y">1920</span>'
+            '<span class="wl-t"><a href="item2.html">Gamma</a><small>solution</small></span>'
+            '<span class="wl-m">ct</span><span class="wl-e"><span title="83%">partial, 83%</span></span>'
+            '</summary></details></li>'
+            '<li data-r="verification"><details><summary>'
+            '<span class="wl-y">1882</span>'
+            f'<span class="wl-t"><a href="{NOTES}item3">Delta</a><small>verification</small></span>'
+            '<span class="wl-m">existing</span><span class="wl-e">complete</span>'
+            '</summary></details></li>'
+            '<li data-r="key or decipherment used"><details><summary>'
+            '<span class="wl-y">1683</span>'
+            f'<span class="wl-t"><a href="{NOTES}item4">Epsilon</a><small>key or decipherment used</small></span>'
+            '<span class="wl-m">adjpt</span><span class="wl-e">complete</span>'
+            '</summary></details></li>'
+            '</ul></main></body></html>'
+        )
+        res = parse_profile(html, "Sample Author")
+        self.assertEqual((res["rank"], res["contributors"], res["points"]), (31, 269, 100796))
+        self.assertEqual(res["entries"], [
+            {"source": "page", "slug": "item1", "title": "Alpha & Beta", "role": "full"},
+            {"source": "page", "slug": "item2", "title": "Gamma", "role": "partial"},
+            {"source": "notes", "slug": "item3", "title": "Delta", "role": "check"},
+            {"source": "notes", "slug": "item4", "title": "Epsilon", "role": "reuse"},
+        ])
+
 
 class TestCreditUpdates(unittest.TestCase):
     def setUp(self):

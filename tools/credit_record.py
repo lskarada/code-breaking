@@ -38,6 +38,10 @@ class Profile(HTMLParser):
         self.row = None
         self.rows = []
         self.capture = None
+        self.in_summary = False
+        self.in_wlt = False
+        self.wle_depth = 0
+        self.rkline_chunks = None
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -46,8 +50,16 @@ class Profile(HTMLParser):
             self.start(tag, "name")
         if tag == "aside" and "prank" in classes:
             self.group = "rank"
-        if tag == "ul" and ("ribbon" in classes or {"wl", "cqueue"} <= classes):
-            self.group = "counts" if "ribbon" in classes else "entries"
+        if tag == "p" and "rkline" in classes:
+            require(self.rkline_chunks is None, "Duplicate rank line")
+            self.rkline_chunks = []
+        if tag == "ul" and ("ribbon" in classes or {"wl", "cqueue"} <= classes or "wlist" in classes):
+            if "ribbon" in classes:
+                self.group = "counts"
+            elif "wlist" in classes:
+                self.group = "wlist"
+            else:
+                self.group = "entries"
         if self.group == "rank":
             if tag == "p":
                 self.rank_field = next(iter(classes & {"rk-k", "rk-n", "rk-s"}), None)
@@ -71,24 +83,79 @@ class Profile(HTMLParser):
                     self.row["status"] = classes & {"solved", "partial", "na"}
                 if tag == "span" and classes & {"t", "b"}:
                     self.start(tag, "title" if "t" in classes else "role")
+        elif self.group == "wlist":
+            if tag == "li":
+                self.row = {"data_role": attrs.get("data-r") or "", "wle_chunks": []}
+                self.in_summary = False
+                self.in_wlt = False
+                self.wle_depth = 0
+            if self.row is None:
+                return
+            if tag == "summary":
+                self.in_summary = True
+            if not self.in_summary:
+                return
+            if tag == "span" and "wl-t" in classes:
+                self.in_wlt = True
+            if tag == "a" and self.in_wlt:
+                require("href" not in self.row, "Multiple links in credit")
+                self.row["href"] = attrs.get("href") or ""
+                self.start(tag, "title")
+            if tag == "small" and self.in_wlt:
+                self.start(tag, "role")
+            if tag == "span" and "wl-e" in classes:
+                self.wle_depth = 1
+            elif tag == "span" and self.wle_depth > 0:
+                self.wle_depth += 1
 
     def start(self, tag, field):
         require(self.capture is None, "Nested profile field")
         self.capture = tag, field, []
 
     def handle_data(self, data):
+        if self.rkline_chunks is not None:
+            self.rkline_chunks.append(data)
+        if self.wle_depth > 0 and self.row is not None:
+            self.row["wle_chunks"].append(data)
         if self.capture:
             self.capture[2].append(data)
 
     def handle_endtag(self, tag):
+        if tag == "p" and self.rkline_chunks is not None:
+            text = " ".join("".join(self.rkline_chunks).split())
+            self.rkline_chunks = None
+            m = re.search(r"#([0-9,]+)\s+of\s+([0-9,]+)\s+by\s+points\s*[·•]\s*([0-9,]+)\s+points", text)
+            require(m is not None, "Bad rank line")
+            self.values["rk-n"] = "#" + m.group(1)
+            self.values["rk-k"] = f"Rank among {m.group(2)} contributors"
+            self.values["points"] = m.group(3)
         if self.capture and tag == self.capture[0]:
             _, key, chunks = self.capture
             self.capture = None
             target = self.values if self.row is None else self.row
             require(key not in target, "Duplicate profile field")
             target[key] = " ".join("".join(chunks).split())
+        if self.group == "wlist" and self.row is not None:
+            if tag == "span" and self.wle_depth > 0:
+                self.wle_depth -= 1
+            if tag == "span" and self.in_wlt and self.capture is None and "role" in self.row:
+                self.in_wlt = False
+            if tag == "summary":
+                self.in_summary = False
         if tag == "li" and self.row is not None:
             if self.group == "entries":
+                self.rows.append(self.row)
+            elif self.group == "wlist":
+                wle = " ".join("".join(self.row.pop("wle_chunks", [])).split()).lower()
+                data_role = self.row.pop("data_role", "")
+                if data_role and "role" in self.row:
+                    require(self.row["role"] == data_role, "Inconsistent row role")
+                if wle == "complete" or wle.startswith("complete"):
+                    self.row["status"] = {"solved"}
+                elif wle.startswith("partial"):
+                    self.row["status"] = {"partial"}
+                else:
+                    self.row["status"] = {"na"}
                 self.rows.append(self.row)
             else:
                 label = self.row.get("span", "").lower()

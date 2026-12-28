@@ -40,7 +40,15 @@ Decouple **claiming priority** from **heavy flagship polish** so real cracks nev
   - Run `n = 500` matched nulls, 5/6-language controls, hostile Gate-5 review, Zenodo DOI zip, and X / HN launch posts *after* Stage 1 is timestamped (linking the live `cyphersolver.com` proof page once merged).
 - **Target Selection Hygiene:** Avoid crowded fast-sweep pools (*Le Figaro* personal ads, CAW-WBH Soviet `SALAMBO`/`SWET`/`Kopp`, trivial postcards); prioritize higher-barrier archival ciphers (early-modern syllabaries, multi-page PDFs, numeric tables, encrypted books).
 
-## 3. Marignano edition (#2393)
+## 3. Autonomous Multi-Lane Execution Hygiene (Wave-10 Hardened)
+
+- **Zero Unattended Approval Deadlocks:** Never invoke `BypassSandbox: true` on ad-hoc `python3 data/wave*/...` scripts (prompts for user approval and freezes unattended subagents). Restrict `BypassSandbox: true` strictly to pre-approved standalone prefix-matchable commands (`curl`, `gh`, `git`, `python3 python/codebreaker/prior_art_gate.py`); do all Python parsing, solving, and scoring strictly inside Standard Sandbox Mode.
+- **Parallel Lane Isolation & Serial Coordinator Stamping:** Parallel workers write ONLY inside `data/wave<N>/lane<k>/` and `results/wave<N>/lane<k>/` and NEVER execute `git` writes or `gh issue create`. The coordinator serially verifies every ready bundle (`repro.py --check`, direct `shasum -a 256` reconciliation of primary scans, `REPO_ROOT` path depth in `publications/<slug>/repro.py`, fresh live `gh search` collision check, and Marignano CI), then commits, tags, pushes, and files the live `Solution:` / `New cipher with solution:` issue.
+- **Catalogue Pre-Filtering & Phase-0.5 Fast-Kill (`<= 25 min`):** Filter `catalogue.json` on `seen in ("image", "transcription", "scan")` and exclude offline-request entries. Fast-kill unlocated 2-part codebooks (`V/N > 0.65`), `N < 60` below-unicity fragments without a sibling key/clear copy, and CAPTCHA/Anubis PoW gates. Note Portuguese MPR requires the `www.` prefix (`https://www.arquivo.museu.presidencia.pt/`). If a single archival JPEG triggers a false-positive vision safety filter, switch to local OCR or spawn a clean replacement worker skipping that image.
+- **Per-Source Gate-0 Timeout:** `lit_scoop.py` enforces a hard 35s per-source budget. When Zenodo transiently times out globally, confirm `0` OpenAlex/Crossref hits + live `gh search` issues/PRs + direct Zenodo API check before stamping.
+- **Binary & Credit Sync Hygiene:** Delete all `*_asan` and `*.dSYM` binaries in `data/wave*/` and `results/wave*/` before closeout. Run `python3 tools/credit_record.py` (or `--refresh`) when reconciling public CypherSolver attribution (`docs/credits.json` + `README.md`).
+
+## 4. Marignano edition (#2393)
 
 At the start and close of every historical publication or document review for
 this edition, run `uv run --offline --no-cache python -B tests/test_marignano_attribution.py`.

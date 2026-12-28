@@ -1,11 +1,23 @@
 {
-  "rank": 30,
-  "contributors": 252,
-  "points": 81847,
+  "rank": 31,
+  "contributors": 269,
+  "points": 100796,
   "entries": [
+    {
+      "slug": "lmarques1917",
+      "title": "Lourenço Marques telegraph service to Lisbon, 18 January 1917",
+      "role": "full",
+      "source": "page"
+    },
     {
       "slug": "naples1575",
       "title": "The duke of Sessa (?) to Philip II, Naples, 14 April 1575",
+      "role": "full",
+      "source": "page"
+    },
+    {
+      "slug": "paias1927",
+      "title": "Civil governor of Évora to the Minister of the Interior, 12 August 1927",
       "role": "full",
       "source": "page"
     },
@@ -46,5 +58,5 @@
       "source": "notes"
     }
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-28"
 }

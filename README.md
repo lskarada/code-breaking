@@ -4,13 +4,15 @@
 
 <!-- credit-record:start -->
 
-**#30 of 252** on CypherSolver · **81,847 points** · Snapshot 2026-12-26 UTC
+**#31 of 269** on CypherSolver · **100,796 points** · Snapshot 2026-12-28 UTC
 
-**2 full** · **2 partial** · 2 independent checks · 1 reuse credit
+**4 full** · **2 partial** · 2 independent checks · 1 reuse credit
 
 | Historical record | Credit |
 | --- | --- |
+| [Lourenço Marques telegraph service to Lisbon, 18 January 1917](https://cyphersolver.com/lmarques1917.html) | Full |
 | [The duke of Sessa (?) to Philip II, Naples, 14 April 1575](https://cyphersolver.com/naples1575.html) | Full |
+| [Civil governor of Évora to the Minister of the Interior, 12 August 1927](https://cyphersolver.com/paias1927.html) | Full |
 | [Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy](https://cyphersolver.com/pius1561.html) | Full |
 | [Manuel García Vigil to Álvaro Obregón, 9 October 1920](https://cyphersolver.com/garciavigil1920.html) | Partial |
 | [A letter on Mantua and Guastalla, about 1685](https://cyphersolver.com/mantua1685.html) | Partial |
