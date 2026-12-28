@@ -26,6 +26,12 @@ The Naples letter is unsigned. The Duke of Sessa is the likely author. The Mantu
 | [Civil Governor of Évora to the Minister of the Interior, 12 August 1927 (#11659)](evora_11659_paias_1927/) | 69 of 70 groups (98.6%; 70/70 with 1-digit slip `23348→24348` *Vida*) | [PT/MPR/AOC/CX081/007 (Record 98876)](https://www.arquivo.museu.presidencia.pt/viewer?id=98876&recordType=Description) | *Diccionario Cryptographico* (Lisbon, 1890), folded pagination |
 | [Lourenço Marques Telegraph Service to Lisbon, 18 January 1917 (#11732)](lm_11732_mocambique_1917/) | 18 of 18 groups (100.0%) across both witnesses | [PT/MPR/AAJA/CX235/0110 (Record 169057)](https://www.arquivo.museu.presidencia.pt/viewer?id=169057&recordType=Description) · [0112 (169059)](https://www.arquivo.museu.presidencia.pt/viewer?id=169059&recordType=Description) | *Diccionario Cryptographico* (Lisbon, 1890), `page = g // 100 - 19` |
 
+### Archival clear-draft resolution and key recovery (submitted 28 December 2026)
+
+| Edition | Coverage as sent | Source records | Method |
+| --- | --- | --- | --- |
+| [Gen. José Ceballos to Minister of War Ignacio Mejía, 9 April 1876 (#11478)](ceballos_11478_tepic_1876/) | 29 of 29 numeric tokens (100.0%) + 6 of 6 cover words | [AHSEDENA XI/481.4/10846 pp. 37–39](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=37) · [XI/481.4/10831 p. 1042](https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf#page=1042) | Archival clear-draft alignment (crediting `hunt_2026-12-23`) + 13-letter numeric key recovery (`p = 1.54 × 10⁻¹⁷`) |
+
 ## Independent checks
 
 - [Le Figaro, Berthe series, 1882](figaro_s5_berthe_1882/) · Three notices and a correction to catalogue #8296. Earlier readings by Reinhard and Daniel Navarro Leiva. [Credit record #2949](https://github.com/dbourdeau/cyphersolver/issues/2949).

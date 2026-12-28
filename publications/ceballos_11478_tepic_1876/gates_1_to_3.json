@@ -1,0 +1,214 @@
+{
+  "catalogue_id": 11478,
+  "resolution_type": "Archival Clear-Draft Alignment & Key Recovery",
+  "constraints_inventory": {
+    "raw_numeric_tokens": 29,
+    "dedup_numeric_tokens": 25,
+    "distinct_numeric_types": 13,
+    "total_equality_constraints_raw": 16,
+    "total_equality_constraints_dedup": 12,
+    "shared_cross_word_types": [
+      "8=a",
+      "10=i",
+      "13=m",
+      "15=e",
+      "17=p",
+      "21=r",
+      "24=s"
+    ],
+    "cross_word_equality_edges": 8,
+    "within_word_repeats_dedup": 4,
+    "consecutive_dittography_repeats": 4,
+    "contradictions": 0
+  },
+  "exact_analytical_probabilities": {
+    "p_random_injective_key_26": 1.5440497506703088e-17,
+    "p_random_injective_key_27": 8.006183892364564e-18,
+    "p_spanish_iid_pattern_dedup_upper_bound": 1.2570841507871235e-13,
+    "p_spanish_iid_pattern_raw_upper_bound": 1.436954765506848e-17
+  },
+  "gate_1a_n500_random_injective_keys": {
+    "es_4gram_dedup25": {
+      "observed": -1.887681,
+      "null_mean": -7.52494,
+      "null_std": 0.999071,
+      "z_score": 5.643,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    },
+    "es_4gram_raw29": {
+      "observed": -2.054533,
+      "null_mean": -7.598259,
+      "null_std": 1.043756,
+      "z_score": 5.311,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    },
+    "exact_letter_matches_dedup25": {
+      "observed": 25.0,
+      "null_mean": 1.028,
+      "null_std": 1.533368,
+      "z_score": 15.634,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    },
+    "exact_letter_matches_raw29": {
+      "observed": 29.0,
+      "null_mean": 1.19,
+      "null_std": 1.820412,
+      "z_score": 15.277,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    }
+  },
+  "gate_1b_n500_shuffled_ciphertext": {
+    "es_4gram_dedup25": {
+      "observed": -1.887681,
+      "null_mean": -4.71837,
+      "null_std": 0.518073,
+      "z_score": 5.464,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    },
+    "es_4gram_raw29": {
+      "observed": -2.054533,
+      "null_mean": -4.61604,
+      "null_std": 0.563301,
+      "z_score": 4.547,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    },
+    "exact_letter_matches_dedup25": {
+      "observed": 25.0,
+      "null_mean": 2.552,
+      "null_std": 1.520295,
+      "z_score": 14.766,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    },
+    "exact_letter_matches_raw29": {
+      "observed": 29.0,
+      "null_mean": 3.01,
+      "null_std": 1.526401,
+      "z_score": 17.027,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    }
+  },
+  "gate_1c_spanish_lexicon_triples": {
+    "pool_sizes": {
+      "len10": 2415,
+      "len8": 4068,
+      "len7": 4019
+    },
+    "native_in_gutenberg_es": {
+      "complicada": false,
+      "espiritu": true,
+      "miseria": true
+    },
+    "total_triples_space": 39483540180,
+    "single_word_isomorphs": {
+      "W1_len10": 5,
+      "W2_len8": 83,
+      "W3_len7": 132
+    },
+    "joint_zero_contradiction_triples_count": 1,
+    "joint_zero_contradiction_triples_sample": [
+      [
+        "complicada",
+        "espiritu",
+        "miseria"
+      ]
+    ],
+    "n500_random_spanish_triples_consistency": {
+      "observed": 25.0,
+      "null_mean": 10.214,
+      "null_std": 1.425554,
+      "z_score": 10.372,
+      "wins_over_null": "500/500",
+      "empirical_p": 0.001996
+    }
+  },
+  "gate_3_six_language_control": {
+    "dedup25_ranking": [
+      "es",
+      "it",
+      "la",
+      "en",
+      "fr",
+      "de"
+    ],
+    "dedup25_scores": {
+      "es": {
+        "nats_per_char": -1.88768,
+        "total_nats": -47.192,
+        "n_chars": 25
+      },
+      "it": {
+        "nats_per_char": -2.02102,
+        "total_nats": -50.526,
+        "n_chars": 25
+      },
+      "en": {
+        "nats_per_char": -2.24416,
+        "total_nats": -56.104,
+        "n_chars": 25
+      },
+      "fr": {
+        "nats_per_char": -2.29444,
+        "total_nats": -57.361,
+        "n_chars": 25
+      },
+      "la": {
+        "nats_per_char": -2.04468,
+        "total_nats": -51.117,
+        "n_chars": 25
+      },
+      "de": {
+        "nats_per_char": -3.46024,
+        "total_nats": -86.506,
+        "n_chars": 25
+      }
+    },
+    "raw29_ranking": [
+      "la",
+      "it",
+      "es",
+      "en",
+      "fr",
+      "de"
+    ],
+    "raw29_scores": {
+      "es": {
+        "nats_per_char": -2.05453,
+        "total_nats": -59.581,
+        "n_chars": 29
+      },
+      "it": {
+        "nats_per_char": -2.05095,
+        "total_nats": -59.478,
+        "n_chars": 29
+      },
+      "en": {
+        "nats_per_char": -2.2709,
+        "total_nats": -65.856,
+        "n_chars": 29
+      },
+      "fr": {
+        "nats_per_char": -2.31073,
+        "total_nats": -67.011,
+        "n_chars": 29
+      },
+      "la": {
+        "nats_per_char": -2.04885,
+        "total_nats": -59.417,
+        "n_chars": 29
+      },
+      "de": {
+        "nats_per_char": -3.35315,
+        "total_nats": -97.241,
+        "n_chars": 29
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "catalogue_id": 11478,
+  "cipher_family": "Hybrid Nomenclator (Cover Words + Monoalphabetic Numeric Letter Substitution in [3, 25])",
+  "recovery_method": "Exact alignment of received cipher telegram (AHSEDENA XI/481.4/10846, p. 37) against its archival clear draft (AHSEDENA XI/481.4/10831, p. 1042)",
+  "contradictions": 0,
+  "numeric_tokens_total": 29,
+  "numeric_tokens_deduped": 25,
+  "distinct_numeric_letters_recovered": 13,
+  "numeric_to_letter": {
+    "3": "d",
+    "6": "c",
+    "8": "a",
+    "10": "i",
+    "13": "m",
+    "15": "e",
+    "17": "p",
+    "19": "o",
+    "20": "l",
+    "21": "r",
+    "23": "t",
+    "24": "s",
+    "25": "u"
+  },
+  "letter_to_numeric": {
+    "a": 8,
+    "c": 6,
+    "d": 3,
+    "e": 15,
+    "i": 10,
+    "l": 20,
+    "m": 13,
+    "o": 19,
+    "p": 17,
+    "r": 21,
+    "s": 24,
+    "t": 23,
+    "u": 25
+  },
+  "cover_words": {
+    "Ysla": "Situacion",
+    "Alpez": "Tepic",
+    "polacos": "revolucionarios",
+    "agua": "Jalisco",
+    "Luna": "Guarnicion",
+    "holanda": "que"
+  },
+  "key_algebra_audit": {
+    "observed_range": [3, 25],
+    "inversions_in_numeric_order": 10,
+    "affine_mod_26_27_28_29": false,
+    "keyword_with_plain_alpha_tail": false,
+    "note": "With 13/26-29 slots observed and 10 alphabetical order inversions (including 3:d < 6:c < 8:a, 10:i < 15:e, 13:m < 15:e, 17:p < 19:o < 20:l, 23:t < 24:s), the numeric alphabet is neither an affine/Caesar shift nor a standard keyword+monotonic-tail alphabet. It is an irregular monoalphabetic permutation (consistent with why Mejía could not read it with Lerdo de Tejada's 'clave del Sr. Presidente' and why Ceballos endorsed p. 1043 on 15 April 'Rectifico mi telégma del 9 en debida clave'). Unobserved slots {1,2,4,5,7,9,11,12,14,16,18,22,26+} are intentionally left unassigned rather than extrapolated."
+  },
+  "transmission_anomalies": [
+    {
+      "group": "G1",
+      "anomaly": "stray_y_insertion",
+      "raw": "6 y 19. 13. 17. 20. 10. 6. 8. 3. 8",
+      "decoded_raw": "c [y] omplicada",
+      "editorial": "complicada"
+    },
+    {
+      "group": "G3",
+      "anomaly": "four_token_dittography",
+      "raw": "13. 10. 24. 15. 21. 10. [24. 15. 21. 10.] 8.",
+      "decoded_raw": "miseri[seri]a",
+      "editorial": "miseria"
+    },
+    {
+      "group": "tail",
+      "anomaly": "missing_second_leaf",
+      "raw": "De-",
+      "editorial": "Demanda pronto y eficaz remedio."
+    }
+  ]
+}

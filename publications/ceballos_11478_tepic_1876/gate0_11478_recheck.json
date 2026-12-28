@@ -1,0 +1,456 @@
+{
+  "checked_at_utc": "2026-12-28T08:36:32Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "11478",
+  "keywords": [
+    "Ceballos",
+    "Mejia",
+    "1876",
+    "Tepic"
+  ],
+  "verdict": "BLOCKED_UNVERIFIED_NETWORK",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "e1cf9c00a54707b516d8106eae55fc986869f64d",
+  "targets_tree_count": 2586,
+  "targets_matches": [
+    "bandala1876",
+    "carrillo1876",
+    "ceballos1873",
+    "cervantes1876",
+    "escobedo1876",
+    "figaro1876ecrivons",
+    "figaro1876jean",
+    "fuero1876",
+    "hernandez1876",
+    "ortega1876",
+    "tepic1924"
+  ],
+  "pr_matches": [
+    {
+      "number": 72,
+      "state": "closed",
+      "title": "rusdorff1628: R4336 and R4337 read (Rusdorff to Oxenstierna, London, Feb 1625) - Lasry",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/72",
+      "matched_term": "1876"
+    },
+    {
+      "number": 355,
+      "state": "closed",
+      "title": "Write-ups for William Echols's issues #351, #352 and #353 (hernandez1911, roosevelt1903, eckert1862 code words)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/355",
+      "matched_term": "1876"
+    },
+    {
+      "number": 561,
+      "state": "closed",
+      "title": "kobe1918 (new): State Department telegrams with the consul at Kobe, Jan-Feb 1918, Red Code of 1876",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/561",
+      "matched_term": "1876"
+    },
+    {
+      "number": 565,
+      "state": "closed",
+      "title": "Verification batch V2 (targets M-Z): independent decoders, image re-reads, README recounts",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/565",
+      "matched_term": "1876"
+    },
+    {
+      "number": 1655,
+      "state": "closed",
+      "title": "Write-up sweep of 9 Dec 2026: 11 new pages, status lines and escalation",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1655",
+      "matched_term": "1876"
+    },
+    {
+      "number": 1819,
+      "state": "closed",
+      "title": "Round 37: tocht1676 and colbert1650 written up, cobe1644 filed, page re-reads",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1819",
+      "matched_term": "1876"
+    },
+    {
+      "number": 1930,
+      "state": "closed",
+      "title": "redcode1898 (new): Department of State code telegrams on Cuba and the Maine, 1896-1898 (Havana, Madrid, Kingston, St Thomas)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1930",
+      "matched_term": "1876"
+    },
+    {
+      "number": 1962,
+      "state": "closed",
+      "title": "figaro1877opq (new): two O. P. Q. notices in Le Figaro, 12 April and 6 October 1877 (5622, 5633), read under Müller's table 777",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1962",
+      "matched_term": "1876"
+    },
+    {
+      "number": 1963,
+      "state": "closed",
+      "title": "figaro1876ecrivons (new): the 436 notice in Le Figaro, 2 September 1876 (5614), read in part under Müller's table 420",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1963",
+      "matched_term": "1876"
+    },
+    {
+      "number": 2627,
+      "state": "closed",
+      "title": "Tepic 1924 (#10816) — Recover the reversed QWERTY alphabet and document a partial reading",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2627",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 2959,
+      "state": "closed",
+      "title": "Add figaro1893jun10 (Le Figaro 1893-06-10 Mimi notice, cat. 7216, first break)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2959",
+      "matched_term": "1876"
+    },
+    {
+      "number": 2984,
+      "state": "closed",
+      "title": "figaro1891oct30 (cat. 7209): Le Figaro COCO 25-letter Caesar cipher (read from existing decipherment)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2984",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3107,
+      "state": "closed",
+      "title": "escobedo1876: first break of Gen. Mariano Escobedo 1876 Polybius telegram (catalogue 11474)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3107",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3190,
+      "state": "closed",
+      "title": "aliprandis1473: blind R5512 sign audit (316/377 = 83.8% strict; read in part, open avenues)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3190",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3215,
+      "state": "closed",
+      "title": "patino1878: 105 code values from Patiño's telegram of 11 April 1878 and its decipherment (catalogue 11483), decoded, not read; key proposed, not validated",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3215",
+      "matched_term": "Ceballos"
+    },
+    {
+      "number": 3233,
+      "state": "closed",
+      "title": "redcode1898: five more telegrams (Olney to Caracas 1896; Fitzhugh Lee, Havana, 1897-1898), 97 groups, set beside the Senate document of 1898",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3233",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3419,
+      "state": "closed",
+      "title": "Reading check: enlarge the Dutch word list with 1650-1700 political prose (6,771 -> 17,918 words)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3419",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3582,
+      "state": "closed",
+      "title": "fuero1876 (cat. 11500): first break — Gen. Carlos Fuero to Minister of War, 1 Jan 1876",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3582",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4262,
+      "state": "closed",
+      "title": "kawamura1877: Kawamura's telegram from Kagoshima to Sanjō and Iwakura, March 1877, read in part; syllable grid rebuilt (lead 12325)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4262",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4340,
+      "state": "closed",
+      "title": "Mexico 1873: the Governor of Zacatecas's \"Se conspira\" read in two ciphers (garcia1873, rocha1873), and the key of General Corona's \"clave Santacilia\" from telegrams read at the time (corona1873)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4340",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4341,
+      "state": "closed",
+      "title": "General Tolentino, Tepic, September 1875: three cipher telegrams in two keys, keys from the ciphertext and a repeat; two telegrams decoded, not read, one read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4341",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4562,
+      "state": "closed",
+      "title": "hernandez1876, ortega1876 (new): fourteen cipher telegrams of 1876 to the Minister of War from San Luis Potosí and Saltillo, read in part (116 of 161 and 60 of 71 cipher words from the image alone)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4562",
+      "matched_term": "1876"
+    }
+  ],
+  "issue_matches": [
+    {
+      "number": 317,
+      "state": "closed",
+      "title": "Solution: catalogue 1579, letters 1398-1400, same key as 1578",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/317",
+      "matched_term": "1876"
+    },
+    {
+      "number": 353,
+      "state": "closed",
+      "title": "Solution: catalogue 762, Theodore Roosevelt to John Hay, 27 May 1903",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/353",
+      "matched_term": "1876"
+    },
+    {
+      "number": 456,
+      "state": "closed",
+      "title": "Johan Zobel to Christian IV, Paris, 20 Sept 1629: index-switched four-alphabet number cipher broken, all 19 cipher words read in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/456",
+      "matched_term": "1876"
+    },
+    {
+      "number": 1498,
+      "state": "closed",
+      "title": "Solution: catalogue 1227 (Kurtz 1623/24, regests 59078, 59133, 59173): key, first reading and blind tests",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1498",
+      "matched_term": "1876"
+    },
+    {
+      "number": 1876,
+      "state": "closed",
+      "title": "Fuller reading: kurtz1623 - image check of the probable words; both letters reach 95%",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1876",
+      "matched_term": "1876"
+    },
+    {
+      "number": 2058,
+      "state": "closed",
+      "title": "Solution: catalogue 5615 — Le Figaro, Jean (2 September 1876), partial reading with the DIX PAUL key",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2058",
+      "matched_term": "1876"
+    },
+    {
+      "number": 2190,
+      "state": "closed",
+      "title": "Solution: targets/qingwu1909 (Catalogue 7142 to 100%, 7151/7146/7147 promoted >= 95.15% & 7152 to 93.54% via AB<->BA mirror-page Wu codebook law — corpus 95.89%)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2190",
+      "matched_term": "1876"
+    },
+    {
+      "number": 2455,
+      "state": "closed",
+      "title": "Verification, 2026-12-15: wrangel1628, barocci197, colbert1650, trevino1916, pesqueira1916, figaro1876ecrivons, figaro1877opq, figaro1887polyphone",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2455",
+      "matched_term": "1876"
+    },
+    {
+      "number": 2736,
+      "state": "closed",
+      "title": "Solution (partial): catalogue 2638, DECODE R5512",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2736",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3244,
+      "state": "closed",
+      "title": "New cipher with solution: Nationaal Archief 3.01.18 (Fagel) inv. 367, Christiaan Rumpf, Stockholm 1674-1675 (several letters without decipherment)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3244",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3388,
+      "state": "open",
+      "title": "Catalogue: 72 entries to take off the open list (already read, duplicates, not ciphers); a status note or counted: false does not close them",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3388",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3468,
+      "state": "closed",
+      "title": "Solution: The Times, Black Seal notices of 29 Aug and 15 Sep 1874 (catalogue 10607, 10608), read in full from the print",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3468",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3559,
+      "state": "closed",
+      "title": "Partial break: catalogue 11484 — López, Mier y Terán & Flores (May–June 1878, trevino1878b system + clear slip p. 38)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3559",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 3681,
+      "state": "closed",
+      "title": "Partial reading. New cipher with solution: Louis XIII to the maréchal de Brézé, two jargon letters, 6 April 1635 (David Chelli / Christie's Paris 2022) and 7 December 1636 (Christie's London 2007, lot 410)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3681",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3721,
+      "state": "closed",
+      "title": "Catalogue #12191: Full decipherment of R. Carrillo to Gen. Jose Ceballos (29 Sep 1876, 37/37 tokens)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3721",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 3726,
+      "state": "closed",
+      "title": "Solution: catalogue 12205, Weston (not Walsh) to Charles II, 30 August 1657: read by Underdown in 1960, with two names he left out (Love, Addams)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3726",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3814,
+      "state": "closed",
+      "title": "Solution: bavariatelegraph1863, the legation's own code book of 1827 found and every open piece read",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3814",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3937,
+      "state": "closed",
+      "title": "New reading: the Earl of Seafield, Lord Chancellor, to the Earl of Cromartie, Edinburgh, 29 April and 30 May 1704: \"places\" kept empty \"that persons may serve in hopes\"",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3937",
+      "matched_term": "1876"
+    },
+    {
+      "number": 3938,
+      "state": "closed",
+      "title": "New readings: Sir James Mackenzie (Lord Royston) to his father the Earl of Cromartie, London and Edinburgh, 1708-11: two ciphers left bare in Fraser's Earls of Cromartie",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3938",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4021,
+      "state": "closed",
+      "title": "Solution: the cipher telegram signed A. Bandala, Querétaro, 3 November 1876 (catalogue 12189): \"Llegó Meléndez sin novedad\", with one word doubtful",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4021",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4029,
+      "state": "closed",
+      "title": "New cipher with solution: AHSEDENA XI/481.4/11632, PDF pp. 20-21: Julio M. Cervantes, Querétaro, to the Minister of War, 1 September 1876, all seven cipher passages",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4029",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4136,
+      "state": "closed",
+      "title": "Verification: hopken1740.html, addendum R0003635_00158 (all 78 cipher groups of the right half, a bare page added on 25 December, decoded with a key committed on 13 November)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4136",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4237,
+      "state": "closed",
+      "title": "The word code of the Mexican War Ministry, 1877-78: one alphabetical list in seven numberings. 11498 and 11497 read with probable words marked; 11484 (p. 36) and 11483 (10 April 1878) in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4237",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4252,
+      "state": "closed",
+      "title": "Word code of the Mexican War Ministry, 1877-79, second part: catalogue 11482 and 11483 (9 April 1878) read but for a few numbers, ten more telegrams, and corrections to #4237",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4252",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4350,
+      "state": "closed",
+      "title": "New cipher with solution: two-digit letter ciphers of Mexican generals, 1878: Mier y Terán, 22 and 24 August (AHSEDENA XI/481.4/11838 pp. 77, 119), and Tolentino, 6 December (12075 p. 152)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4350",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4381,
+      "state": "closed",
+      "title": "New ciphers with solution: the Tepic campaign of 1873, seven telegrams of Mejía, Corona and Ceballos in two letter ciphers, with the execution of Manuel Lozada (AHSEDENA XI/481.4/11724, 11725, 11731)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4381",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4388,
+      "state": "closed",
+      "title": "Solution: Catalogue #11216 — Moscow to Brodowski (Berlin), Wire 323 / `4191/spe` (10 July 1921, SOLNZE C3, Signed Jan Berzin)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4388",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4390,
+      "state": "closed",
+      "title": "Catalogue #10743: Decipherment of Pablo A. de la Garza to Venustiano Carranza (21 April 1913, CEHM-Carso `XXI.1.112.1`, 18/18 groups)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4390",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4398,
+      "state": "closed",
+      "title": "New ciphers with solution: Tepic, September to December 1878, eighteen telegrams of General Ignacio M. Escudero to the Minister of War in one three-row number cipher (AHSEDENA XI/481.4/11826)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4398",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4419,
+      "state": "closed",
+      "title": "New ciphers with solution: Tepic, March to November 1879, 45 telegrams of General Rosendo Márquez and his officers to the Minister of War in two three-row number keys (AHSEDENA XI/481.4/11824)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4419",
+      "matched_term": "Tepic"
+    },
+    {
+      "number": 4573,
+      "state": "closed",
+      "title": "Second Witness Found for Closed Issue #4388 (`targets/berzin1921no515`, Catalogue #11216): Independent Handwritten Copy (`I.301.8.660/2` pp. 130–131) Raises Read to 18/19 (19/19 Transmitted)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4573",
+      "matched_term": "1876"
+    },
+    {
+      "number": 4605,
+      "state": "open",
+      "title": "Pointer: catalogue 12210 (Paul I to S. R. Vorontsov, 26 November 1799): the plain text is printed on the next page as no. 30",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4605",
+      "matched_term": "1876"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/11478.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 11478: General José Ceballos, Guadalajara, to the Minister of War, telegram that not even the President's key could read, 9 April 1876 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-28T08:37:41Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "Ceballos Mejia 1876 Tepic"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "ceballos mejia 1876 tepic general cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "ceballos mejia 1876 tepic decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "General José Ceballos, Guadalajara, to the Minister of War, telegram that not even the President's key could read, 9 April 1876 Ceballos Mejia 1876 Tepic"
+      }
+    ],
+    "verdict": "INCOMPLETE_CHECK",
+    "elapsed_s": 35.63,
+    "source_budget_s": 35.0,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": [
+      "zenodo[decipherment_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+      "zenodo[title_combined]: source wall-clock budget exceeded (35.0s)"
+    ]
+  },
+  "catalogue_audit": null,
+  "errors": [
+    "academic_literature: zenodo[decipherment_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+    "academic_literature: zenodo[title_combined]: source wall-clock budget exceeded (35.0s)"
+  ]
+}

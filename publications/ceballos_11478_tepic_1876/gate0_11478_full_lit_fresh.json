@@ -1,0 +1,154 @@
+{
+  "checked_at_utc": "2026-12-28T05:15:19Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "11478",
+  "keywords": [
+    "Ceballos",
+    "10846",
+    "10831"
+  ],
+  "verdict": "BLOCKED_PRIOR_ART",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "12647fd846a9ab3e1e10708818c87d3aea661405",
+  "targets_tree_count": 2582,
+  "targets_matches": [
+    "ceballos1873"
+  ],
+  "pr_matches": [
+    {
+      "number": 3107,
+      "state": "closed",
+      "title": "escobedo1876: first break of Gen. Mariano Escobedo 1876 Polybius telegram (catalogue 11474)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3107",
+      "matched_term": "10846"
+    },
+    {
+      "number": 3116,
+      "state": "closed",
+      "title": "corona1871: first break of Gen. Ramón Corona 1871–72 telegrams (catalogue 11475, blind VALIDATED)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3116",
+      "matched_term": "10846"
+    },
+    {
+      "number": 3163,
+      "state": "closed",
+      "title": "corella1872: D. Corella, San Luis Potosí, cipher telegram of 5 January 1872 (catalogue 11476), read in part: key from ciphertext",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3163",
+      "matched_term": "10846"
+    },
+    {
+      "number": 3214,
+      "state": "closed",
+      "title": "garciaguerra1871: García and Donato Guerra, 1871 (catalogue 11477), decoded, not read; held-out test failed, key proposed, not validated",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3214",
+      "matched_term": "10846"
+    },
+    {
+      "number": 3215,
+      "state": "closed",
+      "title": "patino1878: 105 code values from Patiño's telegram of 11 April 1878 and its decipherment (catalogue 11483), decoded, not read; key proposed, not validated",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3215",
+      "matched_term": "Ceballos"
+    },
+    {
+      "number": 4340,
+      "state": "closed",
+      "title": "Mexico 1873: the Governor of Zacatecas's \"Se conspira\" read in two ciphers (garcia1873, rocha1873), and the key of General Corona's \"clave Santacilia\" from telegrams read at the time (corona1873)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4340",
+      "matched_term": "Ceballos"
+    }
+  ],
+  "issue_matches": [
+    {
+      "number": 3721,
+      "state": "closed",
+      "title": "Catalogue #12191: Full decipherment of R. Carrillo to Gen. Jose Ceballos (29 Sep 1876, 37/37 tokens)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3721",
+      "matched_term": "10831"
+    },
+    {
+      "number": 4021,
+      "state": "closed",
+      "title": "Solution: the cipher telegram signed A. Bandala, Querétaro, 3 November 1876 (catalogue 12189): \"Llegó Meléndez sin novedad\", with one word doubtful",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4021",
+      "matched_term": "Ceballos"
+    },
+    {
+      "number": 4029,
+      "state": "closed",
+      "title": "New cipher with solution: AHSEDENA XI/481.4/11632, PDF pp. 20-21: Julio M. Cervantes, Querétaro, to the Minister of War, 1 September 1876, all seven cipher passages",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4029",
+      "matched_term": "Ceballos"
+    },
+    {
+      "number": 4237,
+      "state": "closed",
+      "title": "The word code of the Mexican War Ministry, 1877-78: one alphabetical list in seven numberings. 11498 and 11497 read with probable words marked; 11484 (p. 36) and 11483 (10 April 1878) in part",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4237",
+      "matched_term": "Ceballos"
+    },
+    {
+      "number": 4252,
+      "state": "closed",
+      "title": "Word code of the Mexican War Ministry, 1877-79, second part: catalogue 11482 and 11483 (9 April 1878) read but for a few numbers, ten more telegrams, and corrections to #4237",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4252",
+      "matched_term": "Ceballos"
+    },
+    {
+      "number": 4381,
+      "state": "closed",
+      "title": "New ciphers with solution: the Tepic campaign of 1873, seven telegrams of Mejía, Corona and Ceballos in two letter ciphers, with the execution of Manuel Lozada (AHSEDENA XI/481.4/11724, 11725, 11731)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4381",
+      "matched_term": "Ceballos"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/11478.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 11478: General José Ceballos, Guadalajara, to the Minister of War, telegram that not even the President's key could read, 9 April 1876 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-28T05:16:02Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "Ceballos 10846 10831"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "ceballos 10846 10831 general jos cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "ceballos 10846 10831 general decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "General José Ceballos, Guadalajara, to the Minister of War, telegram that not even the President's key could read, 9 April 1876 Ceballos 10846 10831"
+      }
+    ],
+    "verdict": "OPEN_CLEAR",
+    "elapsed_s": 20.69,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": []
+  },
+  "catalogue_audit": {
+    "id": 11478,
+    "title": "General José Ceballos, Guadalajara, to the Minister of War, telegram that not even the President's key could read, 9 April 1876",
+    "clearance": "BLOCKED_LIVE_PRIOR_ART",
+    "safe_for_blind_claim": false,
+    "flags": [
+      "LIVE_TARGET_FOLDER_MATCH: ['ceballos1873']",
+      "LIVE_PR_MATCH: 6 PR(s)",
+      "LIVE_ISSUE_MATCH: 6 issue(s)"
+    ]
+  },
+  "errors": []
+}

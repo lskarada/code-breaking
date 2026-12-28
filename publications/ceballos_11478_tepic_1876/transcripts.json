@@ -1,0 +1,149 @@
+{
+  "catalogue_id": 11478,
+  "title": "General José Ceballos, Guadalajara, to the Minister of War, telegram of 9 April 1876",
+  "resolution_type": "Archival Clear-Draft Alignment & Key Recovery (NOT a blind ciphertext-only crack)",
+  "prior_locator_credit": "research/hunt_2026-12-23/mexico/attach.json (cited in data/cyphersolver/catalogue.json folio_note: 'Clear draft of the Ceballos telegram, April 1876 (AHSEDENA XI/481.4/10831 p. 1042)')",
+  "primary_sources": [
+    {
+      "archive": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10846",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf",
+      "pdf_sha256": "28dba66a5a2d36ea466abc87b739a84f790c783c637d60168d3808030f85f56c",
+      "pages": [
+        {
+          "pdf_page": 37,
+          "file": "scans/p037_Im0.jpg",
+          "sha256": "eaec9fbbd3dfeb3ffa102a7506d1e74a54e6be0f5a053f40f329e650f4922803",
+          "folio": "00027 (red 27)",
+          "date": "Deposited Guadalajara 9 April 1876; received Mexico City 10 April 1876, 9:36 PM",
+          "role": "Received enciphered telegram (#11478 primary ciphertext, truncated at leaf bottom 'De-')",
+          "verbatim_lines": [
+            "Ysla de Alpez 6 y 19. 13.",
+            "17. 20. 10. 6. 8. 3. 8 han vuelto á su-",
+            "blevarse los sometidos Galavis y",
+            "otros tal vez instigados por po-",
+            "lacos de agua. Luna muy",
+            "mal 15. 24. 17. 10. 21. 10. 23. 25. por",
+            "la 13. 10. 24. 15. 21. 10. 24. 15. 21. 10. 8.",
+            "holanda, sufre hace tiempo. De-"
+          ],
+          "verbatim_text": "Ysla de Alpez 6 y 19. 13. 17. 20. 10. 6. 8. 3. 8 han vuelto á sublevarse los sometidos Galavis y otros tal vez instigados por polacos de agua. Luna muy mal 15. 24. 17. 10. 21. 10. 23. 25. por la 13. 10. 24. 15. 21. 10. 24. 15. 21. 10. 8. holanda, sufre hace tiempo. De-"
+        },
+        {
+          "pdf_page": 38,
+          "file": "scans/p038_Im0.jpg",
+          "sha256": "5fbfc7b965b0f9a5df6bfb213d5fcc8693b21034c10e281663b3ae68eeda695e",
+          "folio": "00027v",
+          "date": "11 April 1876 (draft reply by Mejía)",
+          "role": "Verso pencil draft of Mejía's 11 April query (beginning '[Dígame U. con qué]' on missing leaf 2, confirmed by exp. 10831 p. 1036)",
+          "verbatim_text": "[... ] clave puede traducirse su telegrama fha 9 / Mejía"
+        },
+        {
+          "pdf_page": 39,
+          "file": "scans/p039_Im0.jpg",
+          "sha256": "1157c05282e63498e7a46a4f3121e661d9580ebc8254d0dc79572f813a2ffc08",
+          "folio": "00028 (red 28)",
+          "date": "12 April 1876",
+          "role": "Ceballos reply claiming President's key + Mejía draft rejoinder reporting total failure",
+          "verbatim_text": "Ceballos: Telegrama fué con clave del Sr Presidente que U. ha usado varias veces. | Mejía (México, Abril 12/76): Ni con la clave del Sr. Pres^te. puede decifrarse su telégrama del dia nueve. Rectifique U. que clave és. Mejía"
+        }
+      ]
+    },
+    {
+      "archive": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10831",
+      "url": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10831.pdf",
+      "pdf_sha256": "86deea7c0bc499b571a6b03e334dd2c30cd082cc6711a686bf32b2d3d080666d",
+      "pages": [
+        {
+          "pdf_page": 1036,
+          "file": "scans/p1036_Im0.jpg",
+          "sha256": "2e2d8f7a20f673cc494edff5050bc0c0720fa909532dffd9022e1ded5855e24c",
+          "folio": "00881 (blue 905, pencil 898)",
+          "date": "Deposited Mexico 11 April 1876; received Guadalajara 12 April 1876, 9:42 AM",
+          "role": "Mejía's first query received by Ceballos + start of Ceballos's 12 April draft reply",
+          "verbatim_text": "Digame U. con que clave puede traducirse su telegrama fecha nueve. Mejia. | [Endorsement bottom] Abril 12/76 = Telegrama fué"
+        },
+        {
+          "pdf_page": 1037,
+          "file": "scans/p1037_Im0.jpg",
+          "sha256": "fc70dfbd61edce6701fd33ccf1ef7af02afead33bbd9c7666e616352319446e8",
+          "folio": "00881v",
+          "date": "12 April 1876",
+          "role": "Continuation of Ceballos's 12 April draft reply",
+          "verbatim_text": "con clave del Sr. Presidente que V. ha usado varias veces."
+        },
+        {
+          "pdf_page": 1042,
+          "file": "scans/p1042_Im0.jpg",
+          "sha256": "e34f5a049c6ccb8ed324f2e0184880fcc50c2490f76a3fbc93d331b77fcbe050",
+          "folio": "00885 (blue 909, pencil 902)",
+          "date": "9 April 1876",
+          "role": "Exact word-for-word clear draft of #11478 (Guadalajara office copy)",
+          "marginalia": "Small pencil numbers '109 70' written above 'Tepic'; underline strokes beneath 'complicada', 'mal espíritu', 'miseria', and 'sufre'.",
+          "verbatim_lines": [
+            "Abril 9 / 876",
+            "C. Ministro de Guerra / Mejico",
+            "Situacion en Tepic complicada. Han",
+            "vuelto á sublevarse los sometidos Gala-",
+            "vis y otros tal vez instigados por re-",
+            "volucionarios de Jalisco. Guarnicion muy",
+            "mal espíritu por la miseria que sufre",
+            "hace tiempo. Demanda pronto y eficaz",
+            "remedio."
+          ],
+          "verbatim_text": "Situacion en Tepic complicada. Han vuelto á sublevarse los sometidos Galavis y otros tal vez instigados por revolucionarios de Jalisco. Guarnicion muy mal espíritu por la miseria que sufre hace tiempo. Demanda pronto y eficaz remedio."
+        },
+        {
+          "pdf_page": 1043,
+          "file": "scans/p1043_Im0.jpg",
+          "sha256": "a78a70549a00cc238b34b25f9f0484f3a0094a832fe36441aa2f15a677c0b87d",
+          "folio": "00886 (blue 910, pencil 903)",
+          "date": "Deposited Mexico 12 April 1876; received Guadalajara 15 April 1876, 4:06 PM",
+          "role": "Mejía's second query received by Ceballos + Ceballos's 15 April rectification endorsement",
+          "verbatim_text": "Ni con la clave del Sor Presidente puede decifrarse su telegrama del dia nueve. Rectifique U que clave es. Mejia | [Endorsement] Abril 15 — Rectifico mi telégma del 9 en debida clave, \"Situacion de Tepic &a\" — El mismo al Presidte"
+        }
+      ]
+    }
+  ],
+  "numeric_groups": [
+    {
+      "id": "G1",
+      "raw_surface": "6 y 19. 13. 17. 20. 10. 6. 8. 3. 8",
+      "numeric_tokens": [6, 19, 13, 17, 20, 10, 6, 8, 3, 8],
+      "stray_tokens": [{"after_index": 0, "token": "y", "note": "Telegraphist stray 'y' splitting 6 from 19.13..."}],
+      "aligned_clear_word": "complicada",
+      "raw_decoded_with_stray": "c [y] o m p l i c a d a",
+      "editorial_word": "complicada"
+    },
+    {
+      "id": "G2",
+      "raw_surface": "15. 24. 17. 10. 21. 10. 23. 25.",
+      "numeric_tokens": [15, 24, 17, 10, 21, 10, 23, 25],
+      "stray_tokens": [],
+      "aligned_clear_word": "espíritu",
+      "raw_decoded_with_stray": "e s p i r i t u",
+      "editorial_word": "espíritu"
+    },
+    {
+      "id": "G3",
+      "raw_surface": "13. 10. 24. 15. 21. 10. 24. 15. 21. 10. 8.",
+      "numeric_tokens": [13, 10, 24, 15, 21, 10, 24, 15, 21, 10, 8],
+      "deduped_numeric_tokens": [13, 10, 24, 15, 21, 10, 8],
+      "dittography": {"repeated_span_indices": [6, 7, 8, 9], "tokens": [24, 15, 21, 10], "letters": "seri"},
+      "aligned_clear_word": "miseria",
+      "raw_decoded_with_stray": "m i s e r i [s e r i] a",
+      "editorial_word": "miseria"
+    }
+  ],
+  "cover_word_alignments": [
+    {"cipher": "Ysla", "clear": "Situacion"},
+    {"cipher": "Alpez", "clear": "Tepic"},
+    {"cipher": "polacos", "clear": "revolucionarios"},
+    {"cipher": "agua", "clear": "Jalisco"},
+    {"cipher": "Luna", "clear": "Guarnicion"},
+    {"cipher": "holanda", "clear": "que"}
+  ],
+  "text_variants": [
+    {"p037": "de", "p1042": "en", "note": "Ceballos's own 15 April endorsement on p1043 quotes 'Situacion de Tepic &a', confirming he switched 'en' -> 'de' when dispatching."},
+    {"p037": "De-", "p1042": "Demanda pronto y eficaz remedio.", "note": "p037 ends at leaf bottom with hyphenated 'De-'; second leaf missing from exp. 10846."}
+  ]
+}
