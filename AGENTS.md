@@ -31,9 +31,11 @@ Decouple **claiming priority** from **heavy flagship polish** so real cracks nev
   2. Deterministic `0`-unmapped replay of the verbatim transcription into coherent, grammatical sentences in the target language (zero manual post-editing of raw decrypt).
   3. Lightweight anti-hallucination gate: `n = 50` matched nulls with `Z >= 5.0` (`50/50`) **OR** unmistakable grammatical natural-language prose (`>= 80%` real words). **Do NOT let bidirectional split-half LOO (`Z >= 4.0`) block clearly readable short texts (`N < 200`).** Reserve heavy pre-claim LOO + 500-null gating strictly for ambiguous/short (`N < 60`) fragments or unknown-script moonshots with real hallucination risk.
   4. Full-PDF physical audit: open and inspect *every* page of the primary scan/PDF (never miss verso/postscript pages), record exact SHA-256 + official URL, and drop any unverified external key-table labels.
-  5. **Immediate two-step timestamp lock** (with user confirmation before external push/post unless explicitly pre-authorized):
+  5. **Immediate two-step timestamp lock (PRE-AUTHORIZED for verified 100% cracks — execute automatically without waiting for confirmation unless the user's active prompt explicitly forbids external pushes/posts):**
+     - **Hard eligibility bar for auto-claim:** Must pass ALL of items 1–4 above (fresh live Gate-0 with `0` real collisions, `100%` / `0`-unmapped deterministic `repro.py` replay into coherent prose, Stage-1 anti-hallucination bar, and full-PDF physical audit). Never auto-submit partial readings, unverified fragments, or Gate-0-blocked targets.
      - **(a)** Commit & push minimal verified bundle (`transcript`, `key.json`, `DECODED.md`, `repro.py`) + git tag to `lskarada/code-breaking`.
      - **(b)** File a complete `Solution:` issue on `dbourdeau/cyphersolver` (all 6 `CONTRIBUTING.md` fields — never use `Working on:` soft claims).
+     - *(Still confirm before X/HN launch posts, non-crack PRs, or paid compute.)*
 - **Stage 2 — Flagship Launch Polish (Only *After* Stage 1 Priority Is Locked):**
   - Run `n = 500` matched nulls, 5/6-language controls, hostile Gate-5 review, Zenodo DOI zip, and X / HN launch posts *after* Stage 1 is timestamped (linking the live `cyphersolver.com` proof page once merged).
 - **Target Selection Hygiene:** Avoid crowded fast-sweep pools (*Le Figaro* personal ads, CAW-WBH Soviet `SALAMBO`/`SWET`/`Kopp`, trivial postcards); prioritize higher-barrier archival ciphers (early-modern syllabaries, multi-page PDFs, numeric tables, encrypted books).

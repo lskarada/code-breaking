@@ -21,7 +21,6 @@ Exit codes (standalone CLI, preserving CodeBreaker `0`/`2`/`3` convention):
 from __future__ import annotations
 
 import argparse
-import concurrent.futures
 import hashlib
 import html as html_lib
 import json
@@ -42,6 +41,10 @@ ROOT = Path(__file__).resolve().parents[2]
 CACHE_DIR = ROOT / ".cache" / "lit_scoop"
 API_CACHE_DIR = CACHE_DIR / "api_cache"
 API_CACHE_TTL_S = 21600  # 6 hours
+
+DEFAULT_SOURCE_BUDGET_S = float(os.environ.get("LIT_SCOOP_SOURCE_BUDGET_S", "35.0"))
+DEFAULT_HTTP_TIMEOUT_S = int(os.environ.get("LIT_SCOOP_HTTP_TIMEOUT_S", "12"))
+DEFAULT_MAX_RETRIES = 1
 
 DEFAULT_MAILTO = os.environ.get("OPENALEX_MAILTO", "codebreaker-gate0@users.noreply.github.com")
 USER_AGENT = f"CodeBreakerLitScoop/3.1 (mailto:{DEFAULT_MAILTO})"
@@ -106,6 +109,18 @@ _NEXT_HOST_TIME: dict[str, float] = {}
 _HOST_EXHAUSTED: dict[str, str] = {}
 _MEM_CACHE_LOCK = threading.Lock()
 _MEM_CACHE: dict[tuple[str, str], Any] = {}
+_THREAD_STATE = threading.local()
+
+
+def _get_deadline() -> float | None:
+    return getattr(_THREAD_STATE, "deadline", None)
+
+
+def _remaining_budget_s() -> float | None:
+    deadline = _get_deadline()
+    if deadline is None:
+        return None
+    return deadline - time.monotonic()
 
 
 def reset_state() -> None:
@@ -115,6 +130,7 @@ def reset_state() -> None:
     with _RATE_LOCK:
         _NEXT_HOST_TIME.clear()
         _HOST_EXHAUSTED.clear()
+    _THREAD_STATE.deadline = None
 
 
 def _get_host_lock(host: str) -> threading.Lock:
@@ -129,6 +145,9 @@ def _get_host_lock(host: str) -> threading.Lock:
 def _pace_host(host: str) -> None:
     min_gap = HOST_MIN_INTERVAL_S.get(host, 0.25)
     while True:
+        rem = _remaining_budget_s()
+        if rem is not None and rem <= 0.0:
+            raise TimeoutError(f"{host}: source wall-clock budget exceeded")
         with _RATE_LOCK:
             now = time.monotonic()
             nxt = _NEXT_HOST_TIME.get(host, 0.0)
@@ -136,6 +155,8 @@ def _pace_host(host: str) -> None:
                 _NEXT_HOST_TIME[host] = now + min_gap
                 return
             sleep_s = nxt - now
+        if rem is not None and sleep_s >= rem:
+            raise TimeoutError(f"{host}: source wall-clock budget exceeded during rate-limit wait")
         time.sleep(min(sleep_s, 5.0))
 
 
@@ -176,9 +197,9 @@ def _parse_retry_after(headers: Any) -> float | None:
 
 def http_get(
     url: str,
-    timeout: int = 20,
+    timeout: int = DEFAULT_HTTP_TIMEOUT_S,
     accept: str = "application/json",
-    max_retries: int = 2,
+    max_retries: int = DEFAULT_MAX_RETRIES,
 ) -> str:
     host = urllib.parse.urlparse(url).netloc.lower()
     with _RATE_LOCK:
@@ -192,21 +213,30 @@ def http_get(
     host_lock = _get_host_lock(host) if use_serial else None
 
     for attempt in range(max_retries + 1):
+        rem = _remaining_budget_s()
+        if rem is not None and rem <= 0.0:
+            raise TimeoutError(f"{host}: source wall-clock budget exceeded")
         if host_lock is not None:
-            host_lock.acquire()
+            acquired = host_lock.acquire(timeout=max(0.05, rem)) if rem is not None else host_lock.acquire()
+            if not acquired:
+                raise TimeoutError(f"{host}: source wall-clock budget exceeded waiting for host lock")
         try:
             with _RATE_LOCK:
                 exhausted_msg = _HOST_EXHAUSTED.get(host)
             if exhausted_msg:
                 raise RuntimeError(exhausted_msg)
             _pace_host(host)
+            rem = _remaining_budget_s()
+            if rem is not None and rem <= 0.0:
+                raise TimeoutError(f"{host}: source wall-clock budget exceeded")
+            eff_timeout = min(float(timeout), max(0.5, rem)) if rem is not None else float(timeout)
             req = urllib.request.Request(url, headers=headers)
             try:
-                with urllib.request.urlopen(req, timeout=timeout) as resp:
-                    rem = resp.headers.get("X-RateLimit-Remaining")
-                    if rem is not None:
+                with urllib.request.urlopen(req, timeout=eff_timeout) as resp:
+                    rem_hdr = resp.headers.get("X-RateLimit-Remaining")
+                    if rem_hdr is not None:
                         try:
-                            if int(rem) <= 2:
+                            if int(rem_hdr) <= 2:
                                 ra = _parse_retry_after(resp.headers)
                                 _push_host_backoff(host, ra if ra is not None else 5.0)
                         except ValueError:
@@ -246,13 +276,20 @@ def http_get(
                     backoff = ra if ra is not None else min(4.0 * (2 ** attempt), 16.0)
                     if host == "zenodo.org" and exc.code == 429:
                         backoff = max(backoff, 12.0)
+                    rem_after = _remaining_budget_s()
+                    if rem_after is not None and backoff + 1.0 >= rem_after:
+                        raise TimeoutError(f"{host}: retry backoff ({backoff:.1f}s) exceeds remaining source budget") from exc
                     _push_host_backoff(host, backoff)
                     continue
                 raise
             except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
                 last_exc = exc
                 if attempt < max_retries:
-                    _push_host_backoff(host, min(2.0 * (2 ** attempt), 8.0))
+                    backoff = min(2.0 * (2 ** attempt), 8.0)
+                    rem_after = _remaining_budget_s()
+                    if rem_after is not None and backoff + 1.0 >= rem_after:
+                        raise TimeoutError(f"{host}: retry backoff exceeds remaining source budget") from exc
+                    _push_host_backoff(host, backoff)
                     continue
                 raise
         finally:
@@ -497,7 +534,7 @@ def check_openalex_variants(
             params["api_key"] = api_key
         url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
         try:
-            data = json.loads(http_get(url, timeout=25, accept="application/json"))
+            data = json.loads(http_get(url, timeout=DEFAULT_HTTP_TIMEOUT_S, accept="application/json"))
         except Exception as exc:
             return [{"source": "openalex", "query_kind": "batched_or", "error": str(exc)}]
 
@@ -561,7 +598,7 @@ def check_crossref(
             })
         )
         try:
-            data = json.loads(http_get(url, timeout=20, accept="application/json"))
+            data = json.loads(http_get(url, timeout=DEFAULT_HTTP_TIMEOUT_S, accept="application/json"))
         except Exception as exc:
             return [{"source": "crossref", "query_kind": query_kind, "error": str(exc)}]
 
@@ -616,7 +653,7 @@ def check_zenodo(
             + urllib.parse.urlencode({"q": es_q, "size": 15, "sort": "bestmatch"})
         )
         try:
-            data = json.loads(http_get(url, timeout=25, accept="application/json"))
+            data = json.loads(http_get(url, timeout=DEFAULT_HTTP_TIMEOUT_S, accept="application/json"))
         except Exception as exc:
             return [{"source": "zenodo", "query_kind": query_kind, "error": str(exc)}]
 
@@ -681,9 +718,11 @@ def check_academic_literature(
     title: str = "",
     min_year: int = 0,
     synonym_queries: Sequence[str] | None = None,
+    source_budget_s: float = DEFAULT_SOURCE_BUDGET_S,
 ) -> dict[str, Any]:
     """Fail-closed academic scoop check across OpenAlex (4x OR), Crossref, and Zenodo."""
     t0 = time.monotonic()
+    budget = max(0.05, float(source_budget_s))
     variants = expand_cipher_queries(keywords=keywords, title=title, synonym_queries=synonym_queries)
     if not variants:
         return {
@@ -696,36 +735,64 @@ def check_academic_literature(
             "errors": ["academic_literature: insufficient query tokens (need >= 2 tokens)"],
         }
 
-    def _run_source(source: str) -> list[dict[str, Any]]:
-        if source == "openalex":
-            return check_openalex_variants(variants, min_year)
-        out: list[dict[str, Any]] = []
-        for v in variants:
-            vq = v["query"]
-            vk = v["kind"]
-            vt = key_tokens(vq)
-            if source == "crossref":
-                out.extend(check_crossref(vq, vt, min_year, vk))
-            elif source == "zenodo":
-                out.extend(check_zenodo(vq, vt, min_year, vk))
-        return out
+    results_by_source: dict[str, list[dict[str, Any]]] = {}
+    results_lock = threading.Lock()
+    deadline = t0 + budget
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
-        futs = [
-            ex.submit(_run_source, "openalex"),
-            ex.submit(_run_source, "crossref"),
-            ex.submit(_run_source, "zenodo"),
-        ]
-        all_hits: list[dict[str, Any]] = []
-        errors: list[str] = []
-        for f in futs:
-            for item in f.result():
-                if "error" in item:
-                    qk = item.get("query_kind")
-                    prefix = f"{item['source']}[{qk}]" if qk else item["source"]
-                    errors.append(f"{prefix}: {item['error']}")
-                else:
-                    all_hits.append(item)
+    def _run_source(source: str) -> None:
+        _THREAD_STATE.deadline = deadline
+        out: list[dict[str, Any]] = []
+        try:
+            if source == "openalex":
+                out = check_openalex_variants(variants, min_year)
+            else:
+                for v in variants:
+                    if time.monotonic() >= deadline:
+                        out.append({
+                            "source": source,
+                            "query_kind": v["kind"],
+                            "error": f"source wall-clock budget exceeded ({budget:.1f}s)",
+                        })
+                        break
+                    vq = v["query"]
+                    vk = v["kind"]
+                    vt = key_tokens(vq)
+                    if source == "crossref":
+                        out.extend(check_crossref(vq, vt, min_year, vk))
+                    elif source == "zenodo":
+                        out.extend(check_zenodo(vq, vt, min_year, vk))
+        except Exception as exc:
+            out.append({"source": source, "query_kind": "runner", "error": str(exc)})
+        finally:
+            _THREAD_STATE.deadline = None
+            with results_lock:
+                results_by_source[source] = out
+
+    sources = ("openalex", "crossref", "zenodo")
+    threads: list[tuple[str, threading.Thread]] = []
+    for src in sources:
+        th = threading.Thread(target=_run_source, args=(src,), name=f"lit_scoop_{src}", daemon=True)
+        th.start()
+        threads.append((src, th))
+
+    join_deadline = deadline + min(2.0, max(0.05, budget * 0.25))
+    all_hits: list[dict[str, Any]] = []
+    errors: list[str] = []
+    for src, th in threads:
+        rem = join_deadline - time.monotonic()
+        th.join(timeout=max(0.0, rem))
+        if th.is_alive():
+            errors.append(f"{src}: source wall-clock timeout exceeded ({budget:.1f}s)")
+            continue
+        with results_lock:
+            items = list(results_by_source.get(src, []))
+        for item in items:
+            if "error" in item:
+                qk = item.get("query_kind")
+                prefix = f"{item['source']}[{qk}]" if qk else item["source"]
+                errors.append(f"{prefix}: {item['error']}")
+            else:
+                all_hits.append(item)
 
     res_hits = _dedupe_hits([h for h in all_hits if h.get("kind") == "resolution"])
     part_hits = _dedupe_hits([h for h in all_hits if h.get("kind") == "partial"])
@@ -744,6 +811,7 @@ def check_academic_literature(
         "expanded_queries": variants,
         "verdict": verdict,
         "elapsed_s": round(time.monotonic() - t0, 2),
+        "source_budget_s": round(budget, 2),
         "resolution_hits": res_hits[:8],
         "partial_hits": part_hits[:8],
         "errors": errors,
@@ -756,6 +824,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     ap.add_argument("--title", default="", help="Optional human-readable target name")
     ap.add_argument("--min-year", type=int, default=0, help="Ignore publications earlier than this year")
     ap.add_argument("--synonym", action="append", default=[], help="Optional extra query synonym")
+    ap.add_argument(
+        "--source-budget",
+        type=float,
+        default=DEFAULT_SOURCE_BUDGET_S,
+        help="Hard per-source wall-clock budget in seconds (default: 35s)",
+    )
     ap.add_argument("--json", dest="as_json", action="store_true")
     args = ap.parse_args(argv)
 
@@ -764,6 +838,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         title=args.title,
         min_year=args.min_year,
         synonym_queries=args.synonym,
+        source_budget_s=args.source_budget,
     )
     if args.as_json:
         print(json.dumps(res, indent=2, ensure_ascii=False))

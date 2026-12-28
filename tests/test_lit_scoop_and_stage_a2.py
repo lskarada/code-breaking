@@ -7,6 +7,8 @@ import json
 import os
 import sys
 import tempfile
+import threading
+import time
 import unittest
 import urllib.error
 import urllib.parse
@@ -372,6 +374,42 @@ class TestCodeBreakerLitScoopAndStageA2(unittest.TestCase):
                 r2 = pag.refresh_live_catalogue(cat_file, max_age_s=3600)
                 self.assertFalse(r2["refreshed"])
                 self.assertEqual(r2["reason"], "fresh_cache")
+
+    def test_lit_scoop_enforces_hard_per_source_wall_clock_budget(self) -> None:
+        release = threading.Event()
+        try:
+            def fake_get(url: str, timeout: int = 12, accept: str = "application/json", max_retries: int = 1) -> str:
+                if "zenodo.org" in url:
+                    release.wait(timeout=5.0)
+                    return json.dumps({"hits": {"hits": []}})
+                if "openalex.org" in url:
+                    return json.dumps({"results": []})
+                return json.dumps({"message": {"items": []}})
+
+            t0 = time.monotonic()
+            with mock.patch.object(ls, "http_get", side_effect=fake_get):
+                res = ls.check_academic_literature(
+                    keywords=["Ceballos", "Mejia", "1876", "Tepic"],
+                    source_budget_s=0.15,
+                )
+            elapsed = time.monotonic() - t0
+            self.assertLess(elapsed, 1.0, f"Hung source was not bounded by source_budget_s: elapsed={elapsed:.2f}s")
+            self.assertEqual(res["verdict"], "INCOMPLETE_CHECK")
+            self.assertTrue(any("zenodo" in e and "timeout" in e.lower() for e in res["errors"]), res["errors"])
+
+            # Verify rate-limit pacing aborts immediately instead of sleeping past deadline
+            ls.reset_state()
+            ls._push_host_backoff("zenodo.org", 10.0)
+            ls._THREAD_STATE.deadline = time.monotonic() + 0.1
+            try:
+                t1 = time.monotonic()
+                with self.assertRaises(TimeoutError):
+                    ls._pace_host("zenodo.org")
+                self.assertLess(time.monotonic() - t1, 0.5)
+            finally:
+                ls._THREAD_STATE.deadline = None
+        finally:
+            release.set()
 
 
 if __name__ == "__main__":
