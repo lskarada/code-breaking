@@ -1,0 +1,122 @@
+{
+  "catalogue_id": 8528,
+  "title": "Dispatch 1540, Nowoświęciany relay 1135 (11 December 1919, part 2)",
+  "cipher_family": "Soviet 1919 Moscow-Copenhagen single columnar transposition (same 22-column order as chicherin1919no1499 / #6238 and #9475)",
+  "indicator": "28418",
+  "opening_indicator_printed": "28419????",
+  "closing_indicator_printed": "28419??? 28418",
+  "length": 418,
+  "width": 22,
+  "rows": 19,
+  "order": [
+    0,
+    7,
+    10,
+    8,
+    13,
+    1,
+    21,
+    14,
+    17,
+    3,
+    11,
+    2,
+    12,
+    18,
+    9,
+    5,
+    19,
+    20,
+    15,
+    6,
+    16,
+    4
+  ],
+  "order_source": "Exact published 22-column order of targets/chicherin1919no1499/key.json (0 parameters refitted)",
+  "order_convention": "Write plaintext row-by-row across 22 columns (19 rows = 418 cells). Transmit columns top-to-bottom in sequence order[k] (0-based).",
+  "alignment_convention": "Zero-based token indices on verbatim transcription.txt (ignoring comment lines) before edits; apply in descending index order. '...' tokens are omitted as gap markers already represented by '?' padding in the preceding short group.",
+  "alignment": {
+    "7": {
+      "before": "vaavvioppe",
+      "after": ["vaavv", "ioppe"],
+      "note": "Two fused 5-letter groups on tape L3 (zero letter edits)"
+    },
+    "9": {
+      "before": "lo",
+      "after": ["lo???"],
+      "note": "Wide blank gap (~3 chars) after 'lo' on tape L3"
+    },
+    "13": {
+      "before": "samn",
+      "after": ["sam?n"],
+      "note": "4-letter group on tape L4; 1 missing letter before final 'n'"
+    },
+    "19": {
+      "before": "naaz",
+      "after": ["naa?z"],
+      "note": "4-letter group on tape L4; 1 missing letter before final 'z'"
+    },
+    "36": {
+      "before": "fxtxtk",
+      "after": ["fxtxt"],
+      "note": "6-letter group on tape L6; trailing duplicate 'k' dropped"
+    },
+    "39": {
+      "before": "k",
+      "after": [],
+      "note": "Isolated stray letter 'k' between 'vlxsc' and 'sspd' on tape L6"
+    },
+    "40": {
+      "before": "sspd",
+      "after": ["ssp?d"],
+      "note": "4-letter group on tape L6; 1 missing letter before final 'd'"
+    },
+    "41": {
+      "before": "aaivvb",
+      "after": ["aivvb"],
+      "note": "6-letter group on tape L6; duplicated initial 'a' dropped"
+    },
+    "58": {
+      "before": "re",
+      "after": ["???re"],
+      "note": "Printed 're ...' on tape L8; 3 missing letters in 5-letter slot (alignment hypothesis placing 'r','e' at R08/R09)"
+    },
+    "59": {
+      "before": "...",
+      "after": [],
+      "note": "Ellipsis marker following 're' on tape L8"
+    },
+    "61": {
+      "before": "esri",
+      "after": ["esri?"],
+      "note": "4-letter group on tape L8; 1 missing letter at end"
+    },
+    "66": {
+      "before": "du",
+      "after": [],
+      "note": "False start at end of tape L8 immediately retransmitted as 'dbuno' on L9"
+    },
+    "68": {
+      "before": "cx",
+      "after": [],
+      "note": "False start 'cx ...' on tape L9 immediately retransmitted as 'cxcos'"
+    },
+    "69": {
+      "before": "...",
+      "after": [],
+      "note": "Ellipsis marker following false start 'cx' on tape L9"
+    },
+    "85": {
+      "before": "ussurr",
+      "after": ["usurr"],
+      "note": "6-letter group on tape L10; duplicated 's' dropped"
+    }
+  },
+  "primary_source": {
+    "archive": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (CAW-WBH), Warsaw",
+    "shelfmark": "Division II NDWP, I.301.8.665, part 1, PDF p. 94",
+    "url": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94",
+    "pdf_bytes": 137177515,
+    "pdf_sha256": "1a5716a58375c0caf4affcdcf9cd2338f7b1a047c5d8b38ae01c7682195d4afb"
+  }
+}

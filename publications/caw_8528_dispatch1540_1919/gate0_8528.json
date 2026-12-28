@@ -1,0 +1,485 @@
+{
+  "checked_at_utc": "2026-12-28T11:22:05Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "8528",
+  "keywords": [
+    "Nowoswieciany",
+    "1540",
+    "I.301.8.665",
+    "ayint"
+  ],
+  "verdict": "BLOCKED_UNVERIFIED_NETWORK",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "3903a8386e6a41758713f5f354c4739471065ff5",
+  "targets_tree_count": 2590,
+  "targets_matches": [
+    "campana1540",
+    "ernst1540",
+    "seggerde1540"
+  ],
+  "pr_matches": [
+    {
+      "number": 197,
+      "state": "closed",
+      "title": "Solution: catalogue 497 — existing decipherment (Gévay 1842)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/197",
+      "matched_term": "1540"
+    },
+    {
+      "number": 890,
+      "state": "closed",
+      "title": "Sweep: printed editions on HathiTrust, with the Colonial Office transcripts (17 leads)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/890",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1535,
+      "state": "closed",
+      "title": "onate1648: contributor files for catalogue 4135 and 4137 (#1506, #1504); held-out test of the key on frames 41-42 passed (freeze in #1023)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1535",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1536,
+      "state": "closed",
+      "title": "lasocki1771 (new): Roch Lasocki (Pera) to Teodor Wessel, c. 1770-1771, system A (AP Łódź 39/592/0/1.4/138): nomenclator table from the period interlinear decipherment, one held-out test passed (s138), a ten-page letter decoded in part, nothing read",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1536",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1540,
+      "state": "closed",
+      "title": "Round 26: eraso1552 and onate1648 (4137) written up; contributor filings, leads 7041-7054",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1540",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1934,
+      "state": "closed",
+      "title": "Lasocki 1771 System B: October key and partial readings of Nos. 19 and 23",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1934",
+      "matched_term": "1540"
+    },
+    {
+      "number": 2166,
+      "state": "closed",
+      "title": "Kawalerja 1920 · Caucasus Front telegram 3549/моб (311), four receptions including catalogue 8532",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2166",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 2216,
+      "state": "closed",
+      "title": "Kaspij · Ten Caspian radio documents, November 1920–January 1921, with partial readings",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2216",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 2247,
+      "state": "closed",
+      "title": "Kinval II, November 1920 · Partial reading of the Mogilev report on Turov (catalogue 9539)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2247",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 2275,
+      "state": "closed",
+      "title": "MIR 95420 · Radio 159 for Krasin via Reval, 10 December 1919, decoded, not read (9561)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2275",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 2282,
+      "state": "closed",
+      "title": "Kurgan no. 36 · Seven copies of one Soviet radiogram, 8 November 1920, decoded, not read (9514)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2282",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 2288,
+      "state": "closed",
+      "title": "New cipher with solution · Karmen, seven Black Sea Fleet radios read in part, February–May 1922 (CAW I.301.8.665/2–3)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2288",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 2337,
+      "state": "closed",
+      "title": "New cipher with solution · Kiwer no. 305, Red Army mobilization directive, decoded, not read, possibly 27/28 March 1921 (CAW I.301.8.665/1)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2337",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 2401,
+      "state": "closed",
+      "title": "Kaspij · Baku radio 3155 for Horvat, July 1921 · catalogue 8541",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/2401",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 3057,
+      "state": "closed",
+      "title": "seggerde1540 (catalogue 11646): Seggerde and Stechau to Heinrich of Brunswick, July 1540, decoded with the key on f. 4, not read",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3057",
+      "matched_term": "1540"
+    },
+    {
+      "number": 3142,
+      "state": "closed",
+      "title": "Kaspij · Baku radio no. 3, January 1921 · catalogue 9548 (decoded, not read)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3142",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 3144,
+      "state": "closed",
+      "title": "Work owed from rounds 21 and 22: eight pages, Florence scan checks, queue and archive ledgers",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3144",
+      "matched_term": "1540"
+    },
+    {
+      "number": 3184,
+      "state": "closed",
+      "title": "novoselov1920dec09 (cat. 11280): first break — 9-column Russian coordinate-grid radiogram (9 Dec 1920)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3184",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 3185,
+      "state": "closed",
+      "title": "klub1920no158 (cat. 8527): KLUB 1920 double alternating-subtractor 12th Army operational order (Nov 1920)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3185",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 3187,
+      "state": "closed",
+      "title": "Kaspij 1920 (5 dispatches: cat. 9580, 11285, 11286, 11287, 11288): Zhemchug/Kaspij directive & Caspian Flotilla wires",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3187",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 3826,
+      "state": "open",
+      "title": "Escalation pass on own targets, 25 Dec 2026: servin1923, trevino1879, lozano1908",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3826",
+      "matched_term": "1540"
+    },
+    {
+      "number": 3867,
+      "state": "closed",
+      "title": "kaspij1920 (follow-up #3170): transcribe and compare period decipherments on 6 targets",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/3867",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 4306,
+      "state": "closed",
+      "title": "seggerde1540 (catalogue 11646): date line reads Donnerstag (15 July 1540), second blind copy of R01-R19, April passages 9-24 against f. 3 (98.9%)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4306",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4382,
+      "state": "closed",
+      "title": "Marburg PA 1495: two letters of the Dukes of Lüneburg, April 1539, partly in cipher, and Duke Ernst's cipher key of October 1540",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4382",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4502,
+      "state": "closed",
+      "title": "Sweep: Torre do Tombo, Colecção de São Vicente liv. 1 (0 leads)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4502",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4622,
+      "state": "open",
+      "title": "moermann1731, moermann1733: drafts of August to December 1731, Wien 196/2 and 197, decoded, not read (leads 12906, 12907)",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/4622",
+      "matched_term": "1540"
+    }
+  ],
+  "issue_matches": [
+    {
+      "number": 172,
+      "state": "closed",
+      "title": "Catalogue 497 (Łaski → Ferdinand I, Constantinople 1540–41): deciphered at the time and printed by Gévay (1842)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/172",
+      "matched_term": "1540"
+    },
+    {
+      "number": 896,
+      "state": "closed",
+      "title": "rossi1537: Archivio Gonzaga busta 1911 is 1541, not the 1537 letters",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/896",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1202,
+      "state": "closed",
+      "title": "maximiliana1510: request for the image crops behind key_deburgo.md",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1202",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1266,
+      "state": "closed",
+      "title": "Solution: catalogue 756 (nyconsulate1891) — clear of 4945 (f.0754), Key 381 (253 codes), and II/487 check",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1266",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1311,
+      "state": "closed",
+      "title": "Solution: catalogue 2317 (bonde1676) — full reading of 327R–330R and +10/+9 shifted sibling key for 114L",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1311",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1312,
+      "state": "closed",
+      "title": "Solution: catalogue 2245 — Höpken & Carleson (Constantinople, 1735–1737, R0003581)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1312",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1314,
+      "state": "closed",
+      "title": "New cipher with solution: Seven additional Swedish National Archives (Riksarkivet) ciphers, 1655–1763 (published Zenodo DOIs)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1314",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1319,
+      "state": "closed",
+      "title": "maximiliana1510: unread de Burgo report, Milan 2-5 July 1514 (HHStA 32-1-4): blind reading pack offered as a held-out test of key_deburgo",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1319",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1375,
+      "state": "closed",
+      "title": "Solution: lead 2259 — Lars Cantersten's 1648 Warsaw dispatches (SE/RA/2115/I/5/17, R0003211)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1375",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1376,
+      "state": "closed",
+      "title": "New cipher with solution: Nils Lillieroot's 1694 cipher on Queen Christina's pawned crown jewels (Riksarkivet K 99 / A0073503)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1376",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1377,
+      "state": "closed",
+      "title": "New cipher: Two uncatalogued 17th-c. Riksarkivet ciphers — Elizabeth Stuart (1636, K 85) & Francesco Maria Santinelli (1659, K 413)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1377",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1386,
+      "state": "closed",
+      "title": "Solution: Simancas #744 and #840 (Figueroa and Eraso), and the Liliencron dispatches in #465",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1386",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1389,
+      "state": "closed",
+      "title": "Solution: Riksarkivet K 259 images 87–89 (Swedish report under Chiffer n:o 1 / System A) in #1616",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1389",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1402,
+      "state": "closed",
+      "title": "Solution: kaliningrad",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1402",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1501,
+      "state": "closed",
+      "title": "Catalogue 355 (R10181, Fernández Durán 1718): missing third page (DECODE image P4), full transcription attached",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1501",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1519,
+      "state": "closed",
+      "title": "Leads: 13 cipher items from our visual sweep (TAMIS), 2-8 Dec 2026 (BnF, Nationaal Archief, BL, Beinecke, NARA, PARES, a sale catalogue)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1519",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1520,
+      "state": "closed",
+      "title": "Finding: Voynich line-break dependence also drops at native verse boundaries",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1520",
+      "matched_term": "1540"
+    },
+    {
+      "number": 1849,
+      "state": "closed",
+      "title": "Verification: Egmond ciphered address against Lasry’s 2023 key",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/1849",
+      "matched_term": "1540"
+    },
+    {
+      "number": 2194,
+      "state": "closed",
+      "title": "Catalogue 744: partial decipherments and archival corrections for the Figueroa corpus",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2194",
+      "matched_term": "1540"
+    },
+    {
+      "number": 2347,
+      "state": "closed",
+      "title": "Verification: r4817 (Cipher flyleaf note, ZB Zürich SCH R 201, book dated 1618)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/2347",
+      "matched_term": "1540"
+    },
+    {
+      "number": 3013,
+      "state": "closed",
+      "title": "Solution: catalogue 2337 — Gerolamo del Vezzo and Niccolò Campana, 1539–1541 (4 letters, read in part; keys from period decipherments of sibling letters and an archival key table)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3013",
+      "matched_term": "1540"
+    },
+    {
+      "number": 3599,
+      "state": "closed",
+      "title": "Solution (read in part): 12237, Soviet radiogram of 5 December 1920: the lost keyword is ГУБЕРНИЯ, and the text names the 153rd Regiment and the line Mikashevichi, Vilcha, Turov",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3599",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 3617,
+      "state": "closed",
+      "title": "Solution (read in part): 9565, Sevastopol radio no. 447 of 28 December 1920: keyword ДУБИНУШКА with the additives 128732 and 237821; an icebreaker for Nikolaev, manganese ore for Odessa, coal from an English steamer",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3617",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 3975,
+      "state": "closed",
+      "title": "Catalogue 8705, Matthew Prior to James Vernon, Paris, 15 October 1698: 13 more groups placed by the order of the code (a design against the King by one man)",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/3975",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4031,
+      "state": "closed",
+      "title": "Solution: Murray to Pickering, \"Private\", The Hague, 14 April 1798 (M42 roll 4, f. 0327R-0329L): extracts in code from C. C. Pinckney's letters of 23 March, 6 and 8 April 1798 about Elbridge Gerry, read with the key of #3781",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4031",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4032,
+      "state": "closed",
+      "title": "Solution: Two coded despatches of William Vans Murray, The Hague, to Secretary of State Pickering, 28 May 1798 (No. 44) and 1 October 1799 (No. 97), M42 rolls 4 and 5, in the code of `targets/murray1801`: read, but for a few words",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4032",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4040,
+      "state": "closed",
+      "title": "Solution: Coded passages in a letter of Thomas Sumter Jr., Rio de Janeiro, to Joel R. Poinsett, Buenos Aires, 15 April 1811 (M121 roll 2), in Code No. 14 of `targets/jefferson1793`: read, but for four numbers and one cut at the page edge",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4040",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4089,
+      "state": "closed",
+      "title": "New reading: the end of Poinsett's coded note to Sumter, Buenos Aires, 5 June 1811 (M121 roll 2, frame 0219), given up by Sumter and the State Department in 1811: \"of [their] agent Saratea, some ...\". The last words stay open",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4089",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4181,
+      "state": "closed",
+      "title": "Solution: Catalogue #12174 (Sevastopol REG -> Kharkiv HRK, nos. 300 & 283) and Catalogue #12175 (no. 227), Jan-Feb 1922",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4181",
+      "matched_term": "I.301.8.665"
+    },
+    {
+      "number": 4235,
+      "state": "closed",
+      "title": "Fuller reading: pinckney1793 (State Department Code No. 16): 74 values, 45 of them with a word written at the time, and corrections; Pinckney, 28 August 1793, from 29 to 35 of 40 whole words",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4235",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4268,
+      "state": "closed",
+      "title": "sperling1678: two key values to change, 27 = st and 121 = p, from Bonde's key where the chancery wrote the words (Christianstadh, knapt); and all 302 cipher numbers of 17 July and 12, 14 and 21 August 1678 typed blind, 293 of 302 the same as yours",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4268",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4300,
+      "state": "closed",
+      "title": "Working on: catalogue 11646",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4300",
+      "matched_term": "1540"
+    },
+    {
+      "number": 4399,
+      "state": "closed",
+      "title": "voc1782: two numbers are missing from your scan 253 line 6, so the 25 January 1782 letter has 2,097 non-deleted cipher tokens and not 2,095; all 523 numbers of the page typed blind, and the 1749 key typed from the table itself",
+      "url": "https://github.com/dbourdeau/cyphersolver/issues/4399",
+      "matched_term": "1540"
+    }
+  ],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/8528.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 8528: Dispatch 1540, Nowoświęciany relay 1135 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-28T11:23:10Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "Nowoswieciany 1540 I.301.8.665 ayint"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "nowoswieciany 1540 301 665 ayint cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "nowoswieciany 1540 301 665 decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "Dispatch 1540, Nowoświęciany relay 1135 Nowoswieciany 1540 I.301.8.665 ayint"
+      }
+    ],
+    "verdict": "INCOMPLETE_CHECK",
+    "elapsed_s": 35.73,
+    "source_budget_s": 35.0,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": [
+      "zenodo[primary]: The read operation timed out",
+      "zenodo[cipher_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+      "zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+    ]
+  },
+  "catalogue_audit": null,
+  "errors": [
+    "academic_literature: zenodo[primary]: The read operation timed out",
+    "academic_literature: zenodo[cipher_focus]: zenodo.org: retry backoff exceeds remaining source budget",
+    "academic_literature: zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+  ]
+}

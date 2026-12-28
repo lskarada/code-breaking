@@ -1,0 +1,26 @@
+# Dispatch 1540, Nowoświęciany relay 1135 (11 December 1919; relayed 14 December 1919)
+# Catalogue ID: #8528
+# Archive: Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (CAW-WBH), Warsaw,
+#          Division II NDWP, I.301.8.665, part 1, PDF p. 94 (stamped pencil folio 93 / 79).
+# Source URL: https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=94
+# PDF SHA-256: 1a5716a58375c0caf4affcdcf9cd2338f7b1a047c5d8b38ae01c7682195d4afb
+#
+# Header (clear Hughes tape):
+#   z nowoswiecian 1135 14/12=
+#   dep nyeprz oxe oxe de ptg tg rd rd ok ok rp aexax arnec anbve
+#   rdaii uzkar sir fort forande i wtorve 28419????
+#
+# Verbatim cipher body tokens (lines 2-10, between opening 28419???? and closing 28419??? 28418):
+ayint akkke
+ussip ixnxg aioxk resab rsvni vaavvioppe euvat lo itbtp lzain
+tuxve samn tuixm oknai kimes niouh zbcop naaz yheva mkiit rvibi
+vhbhy tkihp aaxas majji diacu akimu bhopd ritdx osson sixau tignx
+rjait cfizs fxtxtk vfoio vlxsc k sspd aaivvb vymes yxxpi loori
+aaxue uxrle skhhe azati xezxu aiiit nttes nusmk vlrag avsia
+tnhmv maxsx ukkxy re ... vaplz esri cxzko batoj rkyst iappa du
+dbuno cx ... cxcos amcvz jxmte msrak fvkut rsmci aagid ixale
+mnfxi amktg viiik axiro aliaa knnst asivi ussurr nahis nya
+#
+# Footer (clear Hughes tape):
+#   .. 28419??? 28418 stcp numer 1540 onze dezember 1919 7 tahit
+#   tthiz sue pse qsl ok de ptg kk = lewicki ppor radio no 16+"

@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-12-28T12:05:09Z",
+  "repo": "dbourdeau/cyphersolver",
+  "catalogue_id": "8528",
+  "keywords": [
+    "Nowoswieciany",
+    "ayint",
+    "Dispatch 1540"
+  ],
+  "verdict": "BLOCKED_UNVERIFIED_NETWORK",
+  "safe_for_first_ever_claim": false,
+  "targets_tree_sha": "3903a8386e6a41758713f5f354c4739471065ff5",
+  "targets_tree_count": 2590,
+  "targets_matches": [],
+  "pr_matches": [
+    {
+      "number": 1540,
+      "state": "closed",
+      "title": "Round 26: eraso1552 and onate1648 (4137) written up; contributor filings, leads 7041-7054",
+      "url": "https://github.com/dbourdeau/cyphersolver/pull/1540",
+      "matched_term": "Dispatch 1540"
+    }
+  ],
+  "issue_matches": [],
+  "solve_page": {
+    "checked": true,
+    "url": "https://cyphersolver.com/solve/8528.html",
+    "status": 200,
+    "exists": true,
+    "title": "No. 8528: Dispatch 1540, Nowoświęciany relay 1135 — help solve it",
+    "page_targets": [],
+    "page_state": "OPEN_CHALLENGE",
+    "is_solved_collision": false,
+    "reason": "Open help-solve-it challenge with no project target, claim, or prior proposal"
+  },
+  "academic_literature": {
+    "checked_at_utc": "2026-12-28T12:06:09Z",
+    "expanded_queries": [
+      {
+        "kind": "primary",
+        "query": "Nowoswieciany ayint Dispatch 1540"
+      },
+      {
+        "kind": "cipher_focus",
+        "query": "nowoswieciany ayint 1540 nowo ciany cipher"
+      },
+      {
+        "kind": "decipherment_focus",
+        "query": "nowoswieciany ayint 1540 nowo decipherment"
+      },
+      {
+        "kind": "title_combined",
+        "query": "Dispatch 1540, Nowoświęciany relay 1135 Nowoswieciany ayint Dispatch 1540"
+      }
+    ],
+    "verdict": "INCOMPLETE_CHECK",
+    "elapsed_s": 35.65,
+    "source_budget_s": 35.0,
+    "resolution_hits": [],
+    "partial_hits": [],
+    "errors": [
+      "crossref[cipher_focus]: The read operation timed out",
+      "crossref[decipherment_focus]: source wall-clock budget exceeded (35.0s)",
+      "zenodo[cipher_focus]: The read operation timed out",
+      "zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+    ]
+  },
+  "catalogue_audit": null,
+  "errors": [
+    "academic_literature: crossref[cipher_focus]: The read operation timed out",
+    "academic_literature: crossref[decipherment_focus]: source wall-clock budget exceeded (35.0s)",
+    "academic_literature: zenodo[cipher_focus]: The read operation timed out",
+    "academic_literature: zenodo[decipherment_focus]: source wall-clock budget exceeded (35.0s)"
+  ]
+}

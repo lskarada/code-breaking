@@ -1,0 +1,49 @@
+{
+  "catalogue_id": 8528,
+  "slug": "caw_8528_dispatch1540",
+  "length": 418,
+  "width": 22,
+  "rows": 19,
+  "known_cells": 408,
+  "unknown_gap_cells": 10,
+  "unmapped_cells": 0,
+  "words_total": 64,
+  "words_exact": 20,
+  "words_repaired": 44,
+  "words_unread": 0,
+  "markers_x": 25,
+  "key_sha256": "6a13805309e904cc739c4f65d6f4478818607fda2d41c5db569dd8466f3ef062",
+  "transcription_sha256": "c5fd9c4eb3cd24e3e1ee42fc7b43240b00c2b832f8898403c5667303c68664f6",
+  "primary_pdf_sha256": "1a5716a58375c0caf4affcdcf9cd2338f7b1a047c5d8b38ae01c7682195d4afb",
+  "controls": {
+    "corpus_files": 13,
+    "corpus_latin_chars": 1503938,
+    "real_lp4": -3.734596,
+    "random_key_2000": {
+      "trials": 2000,
+      "mean": -5.017317,
+      "sd": 0.131072,
+      "max": -4.548416,
+      "z": 9.79,
+      "exceedances": 0
+    },
+    "shuffled_ciphertext_500": {
+      "trials": 500,
+      "mean": -5.063113,
+      "sd": 0.13159,
+      "max": -4.595592,
+      "z": 10.1,
+      "exceedances": 0
+    },
+    "single_swaps_231": {
+      "total_swaps": 231,
+      "best_swap_lp4": -3.781765,
+      "best_swap_pair": [
+        4,
+        14
+      ],
+      "swaps_ge_key": 0
+    }
+  },
+  "verdict": "PASS_STAGE1_OPTION_A"
+}
