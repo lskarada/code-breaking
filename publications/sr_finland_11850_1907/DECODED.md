@@ -34,7 +34,7 @@ Unlike the *Sbornik "Znanie" Book XIII* book-cipher notebooks in the same folder
 
 The strip is a **Socialist Revolutionary Party (PSR) clandestine military & literature-distribution contact roster in the Grand Duchy of Finland**, dated **15 December 1907**, listing officer/soldier contacts by Finland garrison unit and postal/`javka` addresses across **Helsingfors (Helsinki)**, **Tusby (Tuusula)**, **Åbo (Turku)**, and **Tavastehus (Hämeenlinna)**:
 - Regiments and batteries (`II полка`, `III полк[а]`, `IV роты`, `VI роты`, `VII`, `VIII`, `горная артиллерия`, `II горн. батарея`, `ординарцы`) correspond directly to the Imperial Russian **Finland Rifle Regiments and Finland Artillery** stationed in those exact garrisons in 1907 (compare clear Finland garrison lists on `images 123–124` in the same folder `inv. 743`).
-- Streets and addresses decode directly to real Finnish/Helsingfors/Tavastehus addresses: **`Елиз[а]ветинская — 19`** (*Elisabetsgatan 19*, Helsingfors), **`"Тюсбю"`** (*Tusby/Tuusula*), **`Або`** (*Åbo/Turku*), **`Тавазгуз`** (*Tavastehus/Hämeenlinna*), **`Ратушская`** (*Rådhusgatan*), and **`ул.. магаз..`** (*Magasinsgatan* / Warehouse St.).
+- Streets and addresses decode directly to real Finnish/Helsingfors/Tavastehus addresses: **`Елиз[а]ветинская — 19`** (*Elisabetsgatan 19*, Helsingfors), **`"Тюсбю"`** (*Tusby/Tuusula*), **`Або`** (*Åbo/Turku*), **`Тавазгуз`** (*Tavastehus/Hämeenlinna*), **`Ратушская ул., магаз. Линдеван`** (*Rådhusgatan* / *Raatihuoneenkatu*, Lindevan's shop, Tavastehus), and **`Манди Лахтисало, 2 — лин[и]я — 9`** (*Mandi Lahtisalo, Toinen linja 9*, Helsingfors).
 
 ---
 
@@ -94,13 +94,13 @@ Right-margin pencil notes: `Ключъ у Гр. Вас. (кн. Тюра) или 
 | L39 | `балденко` | Балденко | Baldenko |
 | L40 | `галперин` | Гальперинъ | Galperin |
 | L41 | `[vertical brace L38-L40, line 1] парол - от -` | пароль — отъ — | password — from — |
-| L42 | `[vertical brace L38-L40, line 2] аландарола` | Аландарола *(or Аландарова; verbatim `2/1=л`)* | Alandarola *(or Alandarova)* |
+| L42 | `[vertical brace L38-L40, line 2] аландарола` | Аландарола *(or Аландарова; frac #9 ink is ambiguous between compressed `6/1=в` and `2/1=л`; kept conservatively as `2/1`)* | Alandarola *(or Alandarova)* |
 | L43 | `тавазгуз  [flourish]` | Тавазгузъ *(Тавастгусъ / Tavastehus / Hämeenlinna)* | Tavastehus (Hämeenlinna) |
-| L44 | `ратушская` | Ратушская *(Rådhusgatan)* | Ratushskaya (Town Hall St.) |
-| L45 | `ул .. магаз ..` | ул[ица] магаз[инная] *(Magasinsgatan)* | Magazinnaya (Warehouse) St. |
+| L44 | `ратушская` | Ратушская *(Rådhusgatan / Raatihuoneenkatu, Tavastehus)* | Ratushskaya (Town Hall) |
+| L45 | `ул .. магаз ..` | ул[ица], магаз[инъ] *(completes `Ратушская ул.` + `магаз. Линдеван`)* | St., shop [of] |
 | L46 | `линдеван  [wavy underline]` | Линдеванъ *(Lindevan — underlined)* | Lindevan |
-| L47 | `алексн ... машки` | Алекс[а]н[дръ] ... Машки[нъ] | Alexandr ... Mashki[n] |
-| L48 | `рева - от - евге` | Рева — отъ — Евге- | Reva — from — Evge- |
+| L47 | `алексн ... машки` | Алекс[а]н[дра] Машки- *(unhyphenated column-edge wrap to L48, confirmed on scan)* | Alexan[dra] Mashki- |
+| L48 | `рева - от - евге` | -рева — отъ — Евге- | -reva — from — Evge- |
 | L49 | `ния .` | -нія. | -ny. |
 
 ### Image 113 (Verso — Right Column)
@@ -113,6 +113,6 @@ Pencil note below box: `Новѣйшая литература / Дек. 1907` ("
 | L52 | `[crossed-out box, line 3] ская - 19 .` | -ская — 19. | -skaya St. — 19. |
 | L53 | `[NB box, line 1] манди` | Манди *(Mandi)* | Mandi |
 | L54 | `[NB box, line 2: struck through]` | *(сильно зачеркнуто — ~5 дробей)* | *(heavily struck through — ~5 fractions)* |
-| L55 | `[NB box, line 3] лахтинало .` | Лахтинало. *(Lahti / Finnish -talo or surname)* | Lahtinalo. |
-| L56 | `[NB box, line 4] 2 - лрнля .` | 2 — л[и]н[и]я. *(slips: `4/9=р` [unshifted `и=9`] for `4/2=и`, `9/11=л` for `9/9=и`)* | 2nd Line *(2. linja / 2-я линия)*. |
+| L55 | `[NB box, line 3] лахтисало .` | Лахтисало. *(Finnish surname Lahtisalo; `5/17=с` verified at high zoom)* | Lahtisalo. |
+| L56 | `[NB box, line 4] 2 - линля .` | 2 — лин[и]я. *(`9/9=и` verified at high zoom; single writer dittography slip `9/11=л` at frac #4)* | 2nd Line *(Toinen linja / 2-я линия)*. |
 | L57 | `[NB box, line 5] - 9 . NB` | — 9. NB | — No. 9. NB |

@@ -17,7 +17,7 @@
     "attested_T1_cells": 50,
     "dual_parity_distinct_codes": 28,
     "dual_parity_same_codes": 1,
-    "newly_recovered_opposite_parity_entries": 8
+    "newly_recovered_opposite_parity_entries": 7
   },
   "dual_parity_distinct_proof": [
     {
@@ -247,17 +247,6 @@
         "65.6",
         "65.8"
       ]
-    },
-    {
-      "code": "98",
-      "table": "T1_odd",
-      "value": "х",
-      "kowalewski_p16": [
-        "л"
-      ],
-      "witnesses": [
-        "59.4c_1"
-      ]
     }
   ],
   "T0_even": {
@@ -359,7 +348,7 @@
     "95": "во",
     "96": "ни",
     "97": "ди",
-    "98": "л",
+    "98": "х",
     "99": "то"
   },
   "T1_odd": {
@@ -2306,14 +2295,14 @@
     },
     {
       "code": "98",
-      "even_T0": "л",
+      "even_T0": "х",
       "odd_T1": "х",
       "even_count": 0,
       "odd_count": 1,
       "even_status": "kowalewski_unattested",
-      "odd_status": "newly_recovered_opposite_parity",
+      "odd_status": "attested_kowalewski",
       "kowalewski_p16": [
-        "л"
+        "х"
       ],
       "even_witnesses": [],
       "odd_witnesses": [

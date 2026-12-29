@@ -1,7 +1,7 @@
 # Master First-to-Crack & Priority Ledger (Waves 1–10)
 
-**Last Reconciled:** `2026-12-28T19:03Z` (`2026-12-28 11:03 PST`)  
-**Live CypherSolver Profile Snapshot (`docs/credits.json`):** **`#31 of 269` · `100,796 points`** · **`4 full`** · **`2 partial`** · `2` independent checks · `1` reuse credit (`https://cyphersolver.com/people/lskarada.html`) — *before merging the 9 open Dec 28 submissions below*.  
+**Last Reconciled:** `2026-12-29T03:02Z` (`2026-12-28 19:02 PST`)  
+**Live CypherSolver Profile Snapshot (`docs/credits.json`):** **`#23 of 271` · `156,350 points`** · **`5 full`** · **`6 partial`** · **`1 decoded (text not read)`** · `2` independent checks · `1` reuse credit · `1` new cipher (`https://cyphersolver.com/people/lskarada.html`) — *after Review Rounds 42 (`#4754`) & 43 (`#4819`) merged 6 of 9 Wave-10 submissions; 3 remaining (`#4755`, `#4620`, `#4757`) answered & awaiting next review round*.  
 **Repository Head:** `lskarada/code-breaking` (`origin/main`) · **Prior-Art Standard:** Fail-closed live Gate-0 (`python/codebreaker/prior_art_gate.py`) against `dbourdeau/cyphersolver` (`targets/` tree, all PRs/issues), `cyphersolver.com/solve/<id>.html`, OpenAlex, Crossref, and Zenodo.
 
 ---
@@ -10,10 +10,8 @@
 
 | Category | Count | Items |
 | --- | :-: | --- |
-| **Merged & Publicly Credited Solutions (`cyphersolver.com`)** | **6** | **4 Full** (`#2861` `naples1575`, `#2860` `pius1561`, `#11659` `paias1927`, `#11732` `lmarques1917`) + **2 Partial** (`#2864` `mantua1685` 95%, `#5520` `garciavigil1920` 83%) |
-| **Open Wave-10 First-to-Crack Submissions (New Key / Mechanism)** | **5** | **`#12231`** Spartak period-2 (`#4758`), **`#6185`** Estremoz 5-block Army law (`#4627`), **`#11850`** SR Finland `ЕЛИЗАВЕТА` (`#4631`), **`#8529`** Krassin new `MIR` key #11 (`#4637`), **Uncatalogued `CEHM XXI.27.2889.1`** Aguirre 1915 (`#4756`) |
-| **Open Wave-10 First-to-Crack Submissions (Unread Cipher, Known Series Key)** | **3** | **`#6281`** Dispatch 405 Japan peace note (`#4755`, also `28/28` blind), **`#8528`** Dispatch 1540 (`#4633`), **`#6278`** Dispatch 361 Comintern USPD (`#4757`, read in part) |
-| **Open Wave-10 Archival Clear-Draft Resolution + Key Recovery** | **1** | **`#11478`** Gen. Ceballos 1876 (`#4620`, crediting `hunt_2026-12-23`) |
+| **Merged & Publicly Credited Solutions (`cyphersolver.com`)** | **12** | **5 Full** (`#2861` `naples1575`, `#2860` `pius1561`, `#11659` `paias1927`, `#11732` `lmarques1917`, `CEHM 2889` `aguirre1915` [New Cipher]) + **6 Partial** (`#2864` `mantua1685` 95%, `#5520` `garciavigil1920` 83%, `#6185` `estremoz1918` 86%, `#11850` `psrfinland1907` 81%, `#12231` `spartak1920` 74% [MSG 56 95% Full], `#8529` `krassin1919no1545` 55% → 59% post-audit) + **1 Decoded / Text Not Read** (`#8528` `ptg1919no1540`) |
+| **Awaiting Merge After 28 Dec Maintainer Replies** | **3** | **`#6281`** Dispatch 405 Japan peace note (`#4755`, blanket CC BY 4.0 posted), **`#11478`** Gen. Ceballos 1876 (`#4620`, CC BY 4.0 + clear-draft boundary posted), **`#6278`** Dispatch 361 (`#4757`, 15 cursive scan fixes + 109-row word table + strict bracketed English posted) |
 | **Gate-5 Certified Research Studies (Non-Decipherment)** | **2** | `R1` Three-Study Enigma Refutation (`#6206`, `#6229–#6231`, Batch C `*3`); `R2` *Hamptonese* (`#10779`) + Blitz Ciphers (`#10780`) comparative study (local) |
 | **Merged Independent Verifications & Reuse Credits** | **3** | *Le Figaro* `"5"` Berthe (`#2949`), *Le Figaro* `"MI"` (`#2950`), Guastalla 1683 reuse (`guastalla1683`) |
 

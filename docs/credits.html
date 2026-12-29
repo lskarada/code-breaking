@@ -93,7 +93,7 @@ footer p{flex:1 1 35ch}
 "use strict";
 const $ = id => document.getElementById(id);
 const repo = "lskarada/code-breaking";
-const roles = {full:"Full", partial:"Partial", check:"Independent check", reuse:"Reuse credit"};
+const roles = {full:"Full", partial:"Partial", decoded:"Text not read", check:"Independent check", reuse:"Reuse credit"};
 const decisions = {figaro1882berthe:2949,figaro1893mi:2950,guastalla1683:2953};
 const profile = "https://cyphersolver.com/people/lskarada.html";
 const fmt = n => n.toLocaleString("en-US");
@@ -107,7 +107,7 @@ function element(tag, text, style) {
 function show() {
   if (!record) return;
   const rows = record.entries.filter(r => view === "all" ||
-    (view === "solutions") === ["full","partial"].includes(r.role));
+    (view === "solutions") === ["full","partial","decoded"].includes(r.role));
   $("entries").replaceChildren();
   for (const r of rows) {
     const a = document.createElement("a");

@@ -20,35 +20,37 @@ Reproduced deterministically by `python3 repro.py --check` (`441` cells, `437` r
 R00: otnosinelnoperehodaxn
 R01: arovyxtadozaiavitdwoe
 R02: toctiepcrvoenafstondk
-R03: uioherrittriumynepeko
-R04: shaemsiavporoescnitac
-R05: mxnarovux?cgranichaoi
+R03: uioherrit?riumynepeko
+R04: shaemsiavtoroeschitac
+R05: mxnarovuxpcgranichnoi
 R06: rekvitietievpreddolik
 R07: vidaciivoprosaobxiud?
 R08: nichex?voobs?hcpereho
 R09: danamirnoepoloienievo
 R10: prosotehilidrugihmest
-R11: nyhoperaciiahestvopri
+R11: nyhoperaciiahestvopro
 R12: sncaiplomaticheskiias
 R13: tradigicheskiiirazres
-R14: haetsiavzevisimostiot
+R14: haetsiavzavisimostiot
 R15: obslanovkikotoraianav
 R16: iazyvocosianamxespoiu
-R17: deuifacskiminaotutlan
+R17: deuifhcskiminaotutlan
 R18: iaristepxleninxnastai
 R19: vaetuanemedlcnnomvozv
-R20: vescheniixkrasinastop
+R20: vascheniixkrasinastop
 ```
+
+*(Post-submission scan audit, 28 Dec 2026: Five visually verified Hughes-tape ink misreads fixed on native pp. 99–100 scans — `tok01 aluee→nluee`, `tok42 otten→otteh`, `tok61 iaeei→iaeai`, `tok65 tisst→tosst`, `tok88 ex→ax` — plus two gap/duplicate alignment refinements on 4- and 6-letter tokens: `tok59 ovtp→ov?tp` and `tok41 ohatae→ohtae`. All remaining discrepancies are verified verbatim on the Hughes tape.)*
 
 ---
 
 ## 2. Editorial Russian Reading (Strict Bracketing)
 
-> `[относительно]` **перехода** **Наровы** `[надо]` **заявить** `[двоеточие]` `[первое]` **на** `[эстонскую]` `[территорию]` **мы** **не** `[покушаемся]` `[второе]` `[считаем]` **Нарову** `[пограничной]` `[рекой]` `[третье]` **впредь** **до** **ликвидации** **вопроса** **об** `[Юдениче]` `[и]` `[вообще]` **перехода** **на** **мирное** `[положение]` **вопрос** **о** **тех** **или** **других** **местных** **операциях** **есть** `[вопрос]` `[не]` `[дипломатический]` **а** `[стратегический]` **и** **разрешается** **в** `[зависимости]` **от** `[обстановки]` **которая** `[навязывается]` **нам** `[эстоно-юденическими]` `[наступлениями]` `[стоп]` **Ленин** **настаивает** `[на]` `[немедленном]` `[возвращении]` **Красина** **стоп**
+> `[относительно]` **перехода** **Наровы** `[надо]` **заявить** `[двоеточие]` `[первое]` **на** `[эстонскую]` `[территорию]` **мы** **не** `[покушаемся]` **второе** `[считаем]` **Нарову** `[пограничной]` `[рекой]` `[третье]` **впредь** **до** **ликвидации** **вопроса** **об** `[Юдениче]` `[и]` `[вообще]` **перехода** **на** **мирное** `[положение]` **вопрос** **о** **тех** **или** **других** **местных** **операциях** **есть** **вопрос** `[не]` `[дипломатический]` **а** `[стратегический]` **и** **разрешается** **в** **зависимости** **от** `[обстановки]` **которая** `[навязывается]` **нам** `[эстоно-юденическими]` `[наступлениями]` `[стоп]` **Ленин** **настаивает** `[на]` `[немедленном]` `[возвращении]` **Красина** **стоп**
 
-- **Word accounting (63 content words, excluding 10 `x`-delimiters):**
-  - **34 / 63 (54.0%)** stand verbatim letter-for-letter in the raw mechanical output (`perehoda`, `narovy`, `zaiavit`, `na`, `my`, `ne`, `narovu`, `vpred`, `do`, `likvidacii`, `voprosa`, `ob`, `perehoda`, `na`, `mirnoe`, `vopros`, `o`, `teh`, `ili`, `drugih`, `mestnyh`, `operaciiah`, `est`, `a`, `i`, `razreshaetsia`, `v`, `ot`, `kotoraia`, `nam`, `lenin`, `nastaivaet`, `krasina`, `stop`).
-  - **29 / 63 (46.0%)** are recovered unambiguously with bracketed telegraphic/gap repairs.
+- **Word accounting (63 content words, excluding 10 `x`-delimiters; CypherSolver's `reading.tsv` splits at 64 words):**
+  - **37 / 63 (58.7%)** stand verbatim letter-for-letter in the raw mechanical output (**36 / 63 = 57.1%** from the 5 ink fixes alone; equivalent to **38 / 64 = 59.4%** on CypherSolver's 64-word split), adding **`vtoroe`**, **`vopros`**, and **`zavisimosti`** to the original 34 exact words.
+  - **26 / 63 (41.3%)** carry bracketed telegraphic/gap repairs (read in part under CypherSolver's 95% exact-word bar).
   - **0 / 63** words remain unread.
 
 ---
@@ -63,7 +65,7 @@ R20: vescheniixkrasinastop
 
 - Sent on **12 December 1919** (`no 183`, `numero vingth cinq`, `nr 1545`) from Petrograd/Moscow (`PTG`) via Reval to the Russian peace delegation led by Leonid Krassin at **Yourieff (Tartu)** (`yourieff delegation russe krassine`), where Soviet–Estonian peace talks opened on 5 December 1919.
 - Directly parallels the language and policy of Dispatch 1576 (`chicherin1919no1576`, 15 Dec 1919: Narova frontier, guarantees against General Yudenich, *"покушаемся"*), and records Lenin's directive for Krassin's immediate recall from Tartu (after which Adolf Joffe assumed leadership of the Soviet delegation and signed the armistice on 31 December 1919).
-- Web searches for the verbatim Russian clauses returned zero published matches online.
+- **Prior-art check scope:** Live `dbourdeau/cyphersolver` (targets/PRs/issues/solve page) and OpenAlex returned 0 hits; Crossref (`title_combined`) and Zenodo hit the 35 s source timeout in `gate0_8529.json`, and printed Soviet document series (*Dokumenty vneshnei politiki SSSR*, vol. II, and Lenin biographical chronicles) have not yet been checked.
 
 ---
 
@@ -73,6 +75,6 @@ Evaluated on a strictly disjoint 1.50M-character Russian-Latin 4-gram Kneser-Ney
 
 | Control | Real (`MIR 11` order) | Null Mean ± SD | Null Max | Z-score | Exceedances |
 |---|---:|---:|---:|---:|---:|
-| **2,000 random 21-col orders** | `-2.928015` | `-4.811134 ± 0.136321` | `-4.260461` | **`+13.81 σ`** | **`0 / 2,000`** |
-| **500 matched shuffled ciphertexts** | `-2.928015` | `-4.904746 ± 0.131728` | `-4.555334` | **`+15.01 σ`** | **`0 / 500`** |
-| **All 210 pairwise column swaps** | `-2.928015` | — | `-3.081089` | — | **`0 / 210`** |
+| **2,000 random 21-col orders** | `-2.892478` | `-4.838761 ± 0.137558` | `-4.318618` | **`+14.15 σ`** | **`0 / 2,000`** |
+| **500 matched shuffled ciphertexts** | `-2.892478` | `-4.927474 ± 0.130318` | `-4.516408` | **`+15.62 σ`** | **`0 / 500`** |
+| **All 210 pairwise column swaps** | `-2.892478` | — | `-3.067179` | — | **`0 / 210`** |

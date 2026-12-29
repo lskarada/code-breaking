@@ -31,7 +31,7 @@
 > `Situacion en Tepic complicada. Han vuelto á sublevarse los sometidos Galavis y otros tal vez instigados por revolucionarios de Jalisco. Guarnicion muy mal espíritu por la miseria que sufre hace tiempo. Demanda pronto y eficaz remedio.`
 
 ### English Translation
-> *"Situation in [transmitted: of] Tepic complicated. The submitted [former rebels] Galavís and others have risen in revolt again, perhaps instigated by revolutionaries from Jalisco. Garrison in very poor morale due to the misery [destitution] it has suffered for some time. Demands prompt and effective remedy."*
+> *"Situation in [transmitted: of] Tepic complicated. The submitted [former rebels] Galavís and others have risen in revolt again, perhaps instigated by revolutionaries from Jalisco. Garrison in very poor morale due to the misery [destitution] it has suffered for some time. De– [cipher leaf breaks off here; supplied from the Guadalajara clear draft `p. 1042` only, not present in the cipher: 'Demanda pronto y eficaz remedio' — 'Demands prompt and effective remedy.']"*
 
 ---
 

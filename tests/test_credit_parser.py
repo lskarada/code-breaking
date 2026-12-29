@@ -128,6 +128,56 @@ class TestCreditParser(unittest.TestCase):
             {"source": "notes", "slug": "item4", "title": "Epsilon", "role": "reuse"},
         ])
 
+    def test_pg_person_multi_role_new_cipher_and_text_not_read(self):
+        html = (
+            '<!doctype html><html><body>'
+            '<section class="hero phero"><h1>Sample Author</h1>'
+            '<p class="rkline"><b>#23</b> of 271 by points &middot; 156,350 points</p>'
+            '<ul class="ribbon">'
+            '<li><a href="#work"><b>5</b><span>targets</span></a></li>'
+            '<li><a href="#work"><b>1</b><span>full solves</span></a></li>'
+            '<li><a href="#work"><b>3</b><span>solutions</span></a></li>'
+            '<li><a href="#work"><b>1</b><span>new cipher</span></a></li>'
+            '<li><a href="#work"><b>1</b><span>checks</span></a></li>'
+            '<li><a href="#work"><b>1</b><span>transcriptions and identifications</span></a></li>'
+            '</ul></section><main><ul class="wlist">'
+            '<li data-r="new cipher with solution"><details><summary>'
+            '<span class="wl-y">1915</span>'
+            f'<span class="wl-t"><a href="{NOTES}item1">New One</a><small>new cipher with solution</small></span>'
+            '<span class="wl-m">ct</span><span class="wl-e">complete</span>'
+            '</summary></details></li>'
+            '<li data-r="solution|transcription"><details><summary>'
+            '<span class="wl-y">1907</span>'
+            '<span class="wl-t"><a href="item2.html">Finland</a><small>solution, transcription</small></span>'
+            '<span class="wl-m">ct</span><span class="wl-e"><span title="81%">partial, 81%</span></span>'
+            '</summary></details></li>'
+            '<li data-r="solution"><details><summary>'
+            '<span class="wl-y">1919</span>'
+            f'<span class="wl-t"><a href="{NOTES}item3">Dispatch 1540</a><small>solution</small></span>'
+            '<span class="wl-m">known</span><span class="wl-e">text not read</span>'
+            '</summary></details></li>'
+            '<li data-r="verification"><details><summary>'
+            '<span class="wl-y">1882</span>'
+            f'<span class="wl-t"><a href="{NOTES}item4">Check</a><small>verification</small></span>'
+            '<span class="wl-m">existing</span><span class="wl-e">complete</span>'
+            '</summary></details></li>'
+            '<li data-r="key or decipherment used"><details><summary>'
+            '<span class="wl-y">1683</span>'
+            f'<span class="wl-t"><a href="{NOTES}item5">Reuse</a><small>key or decipherment used</small></span>'
+            '<span class="wl-m">adjpt</span><span class="wl-e">complete</span>'
+            '</summary></details></li>'
+            '</ul></main></body></html>'
+        )
+        res = parse_profile(html, "Sample Author")
+        self.assertEqual((res["rank"], res["contributors"], res["points"]), (23, 271, 156350))
+        self.assertEqual(res["entries"], [
+            {"source": "notes", "slug": "item1", "title": "New One", "role": "full"},
+            {"source": "page", "slug": "item2", "title": "Finland", "role": "partial"},
+            {"source": "notes", "slug": "item3", "title": "Dispatch 1540", "role": "decoded"},
+            {"source": "notes", "slug": "item4", "title": "Check", "role": "check"},
+            {"source": "notes", "slug": "item5", "title": "Reuse", "role": "reuse"},
+        ])
+
 
 class TestCreditUpdates(unittest.TestCase):
     def setUp(self):

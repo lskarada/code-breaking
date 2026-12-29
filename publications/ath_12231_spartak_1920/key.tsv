@@ -99,5 +99,5 @@ code	T0_even	T1_odd	even_count	odd_count	even_status	odd_status	kowalewski_p16
 95	во	от	0	2	kowalewski_unattested	newly_recovered_opposite_parity	во/у/щ
 96	ни	из	0	0	kowalewski_unattested	kowalewski_unattested	ни/щ/из
 97	ди	ди	5	0	attested_kowalewski	kowalewski_unattested	ди
-98	л	х	0	1	kowalewski_unattested	newly_recovered_opposite_parity	л
+98	х	х	0	1	kowalewski_unattested	attested_kowalewski	х
 99	то	вы	0	0	kowalewski_unattested	kowalewski_unattested	то/вы

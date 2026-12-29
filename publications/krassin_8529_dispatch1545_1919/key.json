@@ -44,8 +44,8 @@
     },
     "41": {
       "before": "ohatae",
-      "after": ["oatae"],
-      "note": "6-letter group on p. 99 L7; intrusive 'h' dropped"
+      "after": ["ohtae"],
+      "note": "6-letter group on p. 99 L7; duplicated 'a' dropped (recovers 'h' at R17C05)"
     },
     "47": {
       "before": "ivii",
@@ -54,8 +54,8 @@
     },
     "59": {
       "before": "ovtp",
-      "after": ["ovtp?"],
-      "note": "4-letter group on p. 99 L8"
+      "after": ["ov?tp"],
+      "note": "4-letter group on p. 99 L8; single dropped letter '?' sits at pos 2 (R03C09 of territoriu), placing printed 't','p' at R04C09/R05C09"
     },
     "64": {
       "before": "ikoo",
@@ -68,9 +68,9 @@
       "note": "4-letter group followed by blank gap on p. 99 L10; 1 missing letter before 'lr'"
     },
     "88": {
-      "before": "ex",
-      "after": ["e"],
-      "note": "Final cell 441 ('e' at R20C01); trailing 'x' is the 1-letter end-of-body trailer before closing '11441 mirstop'"
+      "before": "ax",
+      "after": ["a"],
+      "note": "Final cell 441 ('a' at R20C01, verified on p. 100 L1); trailing 'x' is the 1-letter end-of-body trailer before closing '11441 mirstop'"
     }
   },
   "primary_source": {

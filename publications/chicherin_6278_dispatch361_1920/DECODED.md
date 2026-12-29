@@ -24,7 +24,7 @@
   - **Two transparent replay modes:**
     - `strict_masked` (`728/870 = 83.7%` known cells): masks ALL 14 non-5-letter tokens (`aavv`, `?psa`, `many`, `doraoox`, `dan`, `kvtory`, `nuzlne`, `nrpi`, `oupz`, `ysav`, `abep`, `lnvn`, `glavyi`, `yoom`) as `?????` — ZERO malformed-group fitting.
     - `edition` (`786/870 = 90.3%` known cells): aligns those 14 malformed tokens transparently (`key.json`), notably `14:kvtory → kvtor` completing line-wrap words `k|omitet`, `otv|et`, `nas[t]ro|enie`; `123:glavyi → glavi` completing `posyla[e]t`; `41:nrpi → ?nrpi` & `47:ysav → ys?av` completing `apparat` and `polovina`; `46:oupz → o?upz` completing `razvitu`; `5:doraoox → raoox` completing `vypria[m]ut`, `koto[r]yh`, `s[o]b[s]tvennaia`, and row-29 `x`-padding.
-  - **Single visual scan collation:** Token `42` (`L05`) verified directly on the 220-DPI scan as `mthtm` (round-arch `h` identical to `hsen`/`hullh`/`thypo`), completing `koto[r]yh vojde[i]` in row 27.
+  - **Paleographic scan collation (28 Dec 2026):** High-resolution re-audit of clerk Borysławski's cursive hand on `I.301.8.653/3 p. 8` confirmed all 12 groups flagged during CypherSolver review `#4757` (`mcngk→mcnph`, `opott→opotl`, `onopi→ongpi`, `kijnt→hijnt`, `dptri→dprri`, `pdtuu→pdtii`, `soeve→soeoe`, `doodl→doodt`, `bikrt→bihrt`, `auemo→ouemo`, `cqvvz→cgvvz`, and `ittal→rttat` [agreeing on final `t` and also correcting initial undotted `r`]) plus 3 further unmistakable unlooped `l→t` misreads (`bleei→bteei`, `glela→gteta`, `thela→theta`), in addition to `42:mthtm`.
 
 ## 3. Raw Mechanical Decryption Grid (Zero Post-Edits)
 
@@ -32,45 +32,42 @@
 ```text
     01234567890123456789012345678
 r00 soob?iitefrantuza?kkomgr?souk
-r01 omil?txkomuntgrna?posyla?tttv
+r01 omit?txkomuntgrna?posyla?tttv
 r02 etge?manskimnrrav?sumgandvoet
-r03 voie?aboiimunazav?simyvnasnro
+r03 ooie?aboiimunazav?simyvnasnro
 r04 en?i?aeeee?prrvy??ideriinaipr
 r05 tevs?bolgsh?stamo?iats?auoyns
 r06 huto?kizreu?aeenu?esha?utprav
 r07 yeve?huposl?drlev?vremidvomny
-r08 podd?rjival?sasci?uolecestoap
-r09 otom?nivosh?evodn?pravitetest
-r10 voss?csdemacovsam?piapovedcva
+r08 podd?rjival?sasci?uotecestoap
+r09 otom?nivosh?evodn?pravitelest
+r10 voss?csdemacovsam?propovedcva
 r11 lior?entaciinaant?ntuonssibov
-r12 alrv?tgsonienvres?itelonyeiom
-r13 enty?ystugaiumaki?ramipropave
-r14 dgva?imcskalrnuso?eloviuerudi
+r12 alrv?tgsonienvres?itelgnyeiom
+r13 enty?ystupaiumaki?ramipropave
+r14 dgva?imcshalrnuso?etoviuerudi
 r15 lkss?scekolnblsu??iakogdapicg
 r16 idet?deistvuixkap?ski?xpodaiu
-r17 aetg?iazmeizkiess?etnuptotovi
-r18 asst?pbcsranryvoa?imipartulun
-r19 moie?tto?obetvov??grazvituare
+r17 aetg?iazmeizhiess?etnuprotovi
+r18 asst?pbcsranryvoa?imipartilun
+r19 moie?tto?obetvov??grazvitiare
 r20 voli?oiistopvgerm?n?iyevolpuc
-r21 iuao?mozittoclora?onusilindro
+r21 iuao?mozittoctora?onusilindro
 r22 dypo?eshalisoedin?nru?sovvsss
-r23 ieis?hranilislary?apparatnaas
+r23 ieis?hranilistary?apparatnaas
 r24 tist?pgromadnala??lioviny?upr
-r25 avyh?rdeyahnezavr?imcakstgona
-r26 bocu?dotonyvypria?utqliniunas
+r25 avyh?rdeyahnezavr?imcahstgona
+r26 bocu?dotonyvypria?utgliniunas
 r27 ecre?golovynlkoto?yhvojdesnto
 r28 ptej?idlmlogsapvo?stvennai?lo
-r29 ?gat?sla?xixoxsxx?amzrtakd?le
+r29 ?gat?sta?xixoxsxx?amzrtakd?le
 ```
 
-## 4. Row-by-Row Reading (Russian & English)
-Square brackets `[...]` mark letters obscured by the two fadeout columns (`c=4`, `c=17`), reception slips, or genuinely unreadable stretches (`[…]`).
+## 4. Word-Level Accounting & Strict Bracketed English Translation
+Under CypherSolver's strict exact-word rule (a word counts as exact only when every letter comes verbatim from the key without repair), this single faded Kraków witness yields **`20` exact verbatim Russian words** (`u`, `te`, `pravye`, `potom`, `v`, `s`, `na`, `v`, `im`, `kogda`, `idet`, `razvitia`, `stop`, `v`, `to`, `apparat`, `pravyh`, `liniu`, `golovy`, `tak`) out of **`85` recognized Russian words** (`23.5%`) / **`109` non-marker grid spans** (`18.3%`), honestly classified as **`decoded, not read`** pending a cleaner second intercept.
 
-**Russian (continuous reading in part):**
-> **Сообщ[и]те француза[м]: [Исполнительный?] комитет Коминтерна посылает [о]твет германским [независимым] […] [р]абочим у независимых настроение […] те все больше становятся […] правые верхи [в] последнее время […] поддерживали защиту отечества, потом они вошли в одно правительство с соцдемами, сами проповедовали ориентацию на Антанту, […] в решительные моменты выступают […] проповедуя им […] колеблющиеся, когда [речь] идет [о] действии, «Каутский» […] [изменники?] […] стоп […] развитию революции. Стоп. В Германии революцию тормозит то, что […] помешали соединению [с] Советской [Рос]сией, сохранились [ст]арый аппарат […] стоп. Громадная половина […] правых [в] рядах независимых […] [ра]бочие […] выпрямят линию […] через головы […] которых вождей […] собственная […] [и] мир [и] так далее.**
-
-**English (translation of recovered passages):**
-> "Inform the French: the [Executive?] Committee of the Comintern is sending a reply to the German Independents [USPD] […] the mood among the Independent workers […] they are increasingly becoming […] the right-wing leadership lately […] supported the 'defense of the fatherland', then entered a single government with the Social Democrats, themselves preached orientation toward the Entente, […] at decisive moments come out […] preaching to them […] vacillating when it comes to action, 'Kautsky' […] [traitors?] […] stop […] to the development of the revolution. Stop. In Germany the revolution is braked by the fact that […] prevented union with Soviet Russia, the old apparatus survived […] stop. An enormous [part/half] […] of the right-wingers in the ranks of the Independents […] the workers […] will straighten the line […] over the heads […] of whose leaders […] their own […] [and] peace, and so on."
+**Strict English (unbracketed = verbatim exact Russian grid words; `[brackets]` = hole-reconstructed or supplied English grammar words; `[…]` = unreadable/fadeout spans):**
+> `[Inform] [the] [French] […] [committee] [of the] [Comintern] [sends] [a] [reply] [to the] [German] [Independents?] [colon]: [to the] [workers]` among `[the] [Independents] [mood/moods] […]` they `[ever] [more] [become] […]` right-wing `[leadership] [in] [recent] [time] […] [supported] [defense] [of the] [fatherland],` then `[they] [entered]` into `[one] [government]` with `[the] [Social Democrats], [themselves] [preached] [orientation]` toward `[the] [Entente] […]` at `[decisive] [moments] [come out] […] [preaching]` to them `[…] [vacillating]` when `[it]` comes `[to] [action], "[Kautsky]" […] [against?] […] [stop] […] [of the party?] […]` of the development `[of the] [revolution].` Stop. In `[Germany] [the] [revolution] [is] [braked by]` the fact `[that] […] [prevented] [union] [with] [Soviet] [Russia], [there] [survived] [the] [old]` apparatus `[…] [stop]. [An] [enormous] [half] […]` of the right-wingers `[in] [the] [ranks] [of the] [Independents] […] [the] [workers] […] [will] [straighten] […]` the line `[…] [over]` the heads `[of] [certain] [leaders] […] [own] […]` so `[forth].`
 
 ## 5. Historical Context
 This dispatch (`no. 361`, Copenhagen series `247`, dated 20 February 1920) is the **opening installment** of Chicherin's multi-part radiogram series relaying the **Executive Committee of the Communist International (IKKI) Open Letter of 5 February 1920 to the German Independent Social Democratic Party (USPD)** to Litvinov in Copenhagen for onward transmission to the French socialists (*"Сообщите французам..."*). It directly precedes the already-known later installments of the same series: no. 362 (`#6220`), no. 364 (`#6279`), no. 366 (`#6280`), and no. 367 (`#12227`).
@@ -80,7 +77,7 @@ Zero key parameters were fitted to `#6278` (frozen pre-existing `ROSSIA W29` ord
 
 | Stream | Known Cells | Valid 4-grams | `W29` Mean 4-gram | `W29` Gain | Margin vs Rival `K29` | 2,000 Random Keys (`Z_avg` / `Z_gain`, exc) | 500 Shuffled CTs (`Z_avg`, exc) | Non-empty Swaps (351) Beating `W29` (`avg`) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **`strict_masked`** (0 malformed tokens aligned) | `728 / 870` (83.7%) | 395 | `-3.33122` | `+639.42` | `+1.92413` (`+773.77` gain) | **`+10.26 σ` / `+9.67 σ`** (`0/2000`) | **`+10.53 σ`** (`0/500`) | `4/351` (1 in gain) |
-| **`edition`** (14 malformed tokens aligned) | `786 / 870` (90.3%) | 549 | `-3.47950` | `+807.31` | `+1.57480` (`+865.19` gain) | **`+11.64 σ` / `+11.28 σ`** (`0/2000`) | **`+12.86 σ`** (`0/500`) | **`0/351`** (`margin +0.00483`) |
+| **`strict_masked`** (0 malformed tokens aligned) | `728 / 870` (83.7%) | 395 | `-3.29963` | `+651.90` | `+1.87815` (`+752.12` gain) | **`+10.39 σ` / `+9.80 σ`** (`0/2000`) | **`+10.70 σ`** (`0/500`) | `5/351` (1 in gain) |
+| **`edition`** (14 malformed tokens aligned) | `786 / 870` (90.3%) | 549 | `-3.46694` | `+814.20` | `+1.53599` (`+843.58` gain) | **`+11.66 σ` / `+11.30 σ`** (`0/2000`) | **`+12.99 σ`** (`0/500`) | **`0/351`** (`margin +0.00838`) |
 
 Round-trip check `encrypt(decrypt(ct)) == ct` passes verbatim on both streams with `0` unmapped cells, and all `44/44` Russian anchor spans verify at exact offsets in `repro.py --check`.

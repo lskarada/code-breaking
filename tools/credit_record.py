@@ -12,7 +12,16 @@ ROOT = Path(__file__).resolve().parents[1]
 PROFILE = "https://cyphersolver.com/people/lskarada.html"
 NOTES = "https://github.com/dbourdeau/cyphersolver/tree/main/targets/"
 START, END = "<!-- credit-record:start -->", "<!-- credit-record:end -->"
-ROLES = {"full": "Full", "partial": "Partial", "check": "Independent check", "reuse": "Reuse credit"}
+ROLES = {"full": "Full", "partial": "Partial", "decoded": "Text not read", "check": "Independent check", "reuse": "Reuse credit"}
+RIBBON_LABELS = {
+    "target": "targets", "targets": "targets",
+    "full solve": "full solves", "full solves": "full solves",
+    "solution": "solutions", "solutions": "solutions",
+    "check": "checks", "checks": "checks",
+    "new cipher": "new ciphers", "new ciphers": "new ciphers",
+    "transcription and identification": "transcriptions and identifications",
+    "transcriptions and identifications": "transcriptions and identifications",
+}
 SLUG = r"[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}"
 LIMIT = 1_000_000
 
@@ -148,19 +157,23 @@ class Profile(HTMLParser):
             elif self.group == "wlist":
                 wle = " ".join("".join(self.row.pop("wle_chunks", [])).split()).lower()
                 data_role = self.row.pop("data_role", "")
-                if data_role and "role" in self.row:
-                    require(self.row["role"] == data_role, "Inconsistent row role")
+                data_roles = [r.strip().lower() for r in data_role.split("|") if r.strip()]
+                text_roles = [r.strip().lower() for r in self.row.get("role", "").split(",") if r.strip()]
+                if data_roles and text_roles:
+                    require(data_roles == text_roles, "Inconsistent row role")
+                self.row["roles"] = text_roles or data_roles
                 if wle == "complete" or wle.startswith("complete"):
                     self.row["status"] = {"solved"}
                 elif wle.startswith("partial"):
                     self.row["status"] = {"partial"}
+                elif wle == "text not read":
+                    self.row["status"] = {"unread"}
                 else:
                     self.row["status"] = {"na"}
                 self.rows.append(self.row)
             else:
-                label = self.row.get("span", "").lower()
-                require(label in ("targets", "solutions", "full solves", "checks")
-                        and label not in self.values, "Unknown or repeated profile count")
+                label = RIBBON_LABELS.get(self.row.get("span", "").lower())
+                require(label is not None and label not in self.values, "Unknown or repeated profile count")
                 self.values[label] = number(self.row.get("b", ""))
             self.row = None
         if (tag == "aside" and self.group == "rank") or (tag == "ul" and self.group != "rank"):
@@ -171,11 +184,21 @@ def entry(row):
     href = row.get("href", "")
     match = re.fullmatch(f"({SLUG})[.]html", href) or re.fullmatch(re.escape(NOTES) + f"({SLUG})", href)
     require(match, "Unexpected record link")
-    status, role = row.get("status"), row.get("role")
-    if role == "solution" and status in ({"solved"}, {"partial"}):
-        kind = "full" if status == {"solved"} else "partial"
-    elif role in ("verification", "key or decipherment used"):
-        kind = "check" if role == "verification" else "reuse"
+    status = row.get("status")
+    roles = row.get("roles") or ([row["role"].strip().lower()] if row.get("role") else [])
+    if "solution" in roles or "new cipher with solution" in roles:
+        if status == {"solved"}:
+            kind = "full"
+        elif status == {"partial"}:
+            kind = "partial"
+        elif status == {"unread"}:
+            kind = "decoded"
+        else:
+            raise ValueError("Unrecognized credit type")
+    elif "verification" in roles:
+        kind = "check"
+    elif "key or decipherment used" in roles:
+        kind = "reuse"
     else:
         raise ValueError("Unrecognized credit type")
     return dict(slug=match[1], title=row.get("title", ""), role=kind,
@@ -209,8 +232,16 @@ def parse_profile(markup, name="Lance Skarada"):
     data = dict(rank=number(rank[1]), contributors=number(match[1]),
                 points=number(values.get("points", "")), entries=entries)
     counts = validate(data)
+    row_roles = [row.get("roles") or ([row["role"].strip().lower()] if row.get("role") else [])
+                 for row in parser.rows]
     expected = {"targets": len(entries), "full solves": counts["full"],
-                "solutions": counts["full"] + counts["partial"], "checks": counts["check"]}
+                "solutions": counts["full"] + counts["partial"] + counts["decoded"],
+                "checks": counts["check"]}
+    if "new ciphers" in values:
+        expected["new ciphers"] = sum(1 for rs in row_roles if any(r in ("new cipher", "new cipher with solution") for r in rs))
+    if "transcriptions and identifications" in values:
+        expected["transcriptions and identifications"] = sum(
+            1 for rs in row_roles if any(r in ("transcription", "identification") for r in rs))
     require(all(values.get(k) == v for k, v in expected.items()), "Credit totals disagree")
     return data
 
@@ -220,14 +251,17 @@ def render(readme, data):
     require(readme.count(START) == readme.count(END) == 1 and readme.index(START) < readme.index(END),
             "Missing or repeated README boundary")
     updated = date.fromisoformat(data["updated"])
+    summary_parts = [f'**{counts["full"]} full**', f'**{counts["partial"]} partial**']
+    if counts["decoded"]:
+        summary_parts.append(f'{counts["decoded"]} decoded (text not read)')
+    summary_parts.append(f'{counts["check"]} independent ' + ("check" if counts["check"] == 1 else "checks"))
+    summary_parts.append(f'{counts["reuse"]} reuse ' + ("credit" if counts["reuse"] == 1 else "credits"))
     lines = [START, "", f'**#{data["rank"]:,} of {data["contributors"]:,}** on CypherSolver · '
              f'**{data["points"]:,} points** · Snapshot {updated} UTC', "",
-             f'**{counts["full"]} full** · **{counts["partial"]} partial** · '
-             f'{counts["check"]} independent checks · {counts["reuse"]} reuse '
-             + ("credit" if counts["reuse"] == 1 else "credits"), "",
+             " · ".join(summary_parts), "",
              "| Historical record | Credit |", "| --- | --- |"]
     for row in data["entries"]:
-        if row["role"] not in ("full", "partial"):
+        if row["role"] not in ("full", "partial", "decoded"):
             continue
         # Encode markup delimiters, including pipes, raw HTML and mentions.
         title = "".join(c if c.isalnum() or c in " ,.?()-’" else f"&#{ord(c)};" for c in row["title"])

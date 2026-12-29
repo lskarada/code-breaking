@@ -4,18 +4,24 @@
 
 <!-- credit-record:start -->
 
-**#31 of 269** on CypherSolver · **100,796 points** · Snapshot 2026-12-28 UTC
+**#23 of 271** on CypherSolver · **156,350 points** · Snapshot 2026-12-28 UTC
 
-**4 full** · **2 partial** · 2 independent checks · 1 reuse credit
+**5 full** · **6 partial** · 1 decoded (text not read) · 2 independent checks · 1 reuse credit
 
 | Historical record | Credit |
 | --- | --- |
+| [Serapio Aguirre, Piedras Negras, to Venustiano Carranza, typed letter with three cipher passages, 15 February 1915](https://cyphersolver.com/people/lskarada.html) | Full |
 | [Lourenço Marques telegraph service to Lisbon, 18 January 1917](https://cyphersolver.com/lmarques1917.html) | Full |
 | [The duke of Sessa (?) to Philip II, Naples, 14 April 1575](https://cyphersolver.com/naples1575.html) | Full |
 | [Civil governor of Évora to the Minister of the Interior, 12 August 1927](https://cyphersolver.com/paias1927.html) | Full |
 | [Brief of Pius IV on Navarre, 17 July 1561, in a Spanish cipher copy](https://cyphersolver.com/pius1561.html) | Full |
+| [Estremoz to Cavalry 1 at Elvas, about October 1918](https://cyphersolver.com/estremoz1918.html) | Partial |
 | [Manuel García Vigil to Álvaro Obregón, 9 October 1920](https://cyphersolver.com/garciavigil1920.html) | Partial |
+| [Moscow (PTG) to Krassin at Yourieff (Tartu), dispatch 1545, 12 December 1919, in Russian&#58; the Narova crossing and Krassin&#39;s recall (catalogue 8529)](https://cyphersolver.com/people/lskarada.html) | Partial |
 | [A letter on Mantua and Guastalla, about 1685](https://cyphersolver.com/mantua1685.html) | Partial |
+| [Party contacts in the garrisons of Finland, 1907](https://cyphersolver.com/psrfinland1907.html) | Partial |
+| [The Spartak radiograms, January 1920](https://cyphersolver.com/spartak1920.html) | Partial |
+| [Moscow (PTG) to OXE, dispatch 1540, 11 December 1919, in Russian&#58; Red Army operational news (catalogue 8528)](https://cyphersolver.com/people/lskarada.html) | Text not read |
 
 <!-- credit-record:end -->
 

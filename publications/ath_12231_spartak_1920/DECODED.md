@@ -9,9 +9,9 @@
 Catalogue **#12231** preserves three unglossed five-figure Soviet radio dispatches transmitted between **27 January and 1 February 1920** by Red Army radio station **`ATH`** (Astrakhan — headquarters of the **11th Red Army** on the Caspian / North Caucasus front) to stations **`3IR`** and **`4CO`**, intercepted by Polish military radio stations (Field Station / Warsaw 7 and Lwów Station).
 
 1. **Key Identification (`I.301.8.631/5`, PDF p. 16, fol. 416):** Exhaustive survey of all 484 pages of the Polish Cipher Bureau key books (`I.301.8.631/1`–`5`) identified the exact cipher table as **`"Спартак"` (Spartak) № 20**, reconstructed and signed by **Lt. Jan Kowalewski** (`porucz. Kowalewski dn. 1/I 1920 r.`). No other copy of Spartak exists in `631/1`–`5`, and p. 16 carries no Polish usage instructions (`Dnia / Od / Do / Uwagi` are blank).
-2. **Self-Naming Plaintext Proof:** `MSG 65` (1 February 1920) **explicitly names the cipher in plaintext** — **`ШИФР СПАРТАК`** — and orders `3IR` to return it immediately because ***"The said cipher is cancelled as of 10 January and its use is forbidden"*** (*«Означенный шифр отменен с десятаго енваря и пользование им воспрещено»*), just nine days after Lt. Kowalewski's 1 January 1920 key-book date!
+2. **Self-Naming Plaintext Proof:** `MSG 65` (1 February 1920) **explicitly names the cipher in plaintext** — **`ШИФР СПАРТАК`** — and orders `3IR` to return it immediately because ***"The said cipher is cancelled as of 10 January and its use is forbidden"*** (*«Означенный шифр отменен с десятаго января и пользование им воспрещено»*), just nine days after Lt. Kowalewski's 1 January 1920 key-book date!
 3. **True Mechanism Discovered (Period-2 Double-Table Alternation):** Kowalewski's archival sheet packs 2–4 Russian syllables into each cell of a single 10×10 grid with frequent question marks (`?`), obscuring how to select among them. Our cryptanalysis proves that **Spartak № 20 is a strict period-2 alternating double-table syllabary (`T0` at even pair indices `i % 2 == 0`, `T1` at odd pair indices `i % 2 == 1`)**, resetting deterministically to `T0` after clear Russian punctuation/numbers (`toöka`, `kawyöki`, `nr`). Twenty-eight distinct 2-digit codes prove different `T0` vs `T1` values with **0/230 conflicts** (including self-doubling pairs like `68 68 = не-т`, `20 20 = ч-ра`, `66 66 = но-со`, `17 17 = м-мы`, and the repeated word `один один` encoding as `94 56 06` at E-O-E and `03 97 88` at O-E-O).
-4. **8 New Opposite-Parity Table Entries Recovered:** Because Kowalewski reconstructed his sheet from early traffic, 17 cells had only one written syllable. `#12231` recovers **8 previously unrecorded opposite-parity entries** (`T0[37]=му`, `T0[80]=им`, `T1[17]=мы`, `T1[34]=ны`, `T1[52]=ма`, `T1[84]=ф`, `T1[95]=от` [2× witnessed], `T1[98]=х`).
+4. **7 New Opposite-Parity Table Entries Recovered:** Because Kowalewski reconstructed his sheet from early traffic, 17 cells had only one written syllable. `#12231` recovers **7 previously unrecorded opposite-parity entries** (`T0[37]=му`, `T0[80]=им`, `T1[17]=мы`, `T1[34]=ны`, `T1[52]=ма`, `T1[84]=ф`, `T1[95]=от` [2× witnessed]; `98=х` is already written on Kowalewski's sheet in Russian cursive, as confirmed during CypherSolver review `#4758`).
 
 ---
 
@@ -61,14 +61,14 @@ Spartak № 20 operates as two distinct 10×10 Russian syllabaries (`T0` for eve
 | `66` | `со` | `но` | `немедлен-но со-общите` (`56.1`: `66 66 = носо`!), `воспреще-но` (`65.6`), `захвачен-но` (`59.4c`) |
 | `68` | `не` | `т` | `не-т` (`56.3`: `68 68 = нет`!), `не-медленно` (`56.1`), `до-не-сите` (`59.1`) |
 | `77` | `ц` | `ле` | `одинад-ц-ать` (`65.8`) vs `отде-ле-ния` (`65.8`), `немед-ле-нно` (`56.1`) |
-| `78` | `я` | `в` | `енвар-я` (`65.6`) vs `проти-в-ник` (`59.4c`) |
+| `78` | `я` | `в` | `я-нвар-я` (`65.6`) vs `проти-в-ник` (`59.4c`) |
 | `80` | `им`* | `г` | `пользование им воспрещено` (`65.6`) vs `г-де` (`56.1`, `59.5`), `ко-г-да` (`59.5`) |
 | `84` | `с` | `ф`* | `с-партак` (`65.5`), `во-с-прещено` (`65.6`) vs `ши-ф-р` (`65.6`) |
 | `85` | `ме` | `а` | `от-ме-нен` (`65.6`) vs `одинадц-а-ть` (`65.8`) |
 | `87` | `на` | `с` | `означенный` (`65.6`), `начшифр...` (`65.8`), `одинадцать` (`65.8`) vs `с десятаго` (`65.6`), `шесть` (`65.7`), `у вас` (`56.3`) |
 | `88` | `ла` | `н` | `сня-ла-с` (`59.5`) vs `е-н-варя` (`65.6`), `оди-н` (`56.4`), `палки-н` (`56.4`) |
 
-*\*Indicates one of the **8 opposite-parity entries newly recovered** from `#12231` that were absent from Kowalewski's 1 Jan 1920 partial reconstruction (`17[T1]=мы`, `34[T1]=ны`, `37[T0]=му`, `52[T1]=ма`, `80[T0]=им`, `84[T1]=ф`, `95[T1]=от`, `98[T1]=х`). One additional dual-attested code, `22 = па`, shares the same value in `T0` (`палкин`, `56.4`) and `T1` (`спартак`, `65.5`).*
+*\*Indicates one of the **7 opposite-parity entries newly recovered** from `#12231` that were absent from Kowalewski's 1 Jan 1920 partial reconstruction (`17[T1]=мы`, `34[T1]=ны`, `37[T0]=му`, `52[T1]=ма`, `80[T0]=им`, `84[T1]=ф`, `95[T1]=от`; `98=х` is already written on Kowalewski's p. 16 sheet). One additional dual-attested code, `22 = па`, shares the same value in `T0` (`палкин`, `56.4`) and `T1` (`спартак`, `65.5`).*
 
 Exhaustive tests over period `P = 1, 2, 3, 4` confirm a sharp Z-score peak at `P = 2` (`Z = +5.24` vs `P = 1: +3.89`, `P = 3: +3.26`, `P = 4: +1.97`), and `T0` vs `T1` share no affine, row/column permutation, or constant-shift relationship — they are two independent 10×10 syllabaries merged onto one sheet by the Polish Bureau.
 
@@ -108,7 +108,7 @@ Every single run below is reproduced by `python3 publications/ath_12231_spartak_
 | `65.4` | 12 | `нкомаштабапрошувер` *(+ `0` before wavy `7`)* | **`[ВОЕ]НКОМА ШТАБА ПРОШУ ВЕР[НУТЬ]`** *(12/12 exact; `нуть` lost in wavy `7`)* |
 | `65.5` | 9 | `шифрспартак` | **ШИФР СПАРТАК** *(9/9 exact!)* |
 | *clear* | — | *toöka* | **.** |
-| `65.6` | 42 | `означенныишифротмененсдесятагоенваряипользованиеимвоспрещено` | **ОЗНАЧЕННЫЙ ШИФР ОТМЕНЕН С ДЕСЯТАГО ЕНВАРЯ И ПОЛЬЗОВАНИЕ ИМ ВОСПРЕЩЕНО** *(42/42 exact!)* |
+| `65.6` | 42 | `означенныишифротмененсдесятагоянваряипользованиеимвоспрещено` | **ОЗНАЧЕННЫЙ ШИФР ОТМЕНЕН С ДЕСЯТАГО ЯНВАРЯ И ПОЛЬЗОВАНИЕ ИМ ВОСПРЕЩЕНО** *(42/42 exact; scan group `78881` confirmed during `#4758` review!)* |
 | *clear* | — | *toöka* | **.** |
 | `65.7` | 9 | `нршестьчетыре` | **НР ШЕСТЬ ЧЕТЫРЕ** *(9/9 exact!)* |
 | *clear* | — | *toöka* | **.** |

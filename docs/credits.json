@@ -1,8 +1,14 @@
 {
-  "rank": 31,
-  "contributors": 269,
-  "points": 100796,
+  "rank": 23,
+  "contributors": 271,
+  "points": 156350,
   "entries": [
+    {
+      "slug": "aguirre1915",
+      "title": "Serapio Aguirre, Piedras Negras, to Venustiano Carranza, typed letter with three cipher passages, 15 February 1915",
+      "role": "full",
+      "source": "notes"
+    },
     {
       "slug": "lmarques1917",
       "title": "Lourenço Marques telegraph service to Lisbon, 18 January 1917",
@@ -28,16 +34,46 @@
       "source": "page"
     },
     {
+      "slug": "estremoz1918",
+      "title": "Estremoz to Cavalry 1 at Elvas, about October 1918",
+      "role": "partial",
+      "source": "page"
+    },
+    {
       "slug": "garciavigil1920",
       "title": "Manuel García Vigil to Álvaro Obregón, 9 October 1920",
       "role": "partial",
       "source": "page"
     },
     {
+      "slug": "krassin1919no1545",
+      "title": "Moscow (PTG) to Krassin at Yourieff (Tartu), dispatch 1545, 12 December 1919, in Russian: the Narova crossing and Krassin's recall (catalogue 8529)",
+      "role": "partial",
+      "source": "notes"
+    },
+    {
       "slug": "mantua1685",
       "title": "A letter on Mantua and Guastalla, about 1685",
       "role": "partial",
       "source": "page"
+    },
+    {
+      "slug": "psrfinland1907",
+      "title": "Party contacts in the garrisons of Finland, 1907",
+      "role": "partial",
+      "source": "page"
+    },
+    {
+      "slug": "spartak1920",
+      "title": "The Spartak radiograms, January 1920",
+      "role": "partial",
+      "source": "page"
+    },
+    {
+      "slug": "ptg1919no1540",
+      "title": "Moscow (PTG) to OXE, dispatch 1540, 11 December 1919, in Russian: Red Army operational news (catalogue 8528)",
+      "role": "decoded",
+      "source": "notes"
     },
     {
       "slug": "figaro1882berthe",

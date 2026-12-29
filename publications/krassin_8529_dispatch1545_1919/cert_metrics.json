@@ -8,40 +8,40 @@
   "unknown_gap_cells": 4,
   "unmapped_cells": 0,
   "words_total": 63,
-  "words_exact": 34,
-  "words_exact_pct": 53.97,
-  "words_repaired": 29,
+  "words_exact": 37,
+  "words_exact_pct": 58.73,
+  "words_repaired": 26,
   "words_unread": 0,
   "markers_x": 10,
-  "key_sha256": "f20a042de898c44faa5e7abbcb0c08c2853b9f70a267849825c18d5d45005b21",
-  "transcription_sha256": "8bbe9212d2df77dc6274b12362d648053d78d9cd12996441968de099c28d613d",
+  "key_sha256": "6c71984c055e63b8ceb4e8b4fb617b261cba22bff8a8a736cc5af50d47559119",
+  "transcription_sha256": "29a161aa10a9da64758d9826bdb960664493b3e7a906cd9abb71d5663254dc57",
   "primary_pdf_sha256": "1a5716a58375c0caf4affcdcf9cd2338f7b1a047c5d8b38ae01c7682195d4afb",
   "controls": {
     "corpus_files": 13,
     "corpus_latin_chars": 1503938,
-    "real_lp4": -2.928015,
+    "real_lp4": -2.892478,
     "random_key_2000": {
       "trials": 2000,
-      "mean": -4.811134,
-      "sd": 0.136321,
-      "max": -4.260461,
-      "z": 13.81,
+      "mean": -4.838761,
+      "sd": 0.137558,
+      "max": -4.318618,
+      "z": 14.15,
       "exceedances": 0
     },
     "shuffled_ciphertext_500": {
       "trials": 500,
-      "mean": -4.904746,
-      "sd": 0.131728,
-      "max": -4.555334,
-      "z": 15.01,
+      "mean": -4.927474,
+      "sd": 0.130318,
+      "max": -4.516408,
+      "z": 15.62,
       "exceedances": 0
     },
     "single_swaps_210": {
       "total_swaps": 210,
-      "best_swap_lp4": -3.081089,
+      "best_swap_lp4": -3.067179,
       "best_swap_pair": [
-        8,
-        15
+        9,
+        11
       ],
       "swaps_ge_key": 0
     }
